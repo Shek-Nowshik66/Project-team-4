@@ -1,0 +1,11 @@
+*.env
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+myenv/
+media/
+staticfiles/
+static/
+pipfile
+pipfile.lock
