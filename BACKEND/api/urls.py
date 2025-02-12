@@ -1,8 +1,8 @@
 # api/urls.py
 
 from django.urls import path
-from .views import CSVDataView
+from .views import JSONDataView
 
 urlpatterns = [
-    path('locations/', CSVDataView.as_view(), name='csv-data'),
+    path('locations/', JSONDataView.as_view(), name='JSON-data'),
 ]
