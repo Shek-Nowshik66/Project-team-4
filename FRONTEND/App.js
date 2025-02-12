@@ -18,7 +18,7 @@
 
 import { NavigationContainer } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
-import  LocationAccess from './src/Components/location';
+import  LocationAccess from './src/Components/Location';
 
 
 const Stack = createStackNavigator();
