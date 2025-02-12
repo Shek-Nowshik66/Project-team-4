@@ -515,9 +515,42 @@
     },
     {
         "Place Name": "Amaravati Stupa",
+        "City/District" : "Amaravti",
         "Category": "Historical Site",
         "Latitude": 16.5183,
         "Longitude": 80.5553,
         "Famous For": "An ancient Buddhist stupa and an important archaeological site, showcasing the rich Buddhist heritage of the region."
-    }
+    },
+    {
+        "Place Name" : "Telineelapuram",
+        "City/District" : "Srikakulam",
+        "Category" : "Sanctuaries",
+        "Latitude": "18.5744",
+        "Longitude": "84.2654",
+        "Famous For":" These sanctuaries are famous for the seasonal migration of birds, primarily the painted storks and pelicans, among other species."
+        },
+        {
+        "Place Name" : "Koringa",
+        "City/District" : "East Godavari",
+        "Category" : "Sanctuaries",
+        "Latitude": "16.8212",
+        "Longitude": "82.2983",
+        "Famous For" :" Coringa Wildlife Sanctuary is India's 3rd largest mangrove forest. It has 24 mangrove tree species and 120+ bird species."
+        },
+        {
+        "Place Name" : "Rollapadu",
+        "City/District" : "Nandyal",
+        "Category" : "Sanctuaries",
+        "Latitude": "15.7390",
+        "Longitude": "78.3651",
+        "Famous For" :"Established in 1988, Rollapadu is especially known for being the home to the endangered species of The Great Indian Bustard and Lesser Florican."
+        },
+        {
+        "Place Name" : "Sri Venkateswara",
+        "City/District" : "Chittoor",
+        "Category" : "Sanctuaries",
+        "Latitude": "13.84",
+        "Longitude": "79.41",
+        "Famous For" : "Along with being home to wildlife such as the Asian elephant, sloth bears and jungle cats, Sri Venkateswara National Park is also famous for its many waterfalls."
+        }
 ]
