@@ -1,62 +1,49 @@
 import React, { useState, useEffect } from 'react';
-import { View, Text, Platform, PermissionsAndroid } from 'react-native';
-//import GetLocation from 'react-native-get-location'
-
+import { View, Text, Button } from 'react-native';
+import * as Location from 'expo-location';
 import tw from 'twrnc';
 
 export default function LocationAccess() {
-  const [permissionGranter, setPermissionGranter] = useState(false);
+  const [permissionGranted, setPermissionGranted] = useState(false);
+  const [location, setLocation] = useState(null);
 
   useEffect(() => {
     _getLocationPermission();
   }, []);
 
   async function _getLocationPermission() {
-    if (Platform.OS === 'android') {
-      try {
-        const granted = await PermissionsAndroid.request(
-          PermissionsAndroid.PERMISSIONS.ACCESS_FINE_LOCATION,
-          {
-            title: 'Location Access Permission',
-            message: 'This app needs access to your location so you can use location-based features.',
-            buttonNeutral: 'Ask Me Later',
-            buttonNegative: 'Cancel',
-            buttonPositive: 'OK',
-          }
-        );
-
-        if (granted === PermissionsAndroid.RESULTS.GRANTED) {
-          console.log('Location permission is allowed')
-          setPermissionGranter(true); // Update state to show success message
-          //_getCurrentLocation();
-        } else {
-          console.log('Location permission denied');
-          setPermissionGranter(false);
-        }
-      } catch (err) {
-        console.warn(err);
+    try {
+      let { status } = await Location.requestForegroundPermissionsAsync();
+      if (status === 'granted') {
+        console.log('Location permission granted');
+        setPermissionGranted(true);
+      } else {
+        console.log('Location permission denied');
+        setPermissionGranted(false);
       }
+    } catch (error) {
+      console.warn('Error requesting location permission:', error);
     }
   }
 
-  // function _getCurrentLocation() {
-  //   GetLocation.getCurrentPosition({
-  //     enableHighAccuracy: true,
-  //     timeout: 60000,
-  //   }).then(location => {
-  //     console.log('my current location is=>', location);
-  //   })
-  //     .catch(error => {
-  //       const { code, message } = error;
-  //       console.warn(code, message);
-  //     })
-  // }
+  async function _getUserLocation() {
+    try {
+      let currentLocation = await Location.getCurrentPositionAsync({
+        accuracy: Location.Accuracy.High,
+      });
+      const { latitude, longitude } = currentLocation.coords;
+      setLocation({ latitude, longitude });
+      console.log('Latitude: ${latitude}, Longitude: ${longitude}');
+    } catch (error) {
+      console.error('Error fetching location:', error);
+    }
+  }
 
-  if (!permissionGranter) {
+  if (!permissionGranted) {
     return (
       <View style={tw`flex-1 items-center justify-center bg-blue-100`}>
         <Text style={tw`text-xl font-bold text-blue-900`}>
-          Please allow location permission to continue..
+          Please allow location permission to continue...
         </Text>
       </View>
     );
@@ -67,6 +54,12 @@ export default function LocationAccess() {
       <Text style={tw`text-xl font-bold text-green-900`}>
         Location access granted!
       </Text>
+      <Button title="Get Location" onPress={_getUserLocation} />
+      {location && (
+        <Text style={tw`text-lg text-black mt-4`}>
+          Latitude: {location.latitude}, Longitude: {location.longitude}
+        </Text>
+      )}
     </View>
   );
 }
