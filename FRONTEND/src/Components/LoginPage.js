@@ -1,12 +1,16 @@
 import React, { useState } from "react";
-import { View, Text, TextInput, TouchableOpacity, Image, ImageBackground, KeyboardAvoidingView, Platform, useWindowDimensions } from "react-native";
+import { View, Text, TextInput, TouchableOpacity, Image, ImageBackground, KeyboardAvoidingView, Button,Platform, useWindowDimensions } from "react-native";
 import { FontAwesome } from "@expo/vector-icons"; // Import FontAwesome for the checkmark
 import tw from 'twrnc';
+import RegisterScreen from "./registration";
+import ResetPasswordScreen from "./passwordReset";
 
 const LoginPage = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [rememberMe, setRememberMe] = useState(false);
+  const [showRegisterScreen, setShowRegisterScreen] = useState(false);
+  const [createPassword,setCreatePassword] = useState(false)
   const { width } = useWindowDimensions();
 
   const isLargeScreen = width >= 768; // Adjust for tablets/desktops
@@ -15,6 +19,14 @@ const LoginPage = () => {
     console.log("Email:", email);
     console.log("Password:", password);
     console.log("Remember Me:", rememberMe);
+  };
+
+  const handlePress = () => {
+    setShowRegisterScreen(true);
+  };
+
+  const passwordHandlePress = () => {
+    setCreatePassword(true);
   };
 
   return (
@@ -73,7 +85,9 @@ const LoginPage = () => {
               <Text style={tw`text-sm text-gray-700`}>Remember me</Text>
             </TouchableOpacity>
             <TouchableOpacity>
-              <Text style={tw`text-sm text-blue-600`}>Forgot password?</Text>
+              {/* <Text style={tw`text-sm text-blue-600`}>Forgot password?</Text> */}
+              <button title="Forgot password" onPress = {passwordHandlePress}></button>
+              {createPassword && <ResetPasswordScreen />}
             </TouchableOpacity>
           </View>
 
@@ -86,8 +100,8 @@ const LoginPage = () => {
           </TouchableOpacity>
 
           {/* Continue with */}
-          <Text style={tw`text-center my-4 text-gray-600`}>Or continue with</Text>
-
+          <Button title="Create An Account" onPress={handlePress} />
+          {showRegisterScreen && <RegisterScreen />}
           {/* Social Login */}
           <View style={tw`flex-row justify-center w-full`}>
             <TouchableOpacity style={tw`border border-gray-300 rounded-lg p-2 flex-row items-center mr-2`}>

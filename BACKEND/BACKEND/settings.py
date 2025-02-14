@@ -32,6 +32,10 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    'rest_framework',
+    'djoser',
+    'rest_framework.authtoken',
+    'django.contrib.auth',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -40,6 +44,13 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     "api",
 ]
+
+REST_FRAMEWORK = {
+  'DEFAULT_AUTHENTICATION_CLASSES':
+  (
+    'rest_framework.authentication.TokenAuthentication',
+  ),
+}
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
@@ -72,16 +83,6 @@ TEMPLATES = [
 WSGI_APPLICATION = 'BACKEND.wsgi.application'
 
 
-# Database
-# https://docs.djangoproject.com/en/5.1/ref/settings/#databases
-
-# DATABASES = {
-#     'default': {
-#         'ENGINE': 'django.db.backends.sqlite3',
-#         'NAME': BASE_DIR / 'db.sqlite3',
-#     }
-# }
-
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
@@ -96,6 +97,17 @@ DATABASES = {
 
 # Password validation
 # https://docs.djangoproject.com/en/5.1/ref/settings/#auth-password-validators
+
+
+
+# Email Configuration
+EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+EMAIL_HOST = 'your-email-host'            # e.g., 'smtp.gmail.com' for Gmail
+EMAIL_PORT = 587                          # Standard port for SMTP with TLS
+EMAIL_USE_TLS = True                      # Enables secure connection
+EMAIL_HOST_USER = 'your-email@example.com'   # Your email address
+EMAIL_HOST_PASSWORD = 'your-email-password'  # Your email password
+
 
 AUTH_PASSWORD_VALIDATORS = [
     {
@@ -134,3 +146,4 @@ STATIC_URL = 'static/'
 # https://docs.djangoproject.com/en/5.1/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
