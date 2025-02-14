@@ -3,6 +3,8 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
 import  LocationAccess from './src/Components/Locations';
 import LoginPage from './src/Components/LoginPage';
+import RegisterScreen from './src/Components/registration';
+import ResetPasswordScreen from './src/Components/passwordReset';
 
 const Stack = createStackNavigator();
 
@@ -17,6 +19,8 @@ export default function App() {
         <Stack.Screen name="Location" component={LocationAccess} />
 >>>>>>> 92a4a10872e1c07848b8fba763e49e7dee25cc1c
         <Stack.Screen name="Login" component={LoginPage} />
+        <Stack.Screen name="Register" component={RegisterScreen} />
+        <Stack.Screen name="ResetPassword" component={ResetPasswordScreen} />
       </Stack.Navigator>
     </NavigationContainer>
   );
