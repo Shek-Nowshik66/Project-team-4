@@ -3,7 +3,8 @@ import { View, Text, Button } from 'react-native';
 import * as Location from 'expo-location';
 import tw from 'twrnc';
 
-export default function LocationAccess() {
+
+export default function LocationAccess({navigation}) {
   const [permissionGranted, setPermissionGranted] = useState(false);
   const [location, setLocation] = useState(null);
 
@@ -33,11 +34,14 @@ export default function LocationAccess() {
       });
       const { latitude, longitude } = currentLocation.coords;
       setLocation({ latitude, longitude });
-      console.log('Latitude: ${latitude}, Longitude: ${longitude}');
+      console.log(`Latitude: ${latitude}, Longitude: ${longitude}`);
+      navigation.navigate('Login');
     } catch (error) {
       console.error('Error fetching location:', error);
     }
   }
+
+ 
 
   if (!permissionGranted) {
     return (
@@ -51,15 +55,12 @@ export default function LocationAccess() {
 
   return (
     <View style={tw`flex-1 items-center justify-center bg-green-100`}>
-      <Text style={tw`text-xl font-bold text-green-900`}>
-        Location access granted!
-      </Text>
       <Button title="Get Location" onPress={_getUserLocation} />
-      {location && (
+      {/* {location && (
         <Text style={tw`text-lg text-black mt-4`}>
           Latitude: {location.latitude}, Longitude: {location.longitude}
         </Text>
-      )}
+      )} */}
     </View>
   );
 }
