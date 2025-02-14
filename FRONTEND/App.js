@@ -9,8 +9,8 @@ const Stack = createStackNavigator();
 export default function App() {
   return (
     <NavigationContainer>
-      <Stack.Navigator initialRouteName="Home">
-        <Stack.Screen name="Home" component={LocationAccess} />
+      <Stack.Navigator initialRouteName="Location">
+        <Stack.Screen name="Location" component={LocationAccess} />
         <Stack.Screen name="Login" component={LoginPage} />
       </Stack.Navigator>
     </NavigationContainer>
