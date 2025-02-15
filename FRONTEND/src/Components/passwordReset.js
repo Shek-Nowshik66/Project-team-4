@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { View, TextInput, Button, Text } from 'react-native';
+import { View, TextInput, Button, Text, TouchableOpacity } from 'react-native';
 import axios from 'axios';
+import tw from 'twrnc';
 
 const ResetPasswordScreen = () => {
   const [email, setEmail] = useState('');
@@ -16,10 +17,13 @@ const ResetPasswordScreen = () => {
   };
 
   return (
-    <View>
-      <TextInput placeholder="Email" value={email} onChangeText={setEmail} />
-      <Button title="Reset Password" onPress={resetPassword} />
-      <Text>{message}</Text>
+    <View style={tw`flex-1 justify-center items-center `}>
+      <TextInput placeholder="Enter Email" value={email} onChangeText={setEmail} style={tw `border border-gray-300 w-0.4/2  rounded-lg p-2 mb-3 `}/>
+      <TouchableOpacity  onPress={resetPassword} style = {tw `bg-blue-500 border  border-gray-300  w-0.4/2 rounded-lg p-2 mt-3`}>
+        <Text style={tw`text-white text-xl `}>Reset Password</Text>
+        </TouchableOpacity>
+      {console.log(message)}
+      <Text style={tw`mt-4 text-red-500`}>{message}</Text>
     </View>
   );
 };

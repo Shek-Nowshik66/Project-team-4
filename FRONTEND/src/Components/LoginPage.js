@@ -1,16 +1,12 @@
 import React, { useState } from "react";
-import { View, Text, TextInput, TouchableOpacity, Image, ImageBackground, KeyboardAvoidingView, Button,Platform, useWindowDimensions } from "react-native";
+import { View, Text, TextInput, TouchableOpacity, Image, ImageBackground, KeyboardAvoidingView, Button, Platform, useWindowDimensions } from "react-native";
 import { FontAwesome } from "@expo/vector-icons"; // Import FontAwesome for the checkmark
 import tw from 'twrnc';
-import RegisterScreen from "./registration";
-import ResetPasswordScreen from "./passwordReset";
 
-const LoginPage = () => {
+const LoginPage = ({ navigation }) => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [rememberMe, setRememberMe] = useState(false);
-  const [showRegisterScreen, setShowRegisterScreen] = useState(false);
-  const [createPassword,setCreatePassword] = useState(false)
   const { width } = useWindowDimensions();
 
   const isLargeScreen = width >= 768; // Adjust for tablets/desktops
@@ -21,20 +17,12 @@ const LoginPage = () => {
     console.log("Remember Me:", rememberMe);
   };
 
-  const handlePress = () => {
-    setShowRegisterScreen(true);
-  };
-
-  const passwordHandlePress = () => {
-    setCreatePassword(true);
-  };
-
   return (
     <KeyboardAvoidingView
       behavior={Platform.OS === "ios" ? "padding" : "height"}
       style={tw`flex-1 bg-white p-5`}
     >
-      <View style={tw`${isLargeScreen ? 'flex-row' : 'flex-col'} flex-1`}> 
+      <View style={tw`${isLargeScreen ? 'flex-row' : 'flex-col'} flex-1`}>
         {/* Left Side (Image) */}
         <ImageBackground
           source={require('../../assets/tourism.png')}
@@ -84,10 +72,9 @@ const LoginPage = () => {
               </View>
               <Text style={tw`text-sm text-gray-700`}>Remember me</Text>
             </TouchableOpacity>
-            <TouchableOpacity>
-              {/* <Text style={tw`text-sm text-blue-600`}>Forgot password?</Text> */}
-              <button title="Forgot password" onPress = {passwordHandlePress}></button>
-              {createPassword && <ResetPasswordScreen />}
+            <TouchableOpacity style={tw`flex-row items-center`}
+              onPress={() => navigation.navigate('ResetPassword')}>
+              <Text style={tw`text-sm text-gray-700`}>Forgot Password</Text>
             </TouchableOpacity>
           </View>
 
@@ -99,9 +86,12 @@ const LoginPage = () => {
             <Text style={tw`text-white text-center font-bold`}>Sign In</Text>
           </TouchableOpacity>
 
-          {/* Continue with */}
-          <Button title="Create An Account" onPress={handlePress} />
-          {showRegisterScreen && <RegisterScreen />}
+          {/* Sign up Button */}
+          <TouchableOpacity
+            style={tw`bg-blue-600 py-2 w-full rounded-lg mt-4`}
+            onPress={() => navigation.navigate('Register')}>
+            <Text style={tw`text-white text-center font-bold`}>Sign Up</Text>
+          </TouchableOpacity>
           {/* Social Login */}
           <View style={tw`flex-row justify-center w-full`}>
             <TouchableOpacity style={tw`border border-gray-300 rounded-lg p-2 flex-row items-center mr-2`}>
@@ -119,11 +109,6 @@ const LoginPage = () => {
               <text style={tw`ml-2`}>Google</text>
             </TouchableOpacity>
           </View>
-
-          {/* Sign Up Link */}
-          <Text style={tw`text-center mt-5 text-gray-600`}>
-            Don't have an account? <Text style={tw`text-blue-600 font-bold`}>Sign Up</Text>
-          </Text>
         </View>
       </View>
     </KeyboardAvoidingView>
