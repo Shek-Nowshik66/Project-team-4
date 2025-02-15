@@ -1,10 +1,10 @@
-
 import { NavigationContainer } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
-import  LocationAccess from './src/Components/Locations';
+import LocationAccess from './src/Components/Locations';
 import LoginPage from './src/Components/LoginPage';
 import RegisterScreen from './src/Components/registration';
 import ResetPasswordScreen from './src/Components/passwordReset';
+
 
 const Stack = createStackNavigator();
 
