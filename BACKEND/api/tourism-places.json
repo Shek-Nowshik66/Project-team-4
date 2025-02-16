@@ -1,11 +1,11 @@
 [
     {
-        "placeName": "Rishikonda Beach",
+        "placeName": "Rushikonda Beach",
         "City/District": "Visakhapatnam",
         "Category": "Beach",
         "Latitude": 17.78,
         "Longitude": 83.385,
-        "images": [],
+        "images": ["konda/rushikonda.png","konda/rushikonda1.png"],
         "famousFor": "Golden sands, water sports like jet skiing and windsurfing, and mesmerizing scenic sunset views"
     },
     {
@@ -14,6 +14,7 @@
         "Category": "Beach",
         "Latitude": 17.653,
         "Longitude": 83.2767,
+        "images":["yarada/yarada_beach.png", "yarada/yarada_beach1.png", "yarada/yarada_beach2.png"],
         "famousFor": "Serene and secluded beach with lush green hills, golden sand, and a picturesque setting perfect for relaxation"
     },
     {
@@ -22,6 +23,7 @@
         "Category": "Beach",
         "Latitude": 17.89,
         "Longitude": 83.45,
+        "images":["bheemliBeach/bhimili_beach.png", "bheemliBeach/bhimili_beach1.png", "bheemliBeach/bhimili_beach2.png"],
         "famousFor": "Historic beach with colonial-era Dutch and British ruins, a lighthouse, and calm waters ideal for swimming"
     },
     {
@@ -54,6 +56,7 @@
         "Category": "Beach",
         "Latitude": 18.33,
         "Longitude": 84.13,
+        "images":["kalingapatnam/kalingapatnam_beach.png"],
         "famousFor": "Historic beach town with colonial-era remnants, scenic coastal views, and tranquil surroundings"
     },
     {
@@ -62,6 +65,7 @@
         "Category": "Beach",
         "Latitude": 17.7197,
         "Longitude": 83.3333,
+        "images":["rkBeach/rk_beach.png", "rkBeach/rk_beach1.png"],
         "famousFor": "Popular beach known for its lively atmosphere, submarine museum, parks, and food stalls"
     },
     {
@@ -70,6 +74,7 @@
         "Category": "Hill Station",
         "Latitude": 18.3333,
         "Longitude": 82.8667,
+        "images":["araku/araku-valley.png"],
         "famousFor": "Scenic coffee plantations, waterfalls, tribal culture, breathtaking landscapes, and cool weather all year round"
     },
     {
@@ -102,6 +107,7 @@
         "Category": "Hill Station",
         "Latitude": 17.5833,
         "Longitude": 81.7,
+        "images":["maredumilli/mardumilli_mountain.png"],
         "famousFor": "Dense forests, waterfalls, tribal culture, and serene nature retreats"
     },
     {
@@ -126,6 +132,7 @@
         "Category": "Cave",
         "Latitude": 18.2744,
         "Longitude": 83.0486,
+        "images":["burracaves/burra_caves.png"],
         "famousFor": "Ancient limestone caves with stunning stalactites, stalagmites, and a natural Shiva Lingam formation inside"
     },
     {
@@ -134,6 +141,7 @@
         "Category": "Temple",
         "Latitude": 17.7519,
         "Longitude": 83.2186,
+        "images":["simhachalam/simhachalam_narasimha_swamy_temple.png", "simhachalam/simhachalam_narasimha_swamy_temple1.png", "simhachalam/simhachalam_narasimha_swamy_temple2.png"],
         "famousFor": "Ancient Hindu temple dedicated to Lord Narasimha, known for its unique architecture blending Dravidian and Kalinga styles"
     },
     {
@@ -142,6 +150,7 @@
         "Category": "Temple",
         "Latitude": 17.2833,
         "Longitude": 82.3833,
+        "images":["annavaram/annavaram_temple.png", "annavaram/Satyanarayana-Swamy-Temple.png"],
         "famousFor": "Famous temple dedicated to Sri Satyanarayana Swamy, located on a hilltop with panoramic views"
     },
     {
@@ -377,14 +386,6 @@
         "Latitude": 17.7449,
         "Longitude": 83.3361,
         "famousFor": "A hilltop park with a massive statue of Shiva and Parvati, along with beautiful gardens"
-    },
-    {
-        "placeName": "Rushikonda Beach",
-        "City/District": "Visakhapatnam",
-        "Category": "Beach",
-        "Latitude": 17.78,
-        "Longitude": 83.385,
-        "famousFor": "Known for its golden sands and water sports, it's a popular spot for tourists"
     },
     {
         "placeName": "Katiki Waterfalls",
