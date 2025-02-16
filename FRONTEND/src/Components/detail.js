@@ -10,9 +10,9 @@ const Detail = () => {
   useEffect(() => {
     const fetchTours = async () => {
       try {
-        const response = await axios.get('http://127.0.0.1:8000/api/locations/1');
+        const response = await axios.get('http://127.0.0.1:8000/api/locations/');
         console.log(response.data)
-        setTourData(response.data["1"]);
+        setTourData(response.data);
         setLoading(false);
       } catch (err) {
         console.error("Error fetching tours:", err);
@@ -36,11 +36,11 @@ const Detail = () => {
     <ScrollView style={tw`p-4 bg-gray-100`}>
       {tourData && (
         <View style={tw`bg-white p-4 rounded-lg shadow-md mb-4`}>
-          {/* <Text style={tw`text-2xl font-bold mb-2`}>{tourData['Place Name']}</Text> */}
-          <Text style={tw`text-lg text-gray-600 mb-1`}>Category: {tourData.Category}</Text>
-          {/* <Text style={tw`text-lg text-gray-600 mb-1`}>City/District: {tourData['City/District']}</Text>
-          <Text style={tw`text-lg text-gray-600 mb-1`}>Famous For: {tourData['Famous For']}</Text> */}
-          <Text style={tw`text-lg text-gray-600`}>Location: {tourData.Latitude}, {tourData.Longitude}</Text>
+          <Text style={tw`text-2xl font-bold mb-2`}>{tourData[0]['placeName']}</Text>
+          <Text style={tw`text-lg text-gray-600 mb-1`}>Category: {tourData[0].Category}</Text>
+          <Text style={tw`text-lg text-gray-600 mb-1`}>City/District: {tourData[0]['City/District']}</Text>
+          <Text style={tw`text-lg text-gray-600 mb-1`}>Famous For: {tourData[0]['famousFor']}</Text>
+          <Text style={tw`text-lg text-gray-600`}>Location: {tourData[0].Latitude}, {tourData[0].Longitude}</Text>
         </View>
       )}
     </ScrollView>
