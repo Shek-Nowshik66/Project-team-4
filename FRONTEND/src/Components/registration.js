@@ -3,7 +3,7 @@ import { View, TextInput, Button, Text, TouchableOpacity } from 'react-native';
 import axios from 'axios';
 import tw from 'twrnc';
 
-const RegisterScreen = () => {
+const RegisterScreen = ({navigation}) => {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [message, setMessage] = useState('');
@@ -11,7 +11,7 @@ const RegisterScreen = () => {
   const registerUser = async () => {
     try {
       const response = await axios.post('http://your-backend-url/auth/users/', {
-        email, 
+        email,
         password,
       });
       setMessage('User registered successfully');
@@ -37,10 +37,10 @@ const RegisterScreen = () => {
         value={password}
         onChangeText={setPassword}
       />
-      <TouchableOpacity
-      onPress={registerUser} style={tw` bg-blue-500 border border-gray-300 rounded-lg p-2 w-0.4/2 mt-3`}>
-        <Text style={tw`text-white text-xl `}>Register</Text>
-        </TouchableOpacity>
+      <TouchableOpacity onPress={() => { registerUser(); navigation.navigate('Detail')}}
+        style={tw`bg-blue-500 border border-gray-300 rounded-lg p-2 w-0.4/2 mt-3`}>
+        <Text style={tw`text-white text-xl`}>Register</Text>
+      </TouchableOpacity>
       <Text>{message}</Text>
     </View>
   );
