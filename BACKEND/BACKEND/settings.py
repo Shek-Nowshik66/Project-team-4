@@ -35,7 +35,6 @@ INSTALLED_APPS = [
     'rest_framework',
     'djoser',
     'rest_framework.authtoken',
-    'django.contrib.auth',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
