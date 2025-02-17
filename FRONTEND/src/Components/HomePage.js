@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { View, Text, FlatList, ActivityIndicator, StyleSheet } from "react-native";
+import { View, Text, ActivityIndicator, StyleSheet } from "react-native";
 import axios from "axios";
 
 const Locations = () => {
@@ -29,18 +29,14 @@ const Locations = () => {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Locations</Text>
-      <FlatList
-        data={locations}
-        keyExtractor={(item, index) => item?.id?.toString() || index.toString()}
-        renderItem={({ item }) => (
-          <View style={styles.item}>
-            <Text style={styles.text}>ID: {item?.id ?? "N/A"}</Text>
-            <Text style={styles.text}>Name: {item?.name ?? "Unknown"}</Text>
-            <Text style={styles.text}>Latitude: {item?.latitude ?? "N/A"}</Text>
-            <Text style={styles.text}>Longitude: {item?.longitude ?? "N/A"}</Text>
-          </View>
-        )}
-      />
+      {locations.map((item, index) => (
+        <View key={item?.id ?? index} style={styles.item}>
+          <Text style={styles.text}>ID: {item?.id ?? "N/A"}</Text>
+          <Text style={styles.text}>Name: {item?.name ?? "Unknown"}</Text>
+          <Text style={styles.text}>Latitude: {item?.latitude ?? "N/A"}</Text>
+          <Text style={styles.text}>Longitude: {item?.longitude ?? "N/A"}</Text>
+        </View>
+      ))}
     </View>
   );
 };
