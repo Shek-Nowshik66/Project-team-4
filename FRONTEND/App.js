@@ -2,6 +2,7 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
 import LocationAccess from './src/Components/Locations';
 import LoginPage from './src/Components/LoginPage';
+import Location from './src/Components/HomePage';
 import RegisterScreen from './src/Components/registration';
 import ResetPasswordScreen from './src/Components/passwordReset';
 import Detail from './src/Components/detail';
@@ -12,7 +13,8 @@ const Stack = createStackNavigator();
 export default function App() {
   return (
     <NavigationContainer>
-      <Stack.Navigator initialRouteName="Detail">
+      <Stack.Navigator initialRouteName="Home">
+        <Stack.Screen name="Home" component={Location} />
         <Stack.Screen name="Location" component={LocationAccess} />
         <Stack.Screen name="Login" component={LoginPage} />
         <Stack.Screen name="Register" component={RegisterScreen} />

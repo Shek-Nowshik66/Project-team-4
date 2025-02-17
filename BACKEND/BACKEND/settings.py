@@ -60,10 +60,16 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
-    "corsheaders.middleware.CorsMiddleware",
+    'corsheaders.middleware.CorsMiddleware',
+    'django.middleware.common.CommonMiddleware',
 ]
 
 CORS_ALLOW_ALL_ORIGINS = True
+CORS_ALLOWED_ORIGINS = [
+    "http://localhost:8081",
+    "http://127.0.0.1:8081",
+]
+
 
 ROOT_URLCONF = 'BACKEND.urls'
 
@@ -90,8 +96,8 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'clg_project4',  # Your database name
-        'USER':  os.environ.get('DB_USERNAME','myuser'),           # Your database user
-        'PASSWORD': os.environ.get('DB_PASSWORD','mypassword'),   # Your database password
+        'USER': "postgres",         # Your database user
+        'PASSWORD': "mouli@143",   # Your database password
         'HOST': 'localhost',        # Change if using a remote DB
         'PORT': '5432',             # Default PostgreSQL port
     }
