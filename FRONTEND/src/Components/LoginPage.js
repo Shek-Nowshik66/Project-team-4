@@ -61,7 +61,7 @@ const LoginPage = ({ navigation }) => {
               {/* Sign In Button */}
               <View style={tw`flex-row justify-center w-full  flex-wrap`}>
                 <TouchableOpacity
-                  onPress={() => navigation.navigate('Detail')}
+                 onPress={() => navigation.replace('Navigation')} 
                   style={tw`bg-blue-700 py-3 w-1/3 rounded-lg mb-4 mr-2 shadow-md`}
                 >
                   <Text style={tw`text-white text-center font-bold text-base`}>Sign In</Text>

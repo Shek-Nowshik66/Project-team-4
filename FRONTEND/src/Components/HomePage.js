@@ -3,7 +3,7 @@ import { View, Text, ActivityIndicator, ScrollView } from "react-native";
 import axios from "axios";
 import tw from "twrnc";
 
-const Locations = () => {
+const HomeScreen = () => {
   const [locations, setLocations] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
@@ -46,4 +46,4 @@ const Locations = () => {
   );
 };
 
-export default Locations;
+export default HomeScreen;
