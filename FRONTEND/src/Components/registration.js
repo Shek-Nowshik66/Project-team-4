@@ -95,7 +95,7 @@ const RegisterPage = ({ navigation }) => {
         >
           <View
             style={{
-              backgroundColor: "white",
+              backgroundColor: 'lightblue',
               padding: 24,
               borderRadius: 12,
               width: "100%",
