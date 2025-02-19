@@ -9,21 +9,25 @@ import {
   KeyboardAvoidingView,
   Platform,
   ScrollView,
-  Keyboard
+  Keyboard,
+  TouchableOpacity
 } from "react-native";
 import { FontAwesome } from "@expo/vector-icons";
 import tw from "twrnc";
+import axios from 'axios'; // Make sure to import axios
+
+const API_URL = 'http://127.0.0.1/api/';
 
 const RegisterPage = ({ navigation }) => {
   const [userData, setUserData] = useState({
-    firstName: "",
-    lastName: "",
+    username: "",
     email: "",
     password: "",
     confirmPassword: "",
   });
 
   const [agreeTerms, setAgreeTerms] = useState(false);
+  const [error, setError] = useState(null); // Define the error state
 
   const handleInputChange = (field, value) => {
     setUserData((prevState) => ({
@@ -32,10 +36,26 @@ const RegisterPage = ({ navigation }) => {
     }));
   };
 
-  const handleSignUp = () => {
-    const { firstName, lastName, email, password, confirmPassword } = userData;
+  const handleRegister = async () => {
+    try {
+      const response = await axios.post(`${API_URL}register/`, {
+        username: userData.username,
+        email: userData.email,
+        password: userData.password,
+      });
+      console.log('Registration successful:', response.data);
+      navigation.navigate('LoginPage');
+    } catch (err) {
+      const errorMessage = err.response ? err.response.data.error : 'Registration failed';
+      setError(errorMessage);
+      console.error('Registration error:', err);
+    }
+  };
 
-    if (!firstName || !lastName || !email || !password || !confirmPassword) {
+  const handleSignUp = () => {
+    const { username, email, password, confirmPassword } = userData;
+
+    if (!username || !email || !password || !confirmPassword) {
       alert("❌ All fields are required!");
       return;
     }
@@ -95,17 +115,9 @@ const RegisterPage = ({ navigation }) => {
 
             <TextInput
               style={tw`border border-gray-300 rounded-lg p-2 w-full mt-3`}
-              placeholder="First Name"
-              value={userData.firstName}
-              onChangeText={(text) => handleInputChange("firstName", text)}
-              autoCapitalize="words"
-            />
-
-            <TextInput
-              style={tw`border border-gray-300 rounded-lg p-2 w-full mt-3`}
-              placeholder="Last Name"
-              value={userData.lastName}
-              onChangeText={(text) => handleInputChange("lastName", text)}
+              placeholder="User Name"
+              value={userData.username}
+              onChangeText={(text) => handleInputChange("username", text)}
               autoCapitalize="words"
             />
 
@@ -149,7 +161,7 @@ const RegisterPage = ({ navigation }) => {
             </Pressable>
 
             <Pressable
-              onPress={handleSignUp}
+              onPress={handleSignUp && handleRegister}
               style={tw`bg-blue-700 py-2 w-full rounded-lg mb-4`}
             >
               <Text style={tw`text-white text-center font-bold`}>Sign Up</Text>
@@ -164,25 +176,21 @@ const RegisterPage = ({ navigation }) => {
               </Pressable>
             </View>
 
-            <View style={tw`flex-row justify-center w-full mt-4`}>
-              {[
-                {
-                  label: "Facebook",
-                  uri: "https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg",
-                },
-                {
-                  label: "Google",
-                  uri: "https://upload.wikimedia.org/wikipedia/commons/0/09/Google_Logo.svg",
-                },
-              ].map(({ label, uri }, index) => (
-                <Pressable
-                  key={index}
-                  style={tw`border border-gray-300 rounded-lg p-2 flex-row items-center mx-1`}
-                >
-                  <Image source={{ uri }} style={tw`w-6 h-6`} />
-                  <Text style={tw`ml-2`}>{label}</Text>
-                </Pressable>
-              ))}
+            <View style={tw`flex-row justify-center w-full pt-4`}>
+              <TouchableOpacity style={tw`border border-gray-300 rounded-lg p-2 flex-row items-center mr-2`}>
+                <Image
+                  source={{ uri: "https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" }}
+                  style={tw`w-6 h-6`}
+                />
+                <Text style={tw`ml-2`}>Facebook</Text>
+              </TouchableOpacity>
+              <TouchableOpacity style={tw`border border-gray-300 rounded-lg p-2 flex-row items-center`}>
+                <Image
+                  source={require("../../public/svgImages/google.svg")}
+                  style={tw`w-6 h-6`}
+                />
+                <Text style={tw`ml-2`}>Google</Text>
+              </TouchableOpacity>
             </View>
           </View>
         </ScrollView>

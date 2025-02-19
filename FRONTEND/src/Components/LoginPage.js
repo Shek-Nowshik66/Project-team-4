@@ -83,7 +83,7 @@ const LoginPage = ({ navigation }) => {
                 </TouchableOpacity>
                 <TouchableOpacity style={tw`border border-gray-300 rounded-lg p-2 flex-row items-center`}>
                   <Image
-                    source={{ uri: "https://upload.wikimedia.org/wikipedia/commons/0/09/Google_Logo.svg" }}
+                    source={require("../../public/svgImages/google.svg")}
                     style={tw`w-6 h-6`}
                   />
                   <Text style={tw`ml-2`}>Google</Text>
