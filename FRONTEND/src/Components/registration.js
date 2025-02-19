@@ -95,7 +95,7 @@ const RegisterPage = ({ navigation }) => {
         >
           <View
             style={{
-              backgroundColor: 'lightblue',
+              backgroundColor: '#DCFCE7',
               padding: 24,
               borderRadius: 12,
               width: "100%",
@@ -114,7 +114,7 @@ const RegisterPage = ({ navigation }) => {
             </Text>
 
             <TextInput
-              style={tw`border border-gray-300 rounded-lg p-2 w-full mt-3`}
+              style={tw`border border-gray-300 rounded-lg  p-2 w-full mt-3`}
               placeholder="User Name"
               value={userData.username}
               onChangeText={(text) => handleInputChange("username", text)}
@@ -122,7 +122,7 @@ const RegisterPage = ({ navigation }) => {
             />
 
             <TextInput
-              style={tw`border border-gray-300 rounded-lg p-2 w-full mt-3`}
+              style={tw`border border-gray-300 rounded-lg  p-2 w-full mt-3`}
               placeholder="Enter your email"
               value={userData.email}
               onChangeText={(text) => handleInputChange("email", text)}
@@ -131,7 +131,7 @@ const RegisterPage = ({ navigation }) => {
             />
 
             <TextInput
-              style={tw`border border-gray-300 rounded-lg p-2 w-full mt-3`}
+              style={tw`border border-gray-300 rounded-lg  p-2 w-full mt-3`}
               placeholder="Enter your password"
               secureTextEntry
               value={userData.password}
@@ -139,7 +139,7 @@ const RegisterPage = ({ navigation }) => {
             />
 
             <TextInput
-              style={tw`border border-gray-300 rounded-lg p-2 w-full mt-3`}
+              style={tw`border border-gray-300 rounded-lg  p-2 w-full mt-3`}
               placeholder="Confirm your password"
               secureTextEntry
               value={userData.confirmPassword}
@@ -162,7 +162,7 @@ const RegisterPage = ({ navigation }) => {
 
             <Pressable
               onPress={handleSignUp && handleRegister}
-              style={tw`bg-blue-700 py-2 w-full rounded-lg mb-4`}
+              style={tw`bg-blue-700 py-2 w-1/2 self-center rounded-lg bg-blue  mb-4`}
             >
               <Text style={tw`text-white text-center font-bold`}>Sign Up</Text>
             </Pressable>
@@ -177,14 +177,14 @@ const RegisterPage = ({ navigation }) => {
             </View>
 
             <View style={tw`flex-row justify-center w-full pt-4`}>
-              <TouchableOpacity style={tw`border border-gray-300 rounded-lg p-2 flex-row items-center mr-2`}>
+              <TouchableOpacity style={tw`border border-gray-300 rounded-lg  p-2 flex-row items-center mr-2`}>
                 <Image
                   source={{ uri: "https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" }}
                   style={tw`w-6 h-6`}
                 />
                 <Text style={tw`ml-2`}>Facebook</Text>
               </TouchableOpacity>
-              <TouchableOpacity style={tw`border border-gray-300 rounded-lg p-2 flex-row items-center`}>
+              <TouchableOpacity style={tw`border border-gray-300 rounded-lg  p-2 flex-row items-center`}>
                 <Image
                   source={require("../../public/svgImages/google.svg")}
                   style={tw`w-6 h-6`}
