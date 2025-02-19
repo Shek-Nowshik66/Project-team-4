@@ -14,7 +14,7 @@ const Stack = createStackNavigator();
 export default function App() {
   return (
     <NavigationContainer>
-      <Stack.Navigator initialRouteName="RegisterPage">
+      <Stack.Navigator initialRouteName="Login">
         <Stack.Screen name="Home" component={Location} />
         <Stack.Screen name="Location" component={LocationAccess} />
         <Stack.Screen name="Login" component={LoginPage} />

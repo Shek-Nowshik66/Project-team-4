@@ -13,7 +13,7 @@ const LoginScreen = ({ navigation }) => {
 
   const handleLogin = async () => {
     try {
-      const response = await axios.post(`${ API_URL }login/`, {
+      const response = await axios.post(`${API_URL}login/`, {
         username,
         password,
       });

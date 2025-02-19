@@ -1,7 +1,7 @@
 [
     {
         "placeName": "Rushikonda Beach",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Beach",
         "Latitude": 17.78,
         "Longitude": 83.385,
@@ -10,7 +10,7 @@
     },
     {
         "placeName": "Yarada Beach",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Beach",
         "Latitude": 17.653,
         "Longitude": 83.2767,
@@ -19,7 +19,7 @@
     },
     {
         "placeName": "Bheemili Beach",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Beach",
         "Latitude": 17.89,
         "Longitude": 83.45,
@@ -28,7 +28,7 @@
     },
     {
         "placeName": "Appikonda Beach",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Beach",
         "Latitude": 17.599,
         "Longitude": 83.1185,
@@ -36,7 +36,7 @@
     },
     {
         "placeName": "Gangavaram Beach",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Beach",
         "Latitude": 17.65,
         "Longitude": 83.2667,
@@ -44,7 +44,7 @@
     },
     {
         "placeName": "Jodugulla Palem Beach",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Beach",
         "Latitude": 17.75,
         "Longitude": 83.3833,
@@ -52,7 +52,7 @@
     },
     {
         "placeName": "Kalingapatnam Beach",
-        "City/District": "Srikakulam",
+        "City": "Srikakulam",
         "Category": "Beach",
         "Latitude": 18.33,
         "Longitude": 84.13,
@@ -61,7 +61,7 @@
     },
     {
         "placeName": "RK Beach",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Beach",
         "Latitude": 17.7197,
         "Longitude": 83.3333,
@@ -70,7 +70,7 @@
     },
     {
         "placeName": "Araku Valley",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Hill Station",
         "Latitude": 18.3333,
         "Longitude": 82.8667,
@@ -79,7 +79,7 @@
     },
     {
         "placeName": "Lambasingi",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Hill Station",
         "Latitude": 18.35,
         "Longitude": 82.58,
@@ -87,7 +87,7 @@
     },
     {
         "placeName": "Vanjangi Hills",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Hill Station",
         "Latitude": 18.2833,
         "Longitude": 82.85,
@@ -95,7 +95,7 @@
     },
     {
         "placeName": "Horsley Hills",
-        "City/District": "Chittoor",
+        "City": "Chittoor",
         "Category": "Hill Station",
         "Latitude": 13.66,
         "Longitude": 78.4,
@@ -103,7 +103,7 @@
     },
     {
         "placeName": "Maredumilli",
-        "City/District": "East Godavari",
+        "City": "East Godavari",
         "Category": "Hill Station",
         "Latitude": 17.5833,
         "Longitude": 81.7,
@@ -112,7 +112,7 @@
     },
     {
         "placeName": "Papi Hills",
-        "City/District": "East Godavari",
+        "City": "East Godavari",
         "Category": "Hill Station",
         "Latitude": 17.5,
         "Longitude": 81.55,
@@ -120,7 +120,7 @@
     },
     {
         "placeName": "Talakona",
-        "City/District": "Chittoor",
+        "City": "Chittoor",
         "Category": "Hill Station",
         "Latitude": 13.85,
         "Longitude": 79.1167,
@@ -128,7 +128,7 @@
     },
     {
         "placeName": "Borra Caves",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Cave",
         "Latitude": 18.2744,
         "Longitude": 83.0486,
@@ -137,7 +137,7 @@
     },
     {
         "placeName": "Simhachalam Temple",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Temple",
         "Latitude": 17.7519,
         "Longitude": 83.2186,
@@ -146,7 +146,7 @@
     },
     {
         "placeName": "Annavaram Temple",
-        "City/District": "Kakinada",
+        "City": "Kakinada",
         "Category": "Temple",
         "Latitude": 17.2833,
         "Longitude": 82.3833,
@@ -155,7 +155,7 @@
     },
     {
         "placeName": "Sri Kurmam Temple",
-        "City/District": "Srikakulam",
+        "City": "Srikakulam",
         "Category": "Temple",
         "Latitude": 18.2833,
         "Longitude": 84.1333,
@@ -163,7 +163,7 @@
     },
     {
         "placeName": "Arasavalli Sun Temple",
-        "City/District": "Srikakulam",
+        "City": "Srikakulam",
         "Category": "Temple",
         "Latitude": 18.3,
         "Longitude": 83.9,
@@ -171,7 +171,7 @@
     },
     {
         "placeName": "Kanaka Durga Temple",
-        "City/District": "Vijayawada",
+        "City": "Vijayawada",
         "Category": "Temple",
         "Latitude": 16.5151,
         "Longitude": 80.6266,
@@ -179,7 +179,7 @@
     },
     {
         "placeName": "Tirupati Balaji Temple",
-        "City/District": "Tirupati",
+        "City": "Tirupati",
         "Category": "Temple",
         "Latitude": 13.6288,
         "Longitude": 79.4192,
@@ -187,7 +187,7 @@
     },
     {
         "placeName": "Srisailam Mallikarjuna Swamy Temple",
-        "City/District": "Srisailam",
+        "City": "Srisailam",
         "Category": "Temple",
         "Latitude": 16.0670,
         "Longitude": 78.9000,
@@ -195,7 +195,7 @@
     },
     {
         "placeName": "Lepakshi Temple",
-        "City/District": "Anantapur",
+        "City": "Anantapur",
         "Category": "Temple",
         "Latitude": 13.8197,
         "Longitude": 77.6033,
@@ -203,7 +203,7 @@
     },
     {
         "placeName": "Kanipakam Vinayaka Temple",
-        "City/District": "Chittoor",
+        "City": "Chittoor",
         "Category": "Temple",
         "Latitude": 13.55,
         "Longitude": 79.42,
@@ -211,7 +211,7 @@
     },
     {
         "placeName": "Srikalahasti Temple",
-        "City/District": "Chittoor",
+        "City": "Chittoor",
         "Category": "Temple",
         "Latitude": 13.75,
         "Longitude": 79.7,
@@ -219,7 +219,7 @@
     },
     {
         "placeName": "Kotappakonda Temple",
-        "City/District": "Guntur",
+        "City": "Guntur",
         "Category": "Temple",
         "Latitude": 16.3667,
         "Longitude": 80.55,
@@ -227,7 +227,7 @@
     },
     {
         "placeName": "Kalahasti Temple",
-        "City/District": "Chittoor",
+        "City": "Chittoor",
         "Category": "Temple",
         "Latitude": 13.75,
         "Longitude": 79.7,
@@ -236,7 +236,7 @@
 
     {
         "placeName": "Kondapalli Fort",
-        "City/District": "Vijayawada",
+        "City": "Vijayawada",
         "Category": "Fort",
         "Latitude": 16.5,
         "Longitude": 80.55,
@@ -244,7 +244,7 @@
     },
     {
         "placeName": "Gandikota Fort",
-        "City/District": "Kadapa",
+        "City": "Kadapa",
         "Category": "Fort",
         "Latitude": 14.8,
         "Longitude": 78.3,
@@ -252,7 +252,7 @@
     },
     {
         "placeName": "Kondaveedu Fort",
-        "City/District": "Guntur",
+        "City": "Guntur",
         "Category": "Fort",
         "Latitude": 16.2,
         "Longitude": 80.5,
@@ -260,7 +260,7 @@
     },
     {
         "placeName": "Vizianagaram Fort",
-        "City/District": "Vizianagaram",
+        "City": "Vizianagaram",
         "Category": "Fort",
         "Latitude": 18.1167,
         "Longitude": 83.4167,
@@ -268,7 +268,7 @@
     },
     {
         "placeName": "Undavalli Caves",
-        "City/District": "Vijayawada",
+        "City": "Vijayawada",
         "Category": "Cave",
         "Latitude": 16.5167,
         "Longitude": 80.6167,
@@ -276,7 +276,7 @@
     },
     {
         "placeName": "Belum Caves",
-        "City/District": "Kurnool",
+        "City": "Kurnool",
         "Category": "Cave",
         "Latitude": 15.0333,
         "Longitude": 77.7333,
@@ -284,7 +284,7 @@
     },
     {
         "placeName": "Kailasagiri",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Park",
         "Latitude": 17.7449,
         "Longitude": 83.3361,
@@ -292,7 +292,7 @@
     },
     {
         "placeName": "Indira Gandhi Zoological Park",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Park",
         "Latitude": 17.7444,
         "Longitude": 83.3044,
@@ -300,7 +300,7 @@
     },
     {
         "placeName": "Sivaji Park",
-        "City/District": "Visakh apatnam",
+        "City": "Visakhapatnam",
         "Category": "Park",
         "Latitude": 17.7478,
         "Longitude": 83.3206,
@@ -308,7 +308,7 @@
     },
     {
         "placeName": "VUDA Park",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Park",
         "Latitude": 17.7240,
         "Longitude": 83.3190,
@@ -317,7 +317,7 @@
 
     {
         "placeName": "Victory at Sea War Memorial",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Historical Site",
         "Latitude": 17.7186,
         "Longitude": 83.3204,
@@ -325,7 +325,7 @@
     },
     {
         "placeName": "Submarine Museum (INS Kursura)",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Museum",
         "Latitude": 17.7167,
         "Longitude": 83.3194,
@@ -333,7 +333,7 @@
     },
     {
         "placeName": "Bojjannakonda & Lingalakonda",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Historical Site",
         "Latitude": 17.7962,
         "Longitude": 83.1218,
@@ -341,7 +341,7 @@
     },
     {
         "placeName": "Sankaram Buddhist Complex",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Historical Site",
         "Latitude": 17.7956,
         "Longitude": 83.1209,
@@ -349,7 +349,7 @@
     },
     {
         "placeName": "Pulicat Lake",
-        "City/District": "Nellore",
+        "City": "Nellore",
         "Category": "Lake",
         "Latitude": 13.6333,
         "Longitude": 80.1833,
@@ -357,7 +357,7 @@
     },
     {
         "placeName": "Kolleru Lake",
-        "City/District": "West Godavari",
+        "City": "West Godavari",
         "Category": "Wildlife",
         "Latitude": 16.6167,
         "Longitude": 81.1833,
@@ -365,7 +365,7 @@
     },
     {
         "placeName": "Kondakarla Ava",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Lake",
         "Latitude": 17.5000,
         "Longitude": 82.8000,
@@ -373,7 +373,7 @@
     },
     {
         "placeName": "Dolphin's Nose",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Viewpoint",
         "Latitude": 17.7333,
         "Longitude": 83.3050,
@@ -381,7 +381,7 @@
     },
     {
         "placeName": "Kailasa Giri",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Park",
         "Latitude": 17.7449,
         "Longitude": 83.3361,
@@ -389,7 +389,7 @@
     },
     {
         "placeName": "Katiki Waterfalls",
-        "City/District": "Araku Valley",
+        "City": "Araku Valley",
         "Category": "Waterfall",
         "Latitude": 18.3000,
         "Longitude": 82.8000,
@@ -397,7 +397,7 @@
     },
     {
         "placeName": "Chandragiri Waterfalls",
-        "City/District": "Chandragiri, Chittoor District",
+        "City": "Chandragiri, Chittoor District",
         "Category": "Waterfall",
         "Latitude": 13.5000,
         "Longitude": 79.3167,
@@ -405,7 +405,7 @@
     },
     {
         "placeName": "Kothapalli Waterfalls",
-        "City/District": "Kothapalli, East Godavari District",
+        "City": "Kothapalli, East Godavari District",
         "Category": "Waterfall",
         "Latitude": 17.2000,
         "Longitude": 81.8000,
@@ -413,7 +413,7 @@
     },
     {
         "placeName": "Borra Waterfalls",
-        "City/District": "Near Borra Caves, Visakhapatnam District",
+        "City": "Near Borra Caves, Visakhapatnam District",
         "Category": "Waterfall",
         "Latitude": 18.2744,
         "Longitude": 83.0486,
@@ -421,7 +421,7 @@
     },
     {
         "placeName": "Talakona Waterfalls",
-        "City/District": "Talakona, Chittoor District",
+        "City": "Talakona, Chittoor District",
         "Category": "Waterfall",
         "Latitude": 13.8500,
         "Longitude": 79.1167,
@@ -429,7 +429,7 @@
     },
     {
         "placeName": "Mallela Theertham",
-        "City/District": "Near Nagarjunasagar, Nalgonda District",
+        "City": "Near Nagarjunasagar, Nalgonda District",
         "Category": "Waterfall",
         "Latitude": 16.0670,
         "Longitude": 78.9000,
@@ -437,7 +437,7 @@
     },
     {
         "placeName": "Peddaganjam Waterfalls",
-        "City/District": "Near Peddaganjam, East Godavari District",
+        "City": "Near Peddaganjam, East Godavari District",
         "Category": "Waterfall",
         "Latitude": 17.5000,
         "Longitude": 81.5500,
@@ -445,7 +445,7 @@
     },
     {
         "placeName": "Kundadri Waterfalls",
-        "City/District": "Kundadri Hills, near Agumbe, West Godavari District",
+        "City": "Kundadri Hills, near Agumbe, West Godavari District",
         "Category": "Waterfall",
         "Latitude": 13.5000,
         "Longitude": 79.2000,
@@ -453,7 +453,7 @@
     },
     {
         "placeName": "Nallamala Waterfalls",
-        "City/District": "Nallamala Hills, Prakasam District",
+        "City": "Nallamala Hills, Prakasam District",
         "Category": "Waterfall",
         "Latitude": 15.5000,
         "Longitude": 78.5000,
@@ -461,7 +461,7 @@
     },
     {
         "placeName": "Sankey Waterfalls",
-        "City/District": "Near Kakinada, East Godavari District",
+        "City": "Near Kakinada, East Godavari District",
         "Category": "Waterfall",
         "Latitude": 16.9500,
         "Longitude": 82.2500,
@@ -469,7 +469,7 @@
     },
     {
         "placeName": "Kothapalli Waterfalls",
-        "City/District": "Kothapalli, East Godavari District",
+        "City": "Kothapalli, East Godavari District",
         "Category": "Waterfall",
         "Latitude": 17.2000,
         "Longitude": 81.8000,
@@ -477,7 +477,7 @@
     },
     {
         "placeName": "Matsyadarshini Aquarium",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Aquarium",
         "Latitude": 17.7333,
         "Longitude": 83.3033,
@@ -485,7 +485,7 @@
     },
     {
         "placeName": "Visakha Museum",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Museum",
         "Latitude": 17.6880,
         "Longitude": 83.3030,
@@ -493,7 +493,7 @@
     },
     {
         "placeName": "Thotlakonda Buddhist Complex",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Historical Site",
         "Latitude": 17.7540,
         "Longitude": 83.2950,
@@ -501,7 +501,7 @@
     },
     {
         "placeName": "Anakapalle",
-        "City/District": "Anakapalle",
+        "City": "Anakapalle",
         "Category": "Town",
         "Latitude": 17.6833,
         "Longitude": 83.2167,
@@ -509,7 +509,7 @@
     },
     {
         "placeName": "Nehru Park",
-        "City/District": "Visakhapatnam",
+        "City": "Visakhapatnam",
         "Category": "Park",
         "Latitude": 17.7333,
         "Longitude": 83.3033,
@@ -517,7 +517,7 @@
     },
     {
         "placeName": "Amaravati Stupa",
-        "City/District" : "Amaravti",
+        "City" : "Amaravti",
         "Category": "Historical Site",
         "Latitude": 16.5183,
         "Longitude": 80.5553,
@@ -525,7 +525,7 @@
     },
     {
         "placeName" : "Telineelapuram",
-        "City/District" : "Srikakulam",
+        "City" : "Srikakulam",
         "Category" : "Sanctuaries",
         "Latitude": "18.5744",
         "Longitude": "84.2654",
@@ -533,7 +533,7 @@
         },
         {
         "placeName" : "Koringa",
-        "City/District" : "East Godavari",
+        "City" : "East Godavari",
         "Category" : "Sanctuaries",
         "Latitude": "16.8212",
         "Longitude": "82.2983",
@@ -541,7 +541,7 @@
         },
         {
         "placeName" : "Rollapadu",
-        "City/District" : "Nandyal",
+        "City" : "Nandyal",
         "Category" : "Sanctuaries",
         "Latitude": "15.7390",
         "Longitude": "78.3651",
@@ -549,7 +549,7 @@
         },
         {
         "placeName" : "Sri Venkateswara",
-        "City/District" : "Chittoor",
+        "City" : "Chittoor",
         "Category" : "Sanctuaries",
         "Latitude": "13.84",
         "Longitude": "79.41",

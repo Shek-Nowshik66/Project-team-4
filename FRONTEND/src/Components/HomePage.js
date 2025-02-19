@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
-import { View, Text, ActivityIndicator, StyleSheet } from "react-native";
+import { View, Text, ActivityIndicator, ScrollView } from "react-native";
 import axios from "axios";
+import tw from "twrnc";
 
 const Locations = () => {
   const [locations, setLocations] = useState([]);
@@ -23,56 +24,26 @@ const Locations = () => {
       });
   }, []);
 
-  if (loading) return <ActivityIndicator style={styles.loading} size="large" color="#0000ff" />;
-  if (error) return <Text style={styles.error}>Error: {error}</Text>;
+  if (loading) return <ActivityIndicator style={tw`flex-1 justify-center items-center`} size="large" color="#2563eb" />;
+  if (error) return <Text style={tw`text-red-500 text-center mt-4 text-lg font-semibold`}>Error: {error}</Text>;
 
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>Locations</Text>
-      {locations.map((item, index) => (
-        <View key={item?.id ?? index} style={styles.item}>
-          <Text style={styles.text}>ID: {item?.id ?? "N/A"}</Text>
-          <Text style={styles.text}>Name: {item?.name ?? "Unknown"}</Text>
-          <Text style={styles.text}>Latitude: {item?.latitude ?? "N/A"}</Text>
-          <Text style={styles.text}>Longitude: {item?.longitude ?? "N/A"}</Text>
+    <View style={tw`flex-1 bg-gray-100`}> 
+      <Text style={tw`text-2xl font-bold text-center text-gray-800 my-4`}>Locations</Text>
+      <ScrollView contentContainerStyle={tw`p-4`} style={tw`flex-1`}> 
+        <View style={tw`flex-row flex-wrap justify-between`}> 
+          {locations.map((item, index) => (
+            <View key={item?.id ?? index} style={tw`bg-white p-6 my-2 rounded-xl shadow-lg w-[48%] md:w-1/4 border border-gray-200`}> 
+              <Text style={tw`text-lg font-semibold text-gray-900 text-center mb-2`}>{item?.placeName ?? "Unknown"}</Text>
+              <Text style={tw`text-gray-600 text-center`}>📍 {item?.City ?? "N/A"}</Text>
+              <Text style={tw`text-gray-700 text-center italic my-2`}>{item?.famousFor ?? "N/A"}</Text>
+              <Text style={tw`text-gray-600 text-center`}>🌍 {item?.Latitude ?? "N/A"}, {item?.Longitude ?? "N/A"}</Text>
+            </View>
+          ))}
         </View>
-      ))}
+      </ScrollView>
     </View>
   );
 };
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    padding: 16,
-    backgroundColor: "#f8f9fa",
-  },
-  title: {
-    fontSize: 24,
-    fontWeight: "bold",
-    textAlign: "center",
-    marginBottom: 16,
-  },
-  loading: {
-    flex: 1,
-    justifyContent: "center",
-    alignItems: "center",
-  },
-  error: {
-    color: "red",
-    textAlign: "center",
-    marginTop: 16,
-  },
-  item: {
-    backgroundColor: "#ffffff",
-    padding: 16,
-    marginVertical: 8,
-    borderRadius: 8,
-    boxShadow: "0px 2px 4px rgba(0, 0, 0, 0.1)",
-  },
-  text: {
-    fontSize: 16,
-  },
-});
 
 export default Locations;
