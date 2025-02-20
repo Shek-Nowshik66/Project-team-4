@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-w&geqb5dcli&q4_($($+@_ne**3o#ja!*6wrpk%o#*&s$q82^e
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['localhost', '127.0.0.1']
+ALLOWED_HOSTS = []
 
 
 # Application definition
@@ -98,8 +98,8 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'clg_project4',  # Your database name
-        'USER': "myuser",         # Your database user
-        'PASSWORD': 'mypassword',   # Your database password
+        'USER': "postgres",         # Your database user //myuser
+        'PASSWORD': os.environ.get("DB_PASSWORD","mouli@143"),   # Your database password //mypassword
         'HOST': 'localhost',        # Change if using a remote DB
         'PORT': '5432',             # Default PostgreSQL port
     }

@@ -3,7 +3,7 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import HomeScreen from './HomePage';
 import BlogScreen from './blogscreen';
 import ExploreScreen from './explore';
-import Icon from 'react-native-vector-icons/MaterialIcons'; // Importing icon library
+import Icon from 'react-native-vector-icons/MaterialCommunityIcons'; // Using MaterialCommunityIcons
 
 const Tab = createBottomTabNavigator();
 
@@ -15,14 +15,14 @@ function MyTabs() {
           let iconName;
 
           if (route.name === 'Home') {
-            iconName = 'home'; // Home icon
+            iconName = 'home'; // Icon for home
           } else if (route.name === 'Blog') {
-            iconName = 'book'; // Blog icon
+            iconName = 'book'; // Icon for blog
           } else if (route.name === 'Explore') {
-            iconName = 'explore'; // Explore icon
-          }
+            iconName = 'earth'; // Icon for explore
+          } 
 
-          // Return the icon component
+          // Return the icon
           return <Icon name={iconName} size={size} color={color} />;
         },
         tabBarActiveTintColor: '#42a5f5',
