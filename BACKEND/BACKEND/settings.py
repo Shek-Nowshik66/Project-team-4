@@ -99,6 +99,8 @@ DATABASES = {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'clg_project4',  # Your database name
         'USER': "postgres",         # Your database user //myuser
+        # 'USER': "myuser" ,
+        # 'PASSWORD':"mypassword" ,
         'PASSWORD': os.environ.get("DB_PASSWORD","mouli@143"),   # Your database password //mypassword
         'HOST': 'localhost',        # Change if using a remote DB
         'PORT': '5432',             # Default PostgreSQL port
