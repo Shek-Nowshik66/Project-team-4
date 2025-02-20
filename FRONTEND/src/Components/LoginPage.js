@@ -20,7 +20,7 @@ const LoginPage = ({ navigation }) => {
         behavior={Platform.OS === "ios" ? "padding" : "height"}
         style={tw`flex-1 w-full`}
       >
-        <TouchableWithoutFeedback onPress={Keyboard.dismiss}>
+        {/* <TouchableWithoutFeedback onPress={Keyboard.dismiss} accessible={false}> */}
           <ScrollView contentContainerStyle={tw`flex-grow justify-center items-center w-full`}>
             <View style={tw`bg-green-100 p-6 rounded-xl shadow-2xl w-11/12 max-w-md opacity-95`}>
               <Text style={tw`text-2xl font-bold text-center text-blue-700`}>Welcome Back</Text>
@@ -32,6 +32,8 @@ const LoginPage = ({ navigation }) => {
                 placeholder="Enter your email"
                 value={email}
                 onChangeText={(text) => setEmail(text)}
+                editable={true}
+                selectTextOnFocus={true}
                 keyboardType="email-address"
                 autoCapitalize="none"
               />
@@ -61,7 +63,7 @@ const LoginPage = ({ navigation }) => {
               {/* Sign In Button */}
               <View style={tw`flex-row justify-center w-full  flex-wrap`}>
                 <TouchableOpacity
-                 onPress={() => navigation.replace('Navigation')} 
+                  onPress={() => navigation.replace('Navigation')}
                   style={tw`bg-blue-700 py-3 w-1/3 rounded-lg mb-4 mr-2 shadow-md`}
                 >
                   <Text style={tw`text-white text-center font-bold text-base`}>Sign In</Text>
@@ -94,7 +96,7 @@ const LoginPage = ({ navigation }) => {
               </View>
             </View>
           </ScrollView>
-        </TouchableWithoutFeedback>
+        {/* </TouchableWithoutFeedback> */}
       </KeyboardAvoidingView>
     </ImageBackground>
   );

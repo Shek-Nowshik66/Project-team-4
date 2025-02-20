@@ -16,8 +16,6 @@ import { FontAwesome } from "@expo/vector-icons";
 import tw from "twrnc";
 import axios from 'axios'; // Make sure to import axios
 
-const API_URL = 'http://127.0.0.1/api/';
-
 const RegisterPage = ({ navigation }) => {
   const [userData, setUserData] = useState({
     username: "",
@@ -35,6 +33,8 @@ const RegisterPage = ({ navigation }) => {
       [field]: value
     }));
   };
+
+  const API_URL = 'http://127.0.0.1:8000/api/'; // Update the port if necessary
 
   const handleRegister = async () => {
     try {
