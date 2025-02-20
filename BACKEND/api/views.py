@@ -1,4 +1,6 @@
 import json
+from rest_framework import status
+from rest_framework.decorators import api_view
 from django.http import JsonResponse
 from rest_framework.views import APIView
 from rest_framework import generics
@@ -7,6 +9,8 @@ from rest_framework.response import Response
 from rest_framework.permissions import AllowAny
 from django.contrib.auth import authenticate
 from .serializers import UserSerializer
+from .models import UserLocation
+from .serializers import UserLocationSerializer
 from .serializers import User
 
 class JSONDataView(APIView):
@@ -31,3 +35,13 @@ class LoginView(generics.GenericAPIView):
             token, created = Token.objects.get_or_create(user = user)
             return Response({'token' : token.key})
         return Response({'error' : 'Invalid Credentials'}, status = 400)
+
+@api_view(['POST'])
+def save_location(request):
+    serializer = UserLocationSerializer(data = request.data)
+    if serializer.is_valid():
+        serializer.save()
+        return Response(serializer.data, status = status.HTTP_201_CREATED)
+    else:
+        print(serializer.errors)
+        return Response(serializer.errors, status = status.HTTP_400_BAD_REQUEST)
