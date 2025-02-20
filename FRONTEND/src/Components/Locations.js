@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { View, Text, Button } from 'react-native';
 import * as Location from 'expo-location';
 import tw from 'twrnc';
-
+import axios from 'axios';
 
 export default function LocationAccess({navigation}) {
   const [permissionGranted, setPermissionGranted] = useState(false);
@@ -35,6 +35,10 @@ export default function LocationAccess({navigation}) {
       const { latitude, longitude } = currentLocation.coords;
       setLocation({ latitude, longitude });
       console.log(`Latitude: ${latitude}, Longitude: ${longitude}`);
+      await axios.post('http://127.0.0.1:8000/api/save-location/',{
+        "latitude" : latitude,
+        "longitude" : longitude,
+      })
       navigation.navigate('Login');
     } catch (error) {
       console.error('Error fetching location:', error);

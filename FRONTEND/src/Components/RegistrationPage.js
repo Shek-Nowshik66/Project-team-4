@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { View, TextInput, Button, Text } from 'react-native';
 import axios from 'axios';
 
-const API_URL = 'http://127.0.0.1/api/';
+const API_URL = 'http://127.0.0.1:8000/api/';
 
 const RegisterDisplay = ({ navigation }) => {
   const [username, setUsername] = useState('');

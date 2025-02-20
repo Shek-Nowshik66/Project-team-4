@@ -1,5 +1,6 @@
 from rest_framework import serializers
 from .models import Item
+from .models import UserLocation
 from django.contrib.auth import get_user_model
 
 class ItemSerializer(serializers.ModelSerializer):
@@ -20,3 +21,8 @@ class UserSerializer(serializers.ModelSerializer):
         user.set_password(validated_data['password'])
         user.save()
         return user
+
+class UserLocationSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = UserLocation
+        fields = ['latitude', 'longitude']

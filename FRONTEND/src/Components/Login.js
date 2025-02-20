@@ -4,7 +4,7 @@ import { View, TextInput, Button, Text } from 'react-native';
 import axios from 'axios';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-const API_URL = 'http://127.0.0.1/api/';
+const API_URL = 'http://127.0.0.1:8000/api/';
 
 const LoginScreen = ({ navigation }) => {
   const [username, setUsername] = useState('');
