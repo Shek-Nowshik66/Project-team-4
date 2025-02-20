@@ -2,7 +2,7 @@
 import React from 'react';
 import { View, Text, Button } from 'react-native';
 
-function HomeScreen({ navigation }) {
+function HomeScreen() {
   return (
    <View>
         <Text>Home Screen</Text>
