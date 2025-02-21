@@ -32,8 +32,6 @@ const LoginPage = ({ navigation }) => {
                 placeholder="Enter your email"
                 value={email}
                 onChangeText={(text) => setEmail(text)}
-                editable={true}
-                selectTextOnFocus={true}
                 keyboardType="email-address"
                 autoCapitalize="none"
               />
