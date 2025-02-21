@@ -3,6 +3,7 @@ import React from 'react';
 import { SafeAreaView } from 'react-native';
 import { NavigationContainer } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
+import tw from 'twrnc';
 import LocationAccess from './src/Components/Locations';
 import LoginPage from './src/Components/LoginPage';
 import RegisterScreen from './src/Components/registration';
@@ -11,14 +12,13 @@ import Navigation from './src/Components/Navigation';
 import RegisterDisplay from './src/Components/RegistrationPage';
 import LoginScreen from './src/Components/Login';
 
-
 const Stack = createStackNavigator();
 
 export default function App() {
   return (
     <NavigationContainer>
       <SafeAreaView style={{ flex: 1 }}>
-        <Stack.Navigator initialRouteName="Location">
+        <Stack.Navigator initialRouteName="Login" >
           <Stack.Screen name="Location" component={LocationAccess} />
           <Stack.Screen name="Login" component={LoginPage} />
           <Stack.Screen name="Register" component={RegisterScreen} />

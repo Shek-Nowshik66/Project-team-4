@@ -114,7 +114,7 @@ const RegisterPage = ({ navigation }) => {
             </Text>
 
             <TextInput
-              style={tw`border border-gray-300 rounded-lg  p-2 w-full mt-3`}
+              style={[tw`border border-gray-300 rounded-lg bg-white p-2 w-full mt-3 border border-green-500`, { elevation: 5 }]}
               placeholder="User Name"
               value={userData.username}
               onChangeText={(text) => handleInputChange("username", text)}
@@ -122,7 +122,7 @@ const RegisterPage = ({ navigation }) => {
             />
 
             <TextInput
-              style={tw`border border-gray-300 rounded-lg  p-2 w-full mt-3`}
+              style={[tw`border border-gray-300 rounded-lg bg-white  p-2 w-full mt-3 border border-green-500`, { elevation: 5 }]}
               placeholder="Enter your email"
               value={userData.email}
               onChangeText={(text) => handleInputChange("email", text)}
@@ -131,7 +131,7 @@ const RegisterPage = ({ navigation }) => {
             />
 
             <TextInput
-              style={tw`border border-gray-300 rounded-lg  p-2 w-full mt-3`}
+              style={[tw`border border-gray-300 rounded-lg bg-white p-2 w-full mt-3 border border-green-500`, { elevation: 5 }]}
               placeholder="Enter your password"
               secureTextEntry
               value={userData.password}
@@ -139,7 +139,7 @@ const RegisterPage = ({ navigation }) => {
             />
 
             <TextInput
-              style={tw`border border-gray-300 rounded-lg  p-2 w-full mt-3`}
+              style={[tw`border border-gray-300 rounded-lg bg-white p-2 w-full mt-3 border border-green-500`, { elevation: 5 }]}
               placeholder="Confirm your password"
               secureTextEntry
               value={userData.confirmPassword}
@@ -151,7 +151,7 @@ const RegisterPage = ({ navigation }) => {
               style={tw`flex-row items-center justify-start w-full my-4`}
             >
               <View
-                style={tw`w-5 h-5 border border-gray-400 rounded mr-2 flex items-center justify-center`}
+                style={tw`w-5 h-5 border border-gray-400 rounded mr-2 bg-white flex items-center justify-center`}
               >
                 {agreeTerms && <FontAwesome name="check" size={14} color="black" />}
               </View>

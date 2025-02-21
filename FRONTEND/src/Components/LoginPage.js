@@ -22,13 +22,13 @@ const LoginPage = ({ navigation }) => {
       >
         {/* <TouchableWithoutFeedback onPress={Keyboard.dismiss} accessible={false}> */}
           <ScrollView contentContainerStyle={tw`flex-grow justify-center items-center w-full`}>
-            <View style={tw`bg-green-100 p-6 rounded-xl shadow-2xl w-11/12 max-w-md opacity-95`}>
+            <View style={tw`bg-green-100 p-6 rounded-xl shadow-2xl w-11/12 max-w-md opacity-90`}>
               <Text style={tw`text-2xl font-bold text-center text-blue-700`}>Welcome Back</Text>
               <Text style={tw`text-gray-600 mt-2 mb-6 text-center text-base`}>Sign in to your Agyat Yatri account</Text>
 
               {/* Email Input */}
               <TextInput
-                style={tw`border border-gray-300 rounded-lg p-3 w-full text-base bg-white`}
+                style={[tw`rounded-lg p-2 w-full text-base bg-white border border-green-500 shadow-md focus:border-green-700`, { elevation: 5 }]}
                 placeholder="Enter your email"
                 value={email}
                 onChangeText={(text) => setEmail(text)}
@@ -38,7 +38,7 @@ const LoginPage = ({ navigation }) => {
 
               {/* Password Input */}
               <TextInput
-                style={tw`border border-gray-300 rounded-lg p-3 w-full mt-3 text-base bg-white`}
+                style={[tw`rounded-lg p-2 w-full mt-3 text-base bg-white border border-green-500 shadow-md focus:border-green-700 `,{ elevation: 5 }]}
                 placeholder="Enter your password"
                 secureTextEntry
                 value={password}
@@ -48,7 +48,7 @@ const LoginPage = ({ navigation }) => {
               {/* Remember Me & Forgot Password */}
               <View style={tw`flex-row items-center justify-between w-full my-4 flex-wrap`}>
                 <TouchableOpacity onPress={() => setRememberMe(!rememberMe)} style={tw`flex-row items-center`}>
-                  <View style={tw`w-5 h-5 border border-gray-400 rounded mr-2 flex items-center justify-center`}>
+                  <View style={tw`w-5 h-5 border border-gray-400 rounded mr-2 bg-white flex items-center justify-center`}>
                     {rememberMe && <FontAwesome name="check" size={14} color="black" />}
                   </View>
                   <Text style={tw`text-gray-700 text-base`}>Remember me</Text>
@@ -62,7 +62,7 @@ const LoginPage = ({ navigation }) => {
               <View style={tw`flex-row justify-center w-full  flex-wrap`}>
                 <TouchableOpacity
                   onPress={() => navigation.replace('Navigation')}
-                  style={tw`bg-blue-700 py-3 w-1/3 rounded-lg mb-4 mr-2 shadow-md`}
+                  style={tw`bg-blue-700 py-2 pt-1 pb-1 w-1/3 rounded-lg mb-4 mr-2 shadow-md`}
                 >
                   <Text style={tw`text-white text-center font-bold text-base`}>Sign In</Text>
                 </TouchableOpacity>
@@ -70,21 +70,21 @@ const LoginPage = ({ navigation }) => {
                 {/* Sign Up Button */}
                 <TouchableOpacity
                   onPress={() => navigation.navigate('Register')}
-                  style={tw`bg-blue-700 py-3 w-1/3 rounded-lg mb-4 shadow-md`}
+                  style={tw`bg-blue-700 py-2 pt-1 pb-1 w-1/3 rounded-lg mb-4 shadow-md`}
                 >
                   <Text style={tw`text-white text-center font-bold text-base`}>Sign Up</Text>
                 </TouchableOpacity>
               </View>
               {/* Social Media Buttons */}
               <View style={tw`flex-row justify-center w-full mt-3 flex-wrap`}>
-                <TouchableOpacity style={tw`border border-gray-300 rounded-lg p-3 flex-row items-center mr-2 shadow-md mb-2`}>
+                <TouchableOpacity style={tw`border border-gray-300 rounded-lg p-3 pt-1 pb-1 flex-row items-center mr-2 shadow-md mb-2`}>
                   <Image
                     source={{ uri: "https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" }}
                     style={tw`w-6 h-6`}
                   />
                   <Text style={tw`ml-2 text-gray-700 text-base`}>Facebook</Text>
                 </TouchableOpacity>
-                <TouchableOpacity style={tw`border border-gray-300 rounded-lg p-3 flex-row items-center shadow-md mb-2`}>
+                <TouchableOpacity style={tw`border border-gray-300 rounded-lg pr-3 pl-3 pt-2 pb-2 flex-row items-center shadow-md mb-2`}>
                   <Image
                     source={require("../../public/svgImages/google.svg")}
                     style={tw`w-6 h-6`}
