@@ -52,7 +52,7 @@ const RegisterPage = ({ navigation }) => {
   
 
   const handleSignUp = () => {
-    const { username, email, password, confirmPassword } = userData;
+    // const { username, email, password, confirmPassword } = userData;
 
     if (!username || !email || !password || !confirmPassword) {
       alert("❌ All fields are required!");
@@ -76,7 +76,7 @@ const RegisterPage = ({ navigation }) => {
     }
 
     alert("✅ Registration successful!");
-    navigation.navigate("Login");
+    handleRegister();
   };
 
   return (
@@ -160,7 +160,7 @@ const RegisterPage = ({ navigation }) => {
             </Pressable>
 
             <Pressable
-              onPress={handleRegister}
+              onPress={handleSignUp}
               style={tw`bg-blue-700 py-2 w-1/2 self-center rounded-lg bg-blue  mb-4`}
             >
               <Text style={tw`text-white text-center font-bold`}>Sign Up</Text>

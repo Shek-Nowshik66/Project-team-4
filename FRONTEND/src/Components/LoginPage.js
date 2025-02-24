@@ -10,6 +10,36 @@ const LoginPage = ({ navigation }) => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [rememberMe, setRememberMe] = useState(false);
+  // const [users, setUsers] = useState([]);
+  // const [loading, setLoading] = useState(false);
+
+  // const API_URL = "http://127.0.0.1:8000/api/register/";  // Change to your API URL
+
+  // // Fetch all registered users from API
+  // useEffect(() => {
+  //   axios.get(API_URL)
+  //     .then((response) => setUsers(response.data))
+  //     .catch((error) => console.error("Error fetching users:", error));
+  // }, []);
+
+  // const handleLogin = async () => {
+  //   if (!email || !password) {
+  //     Alert.alert("❌ Error", "Please enter email and password.");
+  //     return;
+  //   }
+
+  //   setLoading(true);
+  //   const user = users.find(u => u.email === email && u.password === password);
+
+  //   if (user) {
+  //     Alert.alert("✅ Success", "Login successful!");
+  //     navigation.replace("Navigation");  // Redirect to Home Page
+  //   } else {
+  //     Alert.alert("❌ Error", "Invalid email or password.");
+  //   }
+
+  //   setLoading(false);
+  // };
 
   return (
     <ImageBackground
@@ -23,8 +53,8 @@ const LoginPage = ({ navigation }) => {
         {/* <TouchableWithoutFeedback onPress={Keyboard.dismiss} accessible={false}> */}
           <ScrollView contentContainerStyle={tw`flex-grow justify-center items-center w-full`}>
             <View style={tw`bg-green-100 p-6 rounded-xl shadow-2xl w-11/12 max-w-md opacity-90`}>
-              <Text style={tw`text-2xl font-bold text-center text-blue-700`}>Welcome Back</Text>
-              <Text style={tw`text-gray-600 mt-2 mb-6 text-center text-base`}>Sign in to your Agyat Yatri account</Text>
+              <Text style={tw`text-2xl font-bold text-center text-blue-700 cursor-pointer `}>Welcome Back</Text>
+              <Text style={tw`text-gray-600 mt-2 mb-6 text-center text-base cursor-pointer`}>Sign in to your Agyat Yatri account</Text>
 
               {/* Email Input */}
               <TextInput
