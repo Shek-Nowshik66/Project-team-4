@@ -17,40 +17,39 @@ import tw from "twrnc";
 import axios from 'axios'; // Make sure to import axios
 
 const RegisterPage = ({ navigation }) => {
-  const [userData, setUserData] = useState({
-    username: "",
-    email: "",
-    password: "",
-    confirmPassword: "",
-  });
+  const [username, setUsername] = useState('');
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [confirmPassword, setConfirmPassword] = useState('');
+  const [error, setError] = useState('');
 
   const [agreeTerms, setAgreeTerms] = useState(false);
-  const [error, setError] = useState(null); // Define the error state
 
-  const handleInputChange = (field, value) => {
-    setUserData((prevState) => ({
-      ...prevState,
-      [field]: value
-    }));
-  };
+  
 
-  const API_URL = 'http://127.0.0.1:8000/api/'; // Update the port if necessary
+  // const API_URL = 'http://127.0.0.1:8000/api/register/'; // Update the port if necessary
 
   const handleRegister = async () => {
     try {
-      const response = await axios.post(`${API_URL}register/`, {
-        username: userData.username,
-        email: userData.email,
-        password: userData.password,
+      const response = await axios.post("http://127.0.0.1:8000/api/register/", {
+        username,
+        email,
+        password,
       });
-      console.log('Registration successful:', response.data);
-      navigation.navigate('LoginPage');
+  
+      console.log("Registration successful:", response.data);
+      navigation.navigate("Login");
     } catch (err) {
-      const errorMessage = err.response ? err.response.data.error : 'Registration failed';
-      setError(errorMessage);
-      console.error('Registration error:', err);
+      if (err.response) {
+        setError(err.response.data || "Registration failed");
+        console.error("Registration error:", err.response.data);
+      } else {
+        setError("Network error, please try again");
+        console.error("Registration error:", err);
+      }
     }
   };
+  
 
   const handleSignUp = () => {
     const { username, email, password, confirmPassword } = userData;
@@ -116,16 +115,16 @@ const RegisterPage = ({ navigation }) => {
             <TextInput
               style={[tw`border border-gray-300 rounded-lg bg-white p-2 w-full mt-3 border border-green-500`, { elevation: 5 }]}
               placeholder="User Name"
-              value={userData.username}
-              onChangeText={(text) => handleInputChange("username", text)}
+              value={username}
+              onChangeText={setUsername}
               autoCapitalize="words"
             />
 
             <TextInput
               style={[tw`border border-gray-300 rounded-lg bg-white  p-2 w-full mt-3 border border-green-500`, { elevation: 5 }]}
               placeholder="Enter your email"
-              value={userData.email}
-              onChangeText={(text) => handleInputChange("email", text)}
+              value={email}
+              onChangeText={setEmail}
               keyboardType="email-address"
               autoCapitalize="none"
             />
@@ -134,16 +133,16 @@ const RegisterPage = ({ navigation }) => {
               style={[tw`border border-gray-300 rounded-lg bg-white p-2 w-full mt-3 border border-green-500`, { elevation: 5 }]}
               placeholder="Enter your password"
               secureTextEntry
-              value={userData.password}
-              onChangeText={(text) => handleInputChange("password", text)}
+              value={password}
+              onChangeText={setPassword}
             />
 
             <TextInput
               style={[tw`border border-gray-300 rounded-lg bg-white p-2 w-full mt-3 border border-green-500`, { elevation: 5 }]}
               placeholder="Confirm your password"
               secureTextEntry
-              value={userData.confirmPassword}
-              onChangeText={(text) => handleInputChange("confirmPassword", text)}
+              value={confirmPassword}
+              onChangeText={setConfirmPassword}
             />
 
             <Pressable
@@ -161,7 +160,7 @@ const RegisterPage = ({ navigation }) => {
             </Pressable>
 
             <Pressable
-              onPress={handleSignUp && handleRegister}
+              onPress={handleRegister}
               style={tw`bg-blue-700 py-2 w-1/2 self-center rounded-lg bg-blue  mb-4`}
             >
               <Text style={tw`text-white text-center font-bold`}>Sign Up</Text>
