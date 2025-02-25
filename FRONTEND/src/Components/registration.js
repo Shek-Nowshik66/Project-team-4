@@ -14,7 +14,8 @@ import {
 } from "react-native";
 import { FontAwesome } from "@expo/vector-icons";
 import tw from "twrnc";
-import axios from 'axios'; // Make sure to import axios
+import axios from 'axios';
+import { SocialMedia } from "./SocialMedia";
 
 const RegisterPage = ({ navigation }) => {
   const [username, setUsername] = useState('');
@@ -176,23 +177,7 @@ const RegisterPage = ({ navigation }) => {
                 <Text style={tw`text-sm text-blue-600`}>Log In</Text>
               </Pressable>
             </View>
-
-            <View style={tw`flex-row justify-center w-full pt-4`}>
-              <TouchableOpacity style={tw`border border-gray-300 rounded-lg  p-2 flex-row items-center mr-2`}>
-                <Image
-                  source={{ uri: "https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" }}
-                  style={tw`w-6 h-6`}
-                />
-                <Text style={tw`ml-2`}>Facebook</Text>
-              </TouchableOpacity>
-              <TouchableOpacity style={tw`border border-gray-300 rounded-lg  p-2 flex-row items-center`}>
-                <Image
-                  source={require("../../public/svgImages/google.svg")}
-                  style={tw`w-6 h-6`}
-                />
-                <Text style={tw`ml-2`}>Google</Text>
-              </TouchableOpacity>
-            </View>
+            <SocialMedia />
           </View>
         </ScrollView>
       </KeyboardAvoidingView>
