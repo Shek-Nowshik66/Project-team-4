@@ -39,7 +39,7 @@ const LoginPage = ({ navigation }) => {
   return (
     <ImageBackground
       source={require('../../assets/tourism.png')}
-      style={tw`flex-1 justify-center items-center p-5 w-full h-full`}
+      style={tw`flex-1 justify-center items-center w-full h-full`}
     >
       <KeyboardAvoidingView
         behavior={Platform.OS === "ios" ? "padding" : "height"}
@@ -65,8 +65,8 @@ const LoginPage = ({ navigation }) => {
             elevation: 5,
           }}
         >
-          <Text style={tw`text-2xl font-bold text-center text-blue-700 cursor-pointer `}>Welcome Back</Text>
-          <Text style={tw`text-gray-600 mt-2 mb-6 text-center text-base cursor-pointer`}>Sign in to your Agyat Yatri account</Text>
+          <Text style={tw`text-2xl font-bold text-center text-blue-700  `}>Welcome Back</Text>
+          <Text style={tw`text-gray-600 mt-2 mb-6 text-center text-base `}>Sign in to your Agyat Yatri account</Text>
 
           {/* Email Input */}
           <TextInput

@@ -9,7 +9,7 @@ const BlogScreen = ({ navigation }) => {
   const [loading, setLoading] = useState(true);    // Loading state
   const [error, setError] = useState(null);        // Error state
   const [searchText, setSearchText] = useState('');
-  const [filteredLocations, setFilteredLocations] = useState([]); 
+  const [filteredLocations, setFilteredLocations] = useState([]);
 
   useEffect(() => {
     axios.get("http://127.0.0.1:8000/api/locations")
@@ -46,8 +46,8 @@ const BlogScreen = ({ navigation }) => {
           <Ionicons name="arrow-back" size={24} color="white" />
         </TouchableOpacity>
         <TextInput
-          style={tw`flex-1 ml-3 bg-white p-2 rounded-lg`}
-          placeholder="Search"
+          style={tw`flex-1 ml-3 bg-gray-800 text-white border border-gray-600 p-2 rounded-lg`}
+          placeholder="Search for places..."
           placeholderTextColor="gray"
           value={searchText}
           onChangeText={handleSearch}
