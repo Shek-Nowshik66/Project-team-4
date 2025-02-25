@@ -38,6 +38,7 @@ const RegisterPage = ({ navigation }) => {
       });
   
       console.log("Registration successful:", response.data);
+      alert("✅ Registration successful!");
       navigation.navigate("Login");
     } catch (err) {
       if (err.response) {
@@ -46,6 +47,8 @@ const RegisterPage = ({ navigation }) => {
       } else {
         setError("Network error, please try again");
         console.error("Registration error:", err);
+        alert("❌ Registration Unsuccessful!");
+
       }
     }
   };
@@ -75,7 +78,6 @@ const RegisterPage = ({ navigation }) => {
       return;
     }
 
-    alert("✅ Registration successful!");
     handleRegister();
   };
 

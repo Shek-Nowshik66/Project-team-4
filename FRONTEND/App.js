@@ -11,6 +11,7 @@ import ResetPasswordScreen from './src/Components/passwordReset';
 import Navigation from './src/Components/Navigation';  
 import RegisterDisplay from './src/Components/RegistrationPage';
 import LoginScreen from './src/Components/Login';
+import HomeScreen from './src/Components/HomePage';
 
 const Stack = createStackNavigator();
 
@@ -18,11 +19,12 @@ export default function App() {
   return (
     <NavigationContainer>
       <SafeAreaView style={{ flex: 1 }}>
-        <Stack.Navigator initialRouteName="Navigation" >
+        <Stack.Navigator initialRouteName="Login" >
           <Stack.Screen name="Location" component={LocationAccess} />
           <Stack.Screen name="Login" component={LoginPage} />
           <Stack.Screen name="Register" component={RegisterScreen} />
           <Stack.Screen name="ResetPassword" component={ResetPasswordScreen} />
+          <Stack.Screen name="Home" component={HomeScreen} />
 
           {/* bhaai register  and login*/}
           <Stack.Screen name="RegisterDisplay" component={RegisterDisplay} />
