@@ -728,100 +728,68 @@
     "Famous For": "Golden sands, fishing activities, and serene coastal views."
   },
   {
-    "placeName": "Pulicat Lake",
-    "City/District": "Nellore",
-    "Category": "Lake, Wildlife",
-    "Latitude": "13.5667",
-    "Longitude": "80.1500",
-    "famousFor": "Scenic lagoon known for flamingos and birds"
+    "place name": "Mypadu Beach",
+    "city/District": "Nellore",
+    "category": "Beach",
+    "latitude": "14.5000",
+    "longitude": "80.1700",
+    "famous For": "A pristine coastal stretch known for its golden sand, clear waters, and tranquility; ideal for relaxing, swimming, and enjoying beautiful sunsets."
   },
   {
-    "placeName": "Penchalakona Temple",
-    "City/District": "Nellore",
-    "Category": "Temple",
-    "Latitude": "14.2945",
-    "Longitude": "79.3216",
-    "famousFor": "Popular pilgrimage site dedicated to Lord Narasimha"
+    "place name": "Nelapattu Bird Sanctuary",
+    "city/District": "Nellore",
+    "category": "Bird Sanctuary",
+    "latitude": "13.9943",
+    "longitude": "79.9682",
+    "famous For": "One of the significant pelican habitats in India, hosting various migratory birds and offering excellent bird-watching opportunities."
   },
   {
-    "placeName": "Mypadu Beach",
-    "City/District": "Nellore",
-    "Category": "Beach",
-    "Latitude": "14.5000",
-    "Longitude": "80.1700",
-    "famousFor": "Serene beach for relaxation and water activities"
+    "place name": "Penna River",
+    "city/District": "Nellore",
+    "category": "River",
+    "latitude": "14.4500",
+    "longitude": "79.9667",
+    "famous For": "A major river flowing through southern India, providing water resources for agriculture and supporting local ecosystems."
   },
   {
-    "placeName": "Udayagiri Fort",
-    "City/District": "Nellore",
-    "Category": "Fort, Heritage",
-    "Latitude": "14.8833",
-    "Longitude": "79.3167",
-    "famousFor": "Historic fort with scenic views and old structures"
+    "place name": "Pulicat Lake",
+    "city/District": "Nellore",
+    "category": "Lake",
+    "latitude": "13.5544",
+    "longitude": "80.1711",
+    "famous For": "India's second-largest brackish water lagoon, a paradise for nature and bird lovers, especially during the migratory season."
   },
   {
-    "placeName": "Jonnawada Temple",
-    "City/District": "Nellore",
-    "Category": "Temple",
-    "Latitude": "14.4500",
-    "Longitude": "79.9667",
-    "famousFor": "Goddess Kamakshi temple, known for spiritual significance"
+    "place name": "Ranganatha Temple",
+    "city/District": "Nellore",
+    "category": "Religious Site",
+    "latitude": "14.4560",
+    "longitude": "79.9865",
+    "famous For": "A revered Hindu temple dedicated to Lord Vishnu, known for its intricate Dravidian architecture and spiritual significance."
   },
   {
-    "placeName": "Iskcon Temple Nellore",
-    "City/District": "Nellore",
-    "Category": "Temple",
-    "Latitude": "14.4426",
-    "Longitude": "79.9867",
-    "famousFor": "Krishna temple with beautiful architecture"
+    "place name": "Udayagiri Fort",
+    "city/District": "Nellore",
+    "category": "Historical Fort",
+    "latitude": "14.8833",
+    "longitude": "79.2833",
+    "famous For": "An ancient fort with historical significance, offering insights into regional history and architecture."
   },
   {
-    "placeName": "Narasimha Konda",
-    "City/District": "Nellore",
-    "Category": "Hill, Temple",
-    "Latitude": "14.5167",
-    "Longitude": "79.9667",
-    "famousFor": "Temple dedicated to Lord Narasimha on a hilltop"
+    "place name": "Penchalakona Temple",
+    "city/District": "Nellore",
+    "category": "Religious Site",
+    "latitude": "14.2000",
+    "longitude": "79.5000",
+    "famous For": "A sacred temple nestled in natural surroundings, attracting pilgrims and nature enthusiasts alike."
   },
   {
-    "placeName": "Katepalli Beach",
-    "City/District": "Nellore",
-    "Category": "Beach",
-    "Latitude": "14.6500",
-    "Longitude": "80.1500",
-    "famousFor": "Less crowded, scenic beach with golden sand"
-  },
-  {
-    "placeName": "Venkatagiri Fort",
-    "City/District": "Nellore",
-    "Category": "Fort, Heritage",
-    "Latitude": "13.9600",
-    "Longitude": "79.5833",
-    "famousFor": "Historical fort with intricate carvings"
-  },
-  {
-    "placeName": "Somasila Dam",
-    "City/District": "Nellore",
-    "Category": "Dam, Nature",
-    "Latitude": "14.6500",
-    "Longitude": "79.3167",
-    "famousFor": "Major irrigation dam with scenic surroundings"
-  },
-  {
-    "placeName": "Ramathirtham Beach",
-    "City/District": "Nellore",
-    "Category": "Beach",
-    "Latitude": "14.5300",
-    "Longitude": "80.1700",
-    "famousFor": "Peaceful beach ideal for picnics"
-  },
-  {
-    "placeName": "Ramatheertham Temple",
-    "City/District": "Nellore",
-    "Category": "Temple",
-    "Latitude": "14.5267",
-    "Longitude": "79.9999",
-    "famousFor": "Ancient temple with historical importance"
+    "place name": "Venkatagiri Fort",
+    "city/District": "Nellore",
+    "category": "Historical Fort",
+    "latitude": "13.9600",
+    "longitude": "79.5800",
+    "famous For": "A historic fort showcasing architectural grandeur, reflecting the rich cultural heritage of the region."
   },
   {
     "place name": "Tirupati Balaji Temple",
@@ -880,9 +848,9 @@
     "famous For": "A vast national park with rich biodiversity, housing several rare species of flora and fauna."
   },
   {
-    "place name": "Sri Varasidhi Vinayaka Swamy Temple",
+    "place name": "Kanipakam",
     "city/District": "Chittoor",
-    "category": "Temple",
+      "category": "Temple",
     "latitude": "13.2020",
     "longitude": "79.0886",
     "famous For": "Ancient temple dedicated to Lord Ganesha, known for its self-manifested idol."
