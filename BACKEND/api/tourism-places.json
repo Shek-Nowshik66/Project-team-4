@@ -1,558 +1,1202 @@
 [
-    {
-        "placeName": "Rushikonda Beach",
-        "City": "Visakhapatnam",
-        "Category": "Beach",
-        "Latitude": 17.78,
-        "Longitude": 83.385,
-        "images": ["konda/rushikonda.png","konda/rushikonda1.png"],
-        "famousFor": "Golden sands, water sports like jet skiing and windsurfing, and mesmerizing scenic sunset views"
-    },
-    {
-        "placeName": "Yarada Beach",
-        "City": "Visakhapatnam",
-        "Category": "Beach",
-        "Latitude": 17.653,
-        "Longitude": 83.2767,
-        "images":["yarada/yarada_beach.png", "yarada/yarada_beach1.png", "yarada/yarada_beach2.png"],
-        "famousFor": "Serene and secluded beach with lush green hills, golden sand, and a picturesque setting perfect for relaxation"
-    },
-    {
-        "placeName": "Bheemili Beach",
-        "City": "Visakhapatnam",
-        "Category": "Beach",
-        "Latitude": 17.89,
-        "Longitude": 83.45,
-        "images":["bheemliBeach/bhimili_beach.png", "bheemliBeach/bhimili_beach1.png", "bheemliBeach/bhimili_beach2.png"],
-        "famousFor": "Historic beach with colonial-era Dutch and British ruins, a lighthouse, and calm waters ideal for swimming"
-    },
-    {
-        "placeName": "Appikonda Beach",
-        "City": "Visakhapatnam",
-        "Category": "Beach",
-        "Latitude": 17.599,
-        "Longitude": 83.1185,
-        "famousFor": "Peaceful beach near an ancient Shiva temple, famousFor its religious significance and scenic beauty"
-    },
-    {
-        "placeName": "Gangavaram Beach",
-        "City": "Visakhapatnam",
-        "Category": "Beach",
-        "Latitude": 17.65,
-        "Longitude": 83.2667,
-        "famousFor": "Unspoiled beach with scenic palm groves and stunning blue waters, perfect for solitude"
-    },
-    {
-        "placeName": "Jodugulla Palem Beach",
-        "City": "Visakhapatnam",
-        "Category": "Beach",
-        "Latitude": 17.75,
-        "Longitude": 83.3833,
-        "famousFor": "Calm and less crowded beach, perfect for morning walks and relaxation"
-    },
-    {
-        "placeName": "Kalingapatnam Beach",
-        "City": "Srikakulam",
-        "Category": "Beach",
-        "Latitude": 18.33,
-        "Longitude": 84.13,
-        "images":["kalingapatnam/kalingapatnam_beach.png"],
-        "famousFor": "Historic beach town with colonial-era remnants, scenic coastal views, and tranquil surroundings"
-    },
-    {
-        "placeName": "RK Beach",
-        "City": "Visakhapatnam",
-        "Category": "Beach",
-        "Latitude": 17.7197,
-        "Longitude": 83.3333,
-        "images":["rkBeach/rk_beach.png", "rkBeach/rk_beach1.png"],
-        "famousFor": "Popular beach known for its lively atmosphere, submarine museum, parks, and food stalls"
-    },
-    {
-        "placeName": "Araku Valley",
-        "City": "Visakhapatnam",
-        "Category": "Hill Station",
-        "Latitude": 18.3333,
-        "Longitude": 82.8667,
-        "images":["araku/araku-valley.png"],
-        "famousFor": "Scenic coffee plantations, waterfalls, tribal culture, breathtaking landscapes, and cool weather all year round"
-    },
-    {
-        "placeName": "Lambasingi",
-        "City": "Visakhapatnam",
-        "Category": "Hill Station",
-        "Latitude": 18.35,
-        "Longitude": 82.58,
-        "famousFor": "Often called the 'Kashmir of Andhra Pradesh', known for its cold weather and misty hills"
-    },
-    {
-        "placeName": "Vanjangi Hills",
-        "City": "Visakhapatnam",
-        "Category": "Hill Station",
-        "Latitude": 18.2833,
-        "Longitude": 82.85,
-        "famousFor": "Misty sunrise viewpoint at high altitude, offering a cloud bed experience"
-    },
-    {
-        "placeName": "Horsley Hills",
-        "City": "Chittoor",
-        "Category": "Hill Station",
-        "Latitude": 13.66,
-        "Longitude": 78.4,
-        "famousFor": "Lush green landscapes, scenic viewpoints, and a cool climate, ideal for nature lovers"
-    },
-    {
-        "placeName": "Maredumilli",
-        "City": "East Godavari",
-        "Category": "Hill Station",
-        "Latitude": 17.5833,
-        "Longitude": 81.7,
-        "images":["maredumilli/mardumilli_mountain.png"],
-        "famousFor": "Dense forests, waterfalls, tribal culture, and serene nature retreats"
-    },
-    {
-        "placeName": "Papi Hills",
-        "City": "East Godavari",
-        "Category": "Hill Station",
-        "Latitude": 17.5,
-        "Longitude": 81.55,
-        "famousFor": "Picturesque hill range along the Godavari River, known for boat cruises and scenic beauty"
-    },
-    {
-        "placeName": "Talakona",
-        "City": "Chittoor",
-        "Category": "Hill Station",
-        "Latitude": 13.85,
-        "Longitude": 79.1167,
-        "famousFor": "Tallest waterfall in Andhra Pradesh, surrounded by dense forests and trekking trails"
-    },
-    {
-        "placeName": "Borra Caves",
-        "City": "Visakhapatnam",
-        "Category": "Cave",
-        "Latitude": 18.2744,
-        "Longitude": 83.0486,
-        "images":["burracaves/burra_caves.png"],
-        "famousFor": "Ancient limestone caves with stunning stalactites, stalagmites, and a natural Shiva Lingam formation inside"
-    },
-    {
-        "placeName": "Simhachalam Temple",
-        "City": "Visakhapatnam",
-        "Category": "Temple",
-        "Latitude": 17.7519,
-        "Longitude": 83.2186,
-        "images":["simhachalam/simhachalam_narasimha_swamy_temple.png", "simhachalam/simhachalam_narasimha_swamy_temple1.png", "simhachalam/simhachalam_narasimha_swamy_temple2.png"],
-        "famousFor": "Ancient Hindu temple dedicated to Lord Narasimha, known for its unique architecture blending Dravidian and Kalinga styles"
-    },
-    {
-        "placeName": "Annavaram Temple",
-        "City": "Kakinada",
-        "Category": "Temple",
-        "Latitude": 17.2833,
-        "Longitude": 82.3833,
-        "images":["annavaram/annavaram_temple.png", "annavaram/Satyanarayana-Swamy-Temple.png"],
-        "famousFor": "Famous temple dedicated to Sri Satyanarayana Swamy, located on a hilltop with panoramic views"
-    },
-    {
-        "placeName": "Sri Kurmam Temple",
-        "City": "Srikakulam",
-        "Category": "Temple",
-        "Latitude": 18.2833,
-        "Longitude": 84.1333,
-        "famousFor": "Unique temple dedicated to Kurma Avatar of Lord Vishnu, with intricate carvings and sculptures"
-    },
-    {
-        "placeName": "Arasavalli Sun Temple",
-        "City": "Srikakulam",
-        "Category": "Temple",
-        "Latitude": 18.3,
-        "Longitude": 83.9,
-        "famousFor": "Ancient temple dedicated to Lord Surya, one of the few sun temples in India, known for its rich heritage and spiritual significance"
-    },
-    {
-        "placeName": "Kanaka Durga Temple",
-        "City": "Vijayawada",
-        "Category": "Temple",
-        "Latitude": 16.5151,
-        "Longitude": 80.6266,
-        "famousFor": "One of the most famous temples in Andhra Pradesh, dedicated to Goddess Kanaka Durga, located on the Indrakeeladri Hill"
-    },
-    {
-        "placeName": "Tirupati Balaji Temple",
-        "City": "Tirupati",
-        "Category": "Temple",
-        "Latitude": 13.6288,
-        "Longitude": 79.4192,
-        "famousFor": "One of the most revered Hindu temples in the world, dedicated to Lord Venkateswara, known for its rich history, stunning architecture, and the unique practice of offering hair as a form of devotion."
-    },
-    {
-        "placeName": "Srisailam Mallikarjuna Swamy Temple",
-        "City": "Srisailam",
-        "Category": "Temple",
-        "Latitude": 16.0670,
-        "Longitude": 78.9000,
-        "famousFor": "One of the twelve Jyotirlingas of Lord Shiva, dedicated to Mallikarjuna (an incarnation of Lord Shiva) and his consort, Bhramaramba Devi. The temple is renowned for its stunning architecture, rich history, and spiritual significance."
-    },
-    {
-        "placeName": "Lepakshi Temple",
-        "City": "Anantapur",
-        "Category": "Temple",
-        "Latitude": 13.8197,
-        "Longitude": 77.6033,
-        "famousFor": "Ancient temple dedicated to Lord Veerabhadra, known for its intricate carvings, hanging pillar, and stunning frescoes"
-    },
-    {
-        "placeName": "Kanipakam Vinayaka Temple",
-        "City": "Chittoor",
-        "Category": "Temple",
-        "Latitude": 13.55,
-        "Longitude": 79.42,
-        "famousFor": "Famous temple dedicated to Lord Ganesha, known for the self-manifested idol that grows in size"
-    },
-    {
-        "placeName": "Srikalahasti Temple",
-        "City": "Chittoor",
-        "Category": "Temple",
-        "Latitude": 13.75,
-        "Longitude": 79.7,
-        "famousFor": "Ancient temple dedicated to Lord Shiva, known for its unique architecture, spiritual significance, and the presence of a Vayu Linga"
-    },
-    {
-        "placeName": "Kotappakonda Temple",
-        "City": "Guntur",
-        "Category": "Temple",
-        "Latitude": 16.3667,
-        "Longitude": 80.55,
-        "famousFor": "Hilltop temple dedicated to Lord Shiva, known for its panoramic views, annual festival, and spiritual significance"
-    },
-    {
-        "placeName": "Kalahasti Temple",
-        "City": "Chittoor",
-        "Category": "Temple",
-        "Latitude": 13.75,
-        "Longitude": 79.7,
-        "famousFor": "Ancient temple dedicated to Lord Shiva, known for its unique architecture, spiritual significance, and the presence of a Vayu Linga"
-    },
-
-    {
-        "placeName": "Kondapalli Fort",
-        "City": "Vijayawada",
-        "Category": "Fort",
-        "Latitude": 16.5,
-        "Longitude": 80.55,
-        "famousFor": "Historic fort with a rich heritage, known for its architecture, views, and cultural significance"
-    },
-    {
-        "placeName": "Gandikota Fort",
-        "City": "Kadapa",
-        "Category": "Fort",
-        "Latitude": 14.8,
-        "Longitude": 78.3,
-        "famousFor": "Grand fort located on the banks of the Penna River, known for its stunning views, architecture, and historical importance"
-    },
-    {
-        "placeName": "Kondaveedu Fort",
-        "City": "Guntur",
-        "Category": "Fort",
-        "Latitude": 16.2,
-        "Longitude": 80.5,
-        "famousFor": "Ancient hilltop fort with panoramic views, historic ruins, and architectural marvels"
-    },
-    {
-        "placeName": "Vizianagaram Fort",
-        "City": "Vizianagaram",
-        "Category": "Fort",
-        "Latitude": 18.1167,
-        "Longitude": 83.4167,
-        "famousFor": "Historic fort with a rich heritage, known for its architecture, views, and cultural significance"
-    },
-    {
-        "placeName": "Undavalli Caves",
-        "City": "Vijayawada",
-        "Category": "Cave",
-        "Latitude": 16.5167,
-        "Longitude": 80.6167,
-        "famousFor": "Ancient rock-cut caves with intricate carvings, sculptures, and a monolithic statue of Lord Vishnu"
-    },
-    {
-        "placeName": "Belum Caves",
-        "City": "Kurnool",
-        "Category": "Cave",
-        "Latitude": 15.0333,
-        "Longitude": 77.7333,
-        "famousFor": "Second largest cave system in India, known for its unique formations, underground river, and natural beauty"
-    },
-    {
-        "placeName": "Kailasagiri",
-        "City": "Visakhapatnam",
-        "Category": "Park",
-        "Latitude": 17.7449,
-        "Longitude": 83.3361,
-        "famousFor": "Hilltop park featuring a massive Shiva-Parvati statue, ropeway rides, toy trains, and lush gardens with sea views"
-    },
-    {
-        "placeName": "Indira Gandhi Zoological Park",
-        "City": "Visakhapatnam",
-        "Category": "Park",
-        "Latitude": 17.7444,
-        "Longitude": 83.3044,
-        "famousFor": "Sprawling zoo with diverse wildlife, including tigers, lions, elephants, and exotic bird species"
-    },
-    {
-        "placeName": "Sivaji Park",
-        "City": "Visakhapatnam",
-        "Category": "Park",
-        "Latitude": 17.7478,
-        "Longitude": 83.3206,
-        "famousFor": "A well-maintained urban park with greenery and a play area"
-    },
-    {
-        "placeName": "VUDA Park",
-        "City": "Visakhapatnam",
-        "Category": "Park",
-        "Latitude": 17.7240,
-        "Longitude": 83.3190,
-        "famousFor": "A well-maintained urban park known for its lush greenery, walking paths, children's play areas, and beautiful views of the coastline. It is a popular spot for families and fitness enthusiasts."
-    },
-
-    {
-        "placeName": "Victory at Sea War Memorial",
-        "City": "Visakhapatnam",
-        "Category": "Historical Site",
-        "Latitude": 17.7186,
-        "Longitude": 83.3204,
-        "famousFor": "A war memorial dedicated to the 1971 India-Pakistan war"
-    },
-    {
-        "placeName": "Submarine Museum (INS Kursura)",
-        "City": "Visakhapatnam",
-        "Category": "Museum",
-        "Latitude": 17.7167,
-        "Longitude": 83.3194,
-        "famousFor": "A unique museum inside a decommissioned Indian Navy submarine"
-    },
-    {
-        "placeName": "Bojjannakonda & Lingalakonda",
-        "City": "Visakhapatnam",
-        "Category": "Historical Site",
-        "Latitude": 17.7962,
-        "Longitude": 83.1218,
-        "famousFor": "Ancient Buddhist sites with stupas and rock-cut caves"
-    },
-    {
-        "placeName": "Sankaram Buddhist Complex",
-        "City": "Visakhapatnam",
-        "Category": "Historical Site",
-        "Latitude": 17.7956,
-        "Longitude": 83.1209,
-        "famousFor": "Another historical Buddhist site with rock-cut caves and inscriptions"
-    },
-    {
-        "placeName": "Pulicat Lake",
-        "City": "Nellore",
-        "Category": "Lake",
-        "Latitude": 13.6333,
-        "Longitude": 80.1833,
-        "famousFor": "Second largest brackish water lake in India, famousFor birdwatching and flamingo migration"
-    },
-    {
-        "placeName": "Kolleru Lake",
-        "City": "West Godavari",
-        "Category": "Wildlife",
-        "Latitude": 16.6167,
-        "Longitude": 81.1833,
-        "famousFor": "Largest freshwater lake in India, serving as a habitat for migratory birds"
-    },
-    {
-        "placeName": "Kondakarla Ava",
-        "City": "Visakhapatnam",
-        "Category": "Lake",
-        "Latitude": 17.5000,
-        "Longitude": 82.8000,
-        "famousFor": "A beautiful freshwater lake known for its serene environment, rich biodiversity, and as a habitat for migratory birds. It is a popular spot for birdwatching, photography, and nature walks."
-    },
-    {
-        "placeName": "Dolphin's Nose",
-        "City": "Visakhapatnam",
-        "Category": "Viewpoint",
-        "Latitude": 17.7333,
-        "Longitude": 83.3050,
-        "famousFor": "A scenic viewpoint offering panoramic views of the coastline and the city"
-    },
-    {
-        "placeName": "Kailasa Giri",
-        "City": "Visakhapatnam",
-        "Category": "Park",
-        "Latitude": 17.7449,
-        "Longitude": 83.3361,
-        "famousFor": "A hilltop park with a massive statue of Shiva and Parvati, along with beautiful gardens"
-    },
-    {
-        "placeName": "Katiki Waterfalls",
-        "City": "Araku Valley",
-        "Category": "Waterfall",
-        "Latitude": 18.3000,
-        "Longitude": 82.8000,
-        "famousFor": "A stunning waterfall located near Araku Valley, ideal for nature lovers and trekkers"
-    },
-    {
-        "placeName": "Chandragiri Waterfalls",
-        "City": "Chandragiri, Chittoor District",
-        "Category": "Waterfall",
-        "Latitude": 13.5000,
-        "Longitude": 79.3167,
-        "famousFor": "Located near the historic Chandragiri Fort, these waterfalls are surrounded by lush greenery and are a popular spot for picnics and nature lovers."
-    },
-    {
-        "placeName": "Kothapalli Waterfalls",
-        "City": "Kothapalli, East Godavari District",
-        "Category": "Waterfall",
-        "Latitude": 17.2000,
-        "Longitude": 81.8000,
-        "famousFor": "A beautiful waterfall that cascades down rocky terrain, Kothapalli Waterfalls is a serene spot ideal for trekking and enjoying nature."
-    },
-    {
-        "placeName": "Borra Waterfalls",
-        "City": "Near Borra Caves, Visakhapatnam District",
-        "Category": "Waterfall",
-        "Latitude": 18.2744,
-        "Longitude": 83.0486,
-        "famousFor": "Located close to the famous Borra Caves, these waterfalls are a stunning sight, especially during the monsoon season when the water flow is at its peak."
-    },
-    {
-        "placeName": "Talakona Waterfalls",
-        "City": "Talakona, Chittoor District",
-        "Category": "Waterfall",
-        "Latitude": 13.8500,
-        "Longitude": 79.1167,
-        "famousFor": "Known as the tallest waterfall in Andhra Pradesh, Talakona Waterfalls is surrounded by dense forests and is part of the Talakona Wildlife Sanctuary. It is a popular trekking destination."
-    },
-    {
-        "placeName": "Mallela Theertham",
-        "City": "Near Nagarjunasagar, Nalgonda District",
-        "Category": "Waterfall",
-        "Latitude": 16.0670,
-        "Longitude": 78.9000,
-        "famousFor": "This waterfall is located in a picturesque setting and is known for its scenic beauty. It is a popular spot for trekking and photography."
-    },
-    {
-        "placeName": "Peddaganjam Waterfalls",
-        "City": "Near Peddaganjam, East Godavari District",
-        "Category": "Waterfall",
-        "Latitude": 17.5000,
-        "Longitude": 81.5500,
-        "famousFor": "A lesser-known waterfall that offers a tranquil environment, making it a great spot for nature enthusiasts and those looking to escape the crowds."
-    },
-    {
-        "placeName": "Kundadri Waterfalls",
-        "City": "Kundadri Hills, near Agumbe, West Godavari District",
-        "Category": "Waterfall",
-        "Latitude": 13.5000,
-        "Longitude": 79.2000,
-        "famousFor": "This waterfall is located in the scenic Kundadri Hills and is known for its breathtaking views and serene surroundings."
-    },
-    {
-        "placeName": "Nallamala Waterfalls",
-        "City": "Nallamala Hills, Prakasam District",
-        "Category": "Waterfall",
-        "Latitude": 15.5000,
-        "Longitude": 78.5000,
-        "famousFor": "These waterfalls are located in the Nallamala forest area and are known for their natural beauty and biodiversity."
-    },
-    {
-        "placeName": "Sankey Waterfalls",
-        "City": "Near Kakinada, East Godavari District",
-        "Category": "Waterfall",
-        "Latitude": 16.9500,
-        "Longitude": 82.2500,
-        "famousFor": "A beautiful waterfall that is less frequented by tourists, offering a peaceful environment for visitors."
-    },
-    {
-        "placeName": "Kothapalli Waterfalls",
-        "City": "Kothapalli, East Godavari District",
-        "Category": "Waterfall",
-        "Latitude": 17.2000,
-        "Longitude": 81.8000,
-        "famousFor": "A scenic waterfall that is popular among locals for its beauty and tranquility."
-    },
-    {
-        "placeName": "Matsyadarshini Aquarium",
-        "City": "Visakhapatnam",
-        "Category": "Aquarium",
-        "Latitude": 17.7333,
-        "Longitude": 83.3033,
-        "famousFor": "A well-maintained aquarium showcasing a variety of marine life"
-    },
-    {
-        "placeName": "Visakha Museum",
-        "City": "Visakhapatnam",
-        "Category": "Museum",
-        "Latitude": 17.6880,
-        "Longitude": 83.3030,
-        "famousFor": "A museum that displays the rich history and culture of Visakhapatnam"
-    },
-    {
-        "placeName": "Thotlakonda Buddhist Complex",
-        "City": "Visakhapatnam",
-        "Category": "Historical Site",
-        "Latitude": 17.7540,
-        "Longitude": 83.2950,
-        "famousFor": "An ancient Buddhist site with stupas and ruins, offering a glimpse into the region's history"
-    },
-    {
-        "placeName": "Anakapalle",
-        "City": "Anakapalle",
-        "Category": "Town",
-        "Latitude": 17.6833,
-        "Longitude": 83.2167,
-        "famousFor": "A nearby town known for its temples and local markets"
-    },
-    {
-        "placeName": "Nehru Park",
-        "City": "Visakhapatnam",
-        "Category": "Park",
-        "Latitude": 17.7333,
-        "Longitude": 83.3033,
-        "famousFor": "A beautiful park in the city, perfect for family outings and picnics"
-    },
-    {
-        "placeName": "Amaravati Stupa",
-        "City" : "Amaravti",
-        "Category": "Historical Site",
-        "Latitude": 16.5183,
-        "Longitude": 80.5553,
-        "famousFor": "An ancient Buddhist stupa and an important archaeological site, showcasing the rich Buddhist heritage of the region."
-    },
-    {
-        "placeName" : "Telineelapuram",
-        "City" : "Srikakulam",
-        "Category" : "Sanctuaries",
-        "Latitude": "18.5744",
-        "Longitude": "84.2654",
-        "famousFor":" These sanctuaries are famousFor the seasonal migration of birds, primarily the painted storks and pelicans, among other species."
-        },
-        {
-        "placeName" : "Koringa",
-        "City" : "East Godavari",
-        "Category" : "Sanctuaries",
-        "Latitude": "16.8212",
-        "Longitude": "82.2983",
-        "famousFor" :" Coringa Wildlife Sanctuary is India's 3rd largest mangrove forest. It has 24 mangrove tree species and 120+ bird species."
-        },
-        {
-        "placeName" : "Rollapadu",
-        "City" : "Nandyal",
-        "Category" : "Sanctuaries",
-        "Latitude": "15.7390",
-        "Longitude": "78.3651",
-        "famousFor" :"Established in 1988, Rollapadu is especially known for being the home to the endangered species of The Great Indian Bustard and Lesser Florican."
-        },
-        {
-        "placeName" : "Sri Venkateswara",
-        "City" : "Chittoor",
-        "Category" : "Sanctuaries",
-        "Latitude": "13.84",
-        "Longitude": "79.41",
-        "famousFor" : "Along with being home to wildlife such as the Asian elephant, sloth bears and jungle cats, Sri Venkateswara National Park is also famousFor its many waterfalls."
-        }
+  {
+    "place name" :"Sri Mukhalingeswara temple",
+    "city/District": "Srikakulam",
+    "category":"Temple",
+    "latitude": "18.5943",
+    "Longitude": "83.9635",
+    "Famous For":"This is one among the renowned Hindu Temples in AP and a sculptural master piece. The marvellous stone carvings and splendid art work on the walls are a feast to the architectural lovers."
+  },
+  {
+    "place name" :"Seethampeta water falls",
+    "city/District": "srikakulam",
+    "category":"hill station",
+    "latitude": "118.692533",
+    "Longitude": "83.816803",
+    "Famous For":"Seethampeta is famous for Dasara and vinyaka chaviti festivals in city, Famous for winter season."
+  },
+  {
+    "place name" :"Adali view point",
+    "city/District": "srikakulam",
+    "category":"hill station",
+    "latitude": "36.633",
+    "Longitude": "83.577",
+    "Famous For":" It offers stunning views of the Eastern Ghats, Hiramandalam reservoir, and other scenic locations.."
+  },
+  {
+    "place name" :"Lodha water falls",
+    "city/District": "srikakulam",
+    "category":" water fall",
+    "latitude": "18.7",
+    "Longitude": "83.1130",
+    "Famous For":"this majestic fall is the highest waterfall in the state and offers a breathtaking sight that is as awe-inspiring as it is mesmerising."
+  },
+  {
+    "place name" :"Nagavali river view ",
+    "city/District": "Srikakulam",
+    "category":"Park",
+    "latitude": "18.2947",
+    "Longitude": "83.8912",
+    "Famous For":" its stunning views of the Nagavali River, offering a serene space to relax and enjoy the natural landscape, with amenities like a playground, making it a family-friendly spot for leisurely walks and picnics."
+  },
+  {
+    "place name" :"Baruva Beach",
+    "city/District": "Srikakulam",
+    "category":"Beach",
+    "latitude": "18.8816",
+    "Longitude": "84.5962",
+    "Famous For":"A tranquil beach town with lush plantations and historical significance, offering a peaceful retreat."
+  },
+  {
+    "place name" :"Bhavanapadu Beach",
+    "city/District": "Srikakulam",
+    "category":"Beach",
+    "latitude": "18.5725",
+    "Longitude": "84.3564",
+    "Famous For":"this pristine beach is noted for its sea-green waters and soft white sands."
+  },
+  {
+    "place name" :"Mahendragiri hill",
+    "city/District": "Srikakulam",
+    "category":"Hill station",
+    "latitude": "18.9666",
+    "Longitude": "84.3648",
+    "Famous For":"The Lord Mahendra temple on a hill here affords a view of the picturesque surroundings. The Maha Sivaratri celebrations here attract piligrims from all over the country.."
+  },
+  {
+    "Place Name": "Pydithalli Ammavari Devasthanam",
+    "City/District": "Vizianagaram",
+    "Category": "Temple",
+    "Latitude": "18.114",
+    "Longitude": "83.412",
+    "Famous For": "It Considered as the grama devata(village deity) of Vizianagaram"
+  },
+  {
+    "Place Name": "Ramatheertham",
+    "City/District": "Vizianagaram",
+    "Category": "Temple",
+    "Latitude": "18.168",
+    "Longitude": "83.494",
+    "Famous For": "Ramateertham is one of the places made sacred by a traditional connection with Lord Rama and the festivals celebrated there"
+  },
+  {
+    "Place Name": "Geetha bhavan(Govindapuram)",
+    "City/District": "Vizianagaram",
+    "Category": "Temple",
+    "Latitude": "18.094",
+    "Longitude": "83.612",
+    "Famous For": " famous for its magnificent sculpture of Lord Krishna on a chariot"
+  },
+  {
+    "Place Name": "Thatipudi Reservoir",
+    "City/District": "Vizianagaram",
+    "Category": "Reservoir",
+    "Latitude": "18.174",
+    "Longitude": "83.191",
+    "Famous For": "boating"
+  },
+  {
+    "Place Name": "Gosthani Sarovar Vihar(saripalli)",
+    "City/District": "Vizianagaram",
+    "Category": "dam",
+    "Latitude": "18.131",
+    "Longitude": "83.482",
+    "Famous For": " picturesque picnic ideal spot to relax and unwind"
+  },
+  {
+    "Place Name": "Venugopala Swami Temple ",
+    "City/District": "Vizianagaram",
+    "Category": "Temple",
+    "Latitude": "18.576",
+    "Longitude": "83.352",
+    "Famous For": "It is the only temple in the region where the Gopuram is higher than the main temple"
+  },
+  {
+    "Place Name": "Vizianagaram Fort ",
+    "City/District": "Vizianagaram",
+    "Category": "Temple",
+    "Latitude": "18.117",
+    "Longitude": "83.383",
+    "Famous For": "This fort is a jewel in beautiful history of Vizianagaram"
+  },
+  {
+    "placeName": "RK Beach (Rama Krishna Beach)",
+    "City/District": "Visakhapatnam",
+    "Category": "Beach",
+    "Latitude": "17.7197",
+    "Longitude": "83.3232",
+    "famousFor": "Scenic beauty, Submarine Museum, War Memorial"
+  },
+  {
+    "placeName": "INS Kursura Submarine Museum",
+    "City/District": "Visakhapatnam",
+    "Category": "Museum",
+    "Latitude": "17.7198",
+    "Longitude": "83.3202",
+    "famousFor": "Decommissioned submarine, Naval artifacts"
+  },
+  {
+    "placeName": "Kailasagiri Hill Park",
+    "City/District": "Visakhapatnam",
+    "Category": "Hill Park",
+    "Latitude": "17.7449",
+    "Longitude": "83.3423",
+    "famousFor": "Panoramic views, Ropeway, Shiva-Parvati statue"
+  },
+  {
+    "placeName": "Borra Caves",
+    "City/District": "Visakhapatnam",
+    "Category": "Cave",
+    "Latitude": "18.8210",
+    "Longitude": "83.4342",
+    "famousFor": "Stalactite and stalagmite formations, Adventure trekking"
+  },
+  {
+    "placeName": "Araku Valley",
+    "City/District": "Visakhapatnam",
+    "Category": "Hill Station",
+    "Latitude": "18.3275",
+    "Longitude": "82.8777",
+    "famousFor": "Lush green valleys, Coffee plantations, Tribal culture"
+  },
+  {
+    "placeName": "Simhachalam Temple",
+    "City/District": "Visakhapatnam",
+    "Category": "Temple",
+    "Latitude": "17.7550",
+    "Longitude": "83.2186",
+    "famousFor": "Hindu temple dedicated to Lord Narasimha"
+  },
+  {
+    "placeName": "Yarada Beach",
+    "City/District": "Visakhapatnam",
+    "Category": "Beach",
+    "Latitude": "17.6481",
+    "Longitude": "83.2821",
+    "famousFor": "Secluded beach, Scenic views, Photography"
+  },
+  {
+    "placeName": "Dolphins Nose Viewpoint",
+    "City/District": "Visakhapatnam",
+    "Category": "Viewpoint",
+    "Latitude": "17.6805",
+    "Longitude": "83.2769",
+    "famousFor": "Natural rock formation, Lighthouse, Bay of Bengal view"
+  },
+  {
+    "placeName": "Thotlakonda Buddhist Complex",
+    "City/District": "Visakhapatnam",
+    "Category": "Archaeological Site",
+    "Latitude": "17.8345",
+    "Longitude": "83.3955",
+    "famousFor": "Ancient Buddhist stupas, Meditation halls, Sea view"
+  },
+  {
+    "placeName": "Rishikonda Beach",
+    "City/District": "Visakhapatnam",
+    "Category": "Beach",
+    "Latitude": "17.7714",
+    "Longitude": "83.3956",
+    "famousFor": "Water sports, Parasailing, Windsurfing"
+  },
+  {
+    "placeName": "Victory at Sea War Memorial",
+    "City/District": "Visakhapatnam",
+    "Category": "Monument",
+    "Latitude": "17.7177",
+    "Longitude": "83.3213",
+    "famousFor": "Memorial for 1971 Indo-Pak war, Indian Navy tribute"
+  },
+  {
+    "placeName": "Matsya Darshini Aquarium",
+    "City/District": "Visakhapatnam",
+    "Category": "Aquarium",
+    "Latitude": "17.7195",
+    "Longitude": "83.3228",
+    "famousFor": "Exotic marine life, Rare fish species"
+  },
+  {
+    "placeName": "Indira Gandhi Zoological Park",
+    "City/District": "Visakhapatnam",
+    "Category": "Zoo",
+    "Latitude": "17.7613",
+    "Longitude": "83.3459",
+    "famousFor": "Wildlife conservation, Tigers, Lions, Birds"
+  },
+  {
+    "placeName": "Tenneti Park",
+    "City/District": "Visakhapatnam",
+    "Category": "Park",
+    "Latitude": "17.7505",
+    "Longitude": "83.3447",
+    "famousFor": "Sea views, Greenery, Peaceful ambiance"
+  },
+  {
+    "placeName": "VUDA Park",
+    "City/District": "Visakhapatnam",
+    "Category": "Park",
+    "Latitude": "17.7193",
+    "Longitude": "83.3245",
+    "famousFor": "Boating, Skating rink, Musical fountains"
+  },
+  {
+    "placeName": "Ross Hill Church",
+    "City/District": "Visakhapatnam",
+    "Category": "Religious Site",
+    "Latitude": "17.6910",
+    "Longitude": "83.2776",
+    "famousFor": "Oldest church in Vizag, Panoramic views"
+  },
+  {
+    "placeName": "Bojjannakonda & Lingalakonda",
+    "City/District": "Visakhapatnam",
+    "Category": "Archaeological Site",
+    "Latitude": "17.8921",
+    "Longitude": "83.4406",
+    "famousFor": "Buddhist rock-cut caves, Stupas, Ancient carvings"
+  },
+  {
+    "placeName": "Pavuralakonda",
+    "City/District": "Visakhapatnam",
+    "Category": "Historical Site",
+    "Latitude": "17.8705",
+    "Longitude": "83.3967",
+    "famousFor": "Buddhist ruins, Stupas, Panoramic sea view"
+  },
+  {
+    "placeName": "Lawson's Bay Beach",
+    "City/District": "Visakhapatnam",
+    "Category": "Beach",
+    "Latitude": "17.7415",
+    "Longitude": "83.3448",
+    "famousFor": "Serene beach, Less crowded, Clean waters"
+  },
+  {
+    "placeName": "Meadows Park",
+    "City/District": "Visakhapatnam",
+    "Category": "Park",
+    "Latitude": "17.7298",
+    "Longitude": "83.3174",
+    "famousFor": "Picnic spot, Greenery, Children's play area"
+  },
+  {
+  "placeName": "Sagar Durga Temple",
+  "City/District": "Visakhapatnam",
+  "Category": "Temple",
+  "Latitude": "17.6930",
+  "Longitude": "83.2805",
+  "famousFor": "Goddess Durga temple on a hilltop, Scenic sea view, Devotional significance"
+  },
+  {
+    "place name": "Rajahmundry",
+    "city/District": "East Godavari",
+    "category": "City",
+    "latitude": "17.0005",
+    "longitude": "81.8040",
+    "famous For": "Godavari River, ISKCON Temple, Kotilingeshwara Temple"
+  },
+  {
+    "place name": "Papikondalu",
+    "city/District": "East Godavari",
+    "category": "Hill Range",
+    "latitude": "17.3275",
+    "longitude": "81.5760",
+    "famous For": "Scenic Hills, Boat Rides, Godavari River"
+  },
+  {
+    "place name": "Draksharamam",
+    "city/District": "East Godavari",
+    "category": "Temple",
+    "latitude": "16.7928",
+    "longitude": "82.0534",
+    "famous For": "Bhimeswara Swamy Temple, Pancharama Kshetra"
+  },
+  {
+    "place name": "Coringa Wildlife Sanctuary",
+    "city/District": "East Godavari",
+    "category": "Wildlife Sanctuary",
+    "latitude": "16.8336",
+    "longitude": "82.2851",
+    "famous For": "Mangrove Forests, Rare Bird Species, Estuarine Crocodiles"
+  },
+  {
+    "place name": "Kakinada Beach",
+    "city/District": "East Godavari",
+    "category": "Beach",
+    "latitude": "16.9306",
+    "longitude": "82.2475",
+    "famous For": "Serene Beach, Coastal Cuisine, Relaxing Atmosphere"
+  },
+  {
+    "place name": "Annavaram",
+    "city/District": "East Godavari",
+    "category": "Temple",
+    "latitude": "17.2831",
+    "longitude": "82.3836",
+    "famous For": "Sri Satyanarayana Swamy Temple, Religious Pilgrimage"
+  },
+  {
+    "place name": "Hope Island",
+    "city/District": "East Godavari",
+    "category": "Island",
+    "latitude": "16.9783",
+    "longitude": "82.2736",
+    "famous For": "Natural Harbor, Beach, Fishing"
+  },
+  {
+    "place name": "Samalkot",
+    "city/District": "East Godavari",
+    "category": "Temple",
+    "latitude": "17.0531",
+    "longitude": "82.1744",
+    "famous For": "Kumararama Bhimeswara Swamy Temple, Historical Importance"
+  },
+  {
+    "place name": "Maredumilli",
+    "city/District": "East Godavari",
+    "category": "Forest & Waterfalls",
+    "latitude": "17.5910",
+    "longitude": "81.7075",
+    "famous For": "Dense Forest, Waterfalls, Eco-Tourism"
+  },
+  {
+    "place name": "Dowleswaram Barrage",
+    "city/District": "East Godavari",
+    "category": "Dam",
+    "latitude": "16.9566",
+    "longitude": "81.7733",
+    "famous For": "Engineering Marvel, Irrigation, Godavari River View"
+  },
+  {
+    "placeName": "Dwaraka Tirumala",
+    "City/District": "West Godavari",
+    "Category": "Temple",
+    "Latitude": "17.2727",
+    "Longitude": "81.3945",
+    "famousFor": "Sri Venkateswara Swamy Temple, pilgrimage site"
+  },
+  {
+    "placeName": "Kolleru Lake",
+    "City/District": "West Godavari",
+    "Category": "Lake, Wildlife",
+    "Latitude": "16.6167",
+    "Longitude": "81.2167",
+    "famousFor": "Largest freshwater lake, bird sanctuary"
+  },
+  {
+    "placeName": "Perupalem Beach",
+    "City/District": "West Godavari",
+    "Category": "Beach",
+    "Latitude": "16.4000",
+    "Longitude": "81.7167",
+    "famousFor": "Peaceful beach destination"
+  },
+  {
+    "placeName": "Eluru Buddha Park",
+    "City/District": "West Godavari",
+    "Category": "Monument",
+    "Latitude": "16.7100",
+    "Longitude": "81.1000",
+    "famousFor": "Giant Buddha statue and park"
+  },
+  {
+    "placeName": "Guntupalli Buddhist Caves",
+    "City/District": "West Godavari",
+    "Category": "Heritage, Caves",
+    "Latitude": "16.7900",
+    "Longitude": "81.1600",
+    "famousFor": "Ancient rock-cut caves and stupas"
+  },
+  {
+    "placeName": "Ksheerarama Temple",
+    "City/District": "West Godavari",
+    "Category": "Temple",
+    "Latitude": "16.5333",
+    "Longitude": "81.5000",
+    "famousFor": "One of the Pancharama Kshetras dedicated to Lord Shiva"
+  },
+  {
+    "placeName": "Jangareddygudem Waterfalls",
+    "City/District": "West Godavari",
+    "Category": "Waterfall",
+    "Latitude": "17.0800",
+    "Longitude": "81.7500",
+    "famousFor": "Beautiful waterfalls surrounded by nature"
+  },
+  {
+    "placeName": "Pattiseema",
+    "City/District": "West Godavari",
+    "Category": "Temple, River Island",
+    "Latitude": "17.0136",
+    "Longitude": "81.6583",
+    "famousFor": "Shiva temple on an island in the Godavari River"
+  },
+  {
+    "placeName": "Rajamahendravaram Godavari Bridge",
+    "City/District": "West Godavari",
+    "Category": "Bridge, Landmark",
+    "Latitude": "17.0052",
+    "Longitude": "81.7785",
+    "famousFor": "One of the longest road-cum-rail bridges in India"
+  },
+  {
+    "placeName": "Somarama Temple",
+    "City/District": "West Godavari",
+    "Category": "Temple",
+    "Latitude": "16.9600",
+    "Longitude": "81.7800",
+    "famousFor": "Another Pancharama Kshetra dedicated to Lord Shiva"
+  },
+  {
+    "placeName": "Natta Rameswaram",
+    "City/District": "West Godavari",
+    "Category": "Temple",
+    "Latitude": "16.7000",
+    "Longitude": "81.4000",
+    "famousFor": "Shiva temple with a unique self-manifested Lingam"
+  },
+  {
+    "placeName": "Polavaram Project",
+    "City/District": "West Godavari",
+    "Category": "Dam",
+    "Latitude": "17.2500",
+    "Longitude": "81.6667",
+    "famousFor": "Major irrigation project on the Godavari River"
+  },
+  {
+    "place name": "Bapu Museum",
+    "city/District": "Krishna",
+    "category": "Museum",
+    "latitude": "16.5062",
+    "longitude": "80.6480",
+    "famous For": "Archaeological exhibits, sculptures, and historical artifacts from Hindu and Buddhist traditions."
+  },
+  {
+    "place name": "Bhavani Island",
+    "city/District": "Krishna",
+    "category": "Island",
+    "latitude": "16.5083",
+    "longitude": "80.6093",
+    "famous For": "One of the largest river islands in India, offering boating, water sports, and scenic views on the Krishna River."
+  },
+  {
+    "place name": "Gandhi Hill",
+    "city/District": "Krishna",
+    "category": "Memorial Hill",
+    "latitude": "16.5151",
+    "longitude": "80.6234",
+    "famous For": "The first Gandhi memorial with seven stupas, a library, planetarium, and panoramic city views."
+  },
+  {
+    "place name": "Gunadala Matha Shrine",
+    "city/District": "Krishna",
+    "category": "Religious Site",
+    "latitude": "16.5123",
+    "longitude": "80.6300",
+    "famous For": "A famous Catholic shrine dedicated to Our Lady of Lourdes, attracting thousands of pilgrims."
+  },
+  {
+    "place name": "Kanaka Durga Temple",
+    "city/District": "Krishna",
+    "category": "Pilgrimage Site",
+    "latitude": "16.5170",
+    "longitude": "80.6094",
+    "famous For": "One of the most famous temples in Andhra Pradesh, dedicated to Goddess Kanaka Durga, located on Indrakeeladri Hill."
+  },
+  {
+    "place name": "Kolleru Bird Sanctuary",
+    "city/District": "Krishna",
+    "category": "Bird Sanctuary",
+    "latitude": "16.6167",
+    "longitude": "81.2000",
+    "famous For": "A large freshwater lake sanctuary, home to migratory birds like pelicans and painted storks."
+  },
+  {
+    "place name": "Kondapalli Fort",
+    "city/District": "Krishna",
+    "category": "Historical Fort",
+    "latitude": "16.6200",
+    "longitude": "80.5210",
+    "famous For": "An ancient fort known for its military history and the famous Kondapalli wooden toys."
+  },
+  {
+    "place name": "Kuchipudi",
+    "city/District": "Krishna",
+    "category": "Cultural Heritage",
+    "latitude": "16.1670",
+    "longitude": "80.8500",
+    "famous For": "The birthplace of Kuchipudi classical dance, with a dedicated dance school and heritage significance."
+  },
+  {
+    "place name": "Manginapudi Beach",
+    "city/District": "Krishna",
+    "category": "Beach",
+    "latitude": "16.1700",
+    "longitude": "81.1400",
+    "famous For": "A serene beach with black soil sand, known for its cultural events and religious significance."
+  },
+  {
+    "place name": "Mogalrajapuram Caves",
+    "city/District": "Krishna",
+    "category": "Ancient Caves",
+    "latitude": "16.4975",
+    "longitude": "80.6556",
+    "famous For": "Rock-cut caves housing ancient Hindu deities, believed to date back to the 5th century."
+  },
+  {
+    "place name": "Paritala Anjaneya Temple",
+    "city/District": "Krishna",
+    "category": "Religious Monument",
+    "latitude": "16.6403",
+    "longitude": "80.4490",
+    "famous For": "Home to one of the world's tallest Hanuman statues, standing at 135 feet."
+  },
+  {
+    "place name": "Undavalli Caves",
+    "city/District": "Krishna",
+    "category": "Ancient Caves",
+    "latitude": "16.5090",
+    "longitude": "80.5790",
+    "famous For": "A rock-cut cave temple dating back to the 4th-5th century, featuring intricate carvings and a massive reclining Vishnu statue."
+  },
+  {
+    "place name": "Victoria Museum",
+    "city/District": "Krishna",
+    "category": "Museum",
+    "latitude": "16.5100",
+    "longitude": "80.6480",
+    "famous For": "A historical museum showcasing ancient artifacts, sculptures, and rare manuscripts."
+  },
+  {
+    "place name": "Amaravati",
+    "city/District": "Guntur ",
+    "category": "Historical and Religious Site",
+    "latitude": "16.9980",
+    "longitude": "79.9785",
+    "Famous For": "Ancient Buddhist Stupa and ruins, archaeological significance, and as a pilgrimage site."
+  }, 
+  {
+    "place name": "Guntur Public Garden",
+    "city/District": "Guntur ",
+    "category": "Garden ",
+    "latitude": "16.3066",
+    "longitude": "80.4505",
+    "Famous For": "Beautiful gardens, peaceful environment, and family outings."
+  },
+  {
+    "place name": "Kondaveedu Fort",
+    "city/District": "Guntur ",
+    "category": "Fort",
+    "latitude": "16.3078",
+    "longitude": "80.4711",
+    "Famous For": "Fortifications, panoramic views, and the historical remnants of the Kakatiya dynasty."
+  },
+  {
+    "place name": "Guntur Clock Tower",
+    "city/District": "Guntur ",
+    "category": "Historical Landmark",
+    "latitude": "16.3060",
+    "longitude": "80.4500",
+    "Famous For": "Iconic clock tower built during the British era."
+  },
+  {
+    "place name": "Disneyland",
+    "city/District": "Guntur",
+    "category": "Amusement Park",
+    "latitude": "33.8121",
+    "longitude": "-117.9190",
+    "Famous For": "One of the most famous theme parks, created by Walt Disney."
+  },
+  {
+    "place name": "Nagarjuna Sagar Dam",
+    "city/District": "Guntur",
+    "category": "Dam",
+    "latitude": "16.5761",
+    "longitude": "79.3180",
+    "Famous For": "One of the largest masonry dams in the world, built across the Krishna River."
+  },
+  {
+    "place name": "Bible Mission church",
+    "city/District": "guntur",
+    "category": "church",
+    "latitude": "16.3112",
+    "longitude": "80.4384",
+    "Famous For": "It is a worship place in guntur , In every year january celebrate a lot. It is one of the famouse place for guntur"
+  },
+  {
+    "place name": "Uppalapadu Nature Conservation",
+    "city/District": "Guntur",
+    "category": "Bird Sanctuary",
+    "latitude": "16.2542",
+    "longitude": "80.3647",
+    "Famous For": "A sanctuary for migratory birds like pelicans and painted storks."
+  },
+  {
+    "place name": "Ethipothala Waterfalls",
+    "city/District": "Guntur",
+    "category": "Waterfall",
+    "latitude": "16.5646",
+    "longitude": "79.3042",
+    "Famous For": "A scenic 70-ft waterfall formed by the Chandravanka River, a tributary of the Krishna River."
+  },
+  {
+    "place name": "Mangalagiri",
+    "city/District": "Guntur",
+    "category": "Temple Town",
+    "latitude": "16.4037",
+    "longitude": "80.5585",
+    "Famous For": "Panakala Narasimha Swamy Temple and its unique tradition of offering jaggery water to the deity."
+  },
+  {
+    "place name": "Bhairavakona",
+    "city/District": "Prakasam",
+    "category": "Waterfalls & Temple",
+    "latitude": "15.0883",
+    "longitude": "79.1267",
+    "famous For": "Ancient rock-cut temples and a scenic waterfall, famous for its unique idol of Goddess Durga."
+  },
+  {
+    "place name": "Kothapatnam Beach",
+    "city/District": "Prakasam",
+    "category": "Beach",
+    "latitude": "15.3336",
+    "longitude": "80.1469",
+    "famous For": "A serene beach near Ongole, popular for its golden sands and peaceful ambiance."
+  },
+  {
+    "place name": "Chennakesava Swamy Temple",
+    "city/District": "Prakasam",
+    "category": "Temple",
+    "latitude": "15.4991",
+    "longitude": "79.7467",
+    "famous For": "A historic temple dedicated to Lord Vishnu, built during the Vijayanagara era."
+  },
+  {
+    "place name": "Chirala Beach",
+    "city/District": "Prakasam",
+    "category": "Beach",
+    "latitude": "15.8222",
+    "longitude": "80.3510",
+    "famous For": "A quiet beach town known for handloom products and pristine coastal views."
+  },
+  {
+    "place name": "Gundlakamma Reservoir",
+    "city/District": "Prakasam",
+    "category": "Reservoir",
+    "latitude": "15.5925",
+    "longitude": "79.8347",
+    "famous For": "A large reservoir providing irrigation and scenic beauty, ideal for nature lovers."
+  },
+  {
+    "place name": "Pakala Lake",
+    "city/District": "Prakasam",
+    "category": "Lake",
+    "latitude": "15.4858",
+    "longitude": "79.8426",
+    "famous For": "A beautiful lake surrounded by lush greenery, ideal for boating and picnics."
+  },
+  {
+    "place name": "Sri Trikoteswara Swamy Temple",
+    "city/District": "Prakasam",
+    "category": "Temple",
+    "latitude": "15.3724",
+    "longitude": "79.5452",
+    "famous For": "A famous Shiva temple with intricate carvings and historical significance."
+  },
+  {
+    "place name": "Rajiv Gandhi Wildlife Sanctuary",
+    "city/District": "Prakasam",
+    "category": "Wildlife Sanctuary",
+    "latitude": "15.5833",
+    "longitude": "79.8667",
+    "famous For": "Home to diverse flora and fauna, offering eco-tourism and wildlife exploration."
+  },
+  {
+    "place name": "Cumbum Lake",
+    "city/District": "Prakasam",
+    "category": "Lake",
+    "latitude": "15.5667",
+    "longitude": "79.1167",
+    "Famous For": "One of the oldest man-made lakes in India, scenic beauty, and boating."
+  },
+  {
+    "place name": "Vodarevu Beach",
+    "city/District": "Prakasam",
+    "category": "Beach",
+    "latitude": "15.7906",
+    "longitude": "80.3219",
+    "Famous For": "Golden sands, fishing activities, and serene coastal views."
+  },
+  {
+    "placeName": "Pulicat Lake",
+    "City/District": "Nellore",
+    "Category": "Lake, Wildlife",
+    "Latitude": "13.5667",
+    "Longitude": "80.1500",
+    "famousFor": "Scenic lagoon known for flamingos and birds"
+  },
+  {
+    "placeName": "Penchalakona Temple",
+    "City/District": "Nellore",
+    "Category": "Temple",
+    "Latitude": "14.2945",
+    "Longitude": "79.3216",
+    "famousFor": "Popular pilgrimage site dedicated to Lord Narasimha"
+  },
+  {
+    "placeName": "Mypadu Beach",
+    "City/District": "Nellore",
+    "Category": "Beach",
+    "Latitude": "14.5000",
+    "Longitude": "80.1700",
+    "famousFor": "Serene beach for relaxation and water activities"
+  },
+  {
+    "placeName": "Udayagiri Fort",
+    "City/District": "Nellore",
+    "Category": "Fort, Heritage",
+    "Latitude": "14.8833",
+    "Longitude": "79.3167",
+    "famousFor": "Historic fort with scenic views and old structures"
+  },
+  {
+    "placeName": "Jonnawada Temple",
+    "City/District": "Nellore",
+    "Category": "Temple",
+    "Latitude": "14.4500",
+    "Longitude": "79.9667",
+    "famousFor": "Goddess Kamakshi temple, known for spiritual significance"
+  },
+  {
+    "placeName": "Iskcon Temple Nellore",
+    "City/District": "Nellore",
+    "Category": "Temple",
+    "Latitude": "14.4426",
+    "Longitude": "79.9867",
+    "famousFor": "Krishna temple with beautiful architecture"
+  },
+  {
+    "placeName": "Narasimha Konda",
+    "City/District": "Nellore",
+    "Category": "Hill, Temple",
+    "Latitude": "14.5167",
+    "Longitude": "79.9667",
+    "famousFor": "Temple dedicated to Lord Narasimha on a hilltop"
+  },
+  {
+    "placeName": "Katepalli Beach",
+    "City/District": "Nellore",
+    "Category": "Beach",
+    "Latitude": "14.6500",
+    "Longitude": "80.1500",
+    "famousFor": "Less crowded, scenic beach with golden sand"
+  },
+  {
+    "placeName": "Venkatagiri Fort",
+    "City/District": "Nellore",
+    "Category": "Fort, Heritage",
+    "Latitude": "13.9600",
+    "Longitude": "79.5833",
+    "famousFor": "Historical fort with intricate carvings"
+  },
+  {
+    "placeName": "Somasila Dam",
+    "City/District": "Nellore",
+    "Category": "Dam, Nature",
+    "Latitude": "14.6500",
+    "Longitude": "79.3167",
+    "famousFor": "Major irrigation dam with scenic surroundings"
+  },
+  {
+    "placeName": "Ramathirtham Beach",
+    "City/District": "Nellore",
+    "Category": "Beach",
+    "Latitude": "14.5300",
+    "Longitude": "80.1700",
+    "famousFor": "Peaceful beach ideal for picnics"
+  },
+  {
+    "placeName": "Ramatheertham Temple",
+    "City/District": "Nellore",
+    "Category": "Temple",
+    "Latitude": "14.5267",
+    "Longitude": "79.9999",
+    "famousFor": "Ancient temple with historical importance"
+  },
+  {
+    "place name": "Tirupati Balaji Temple",
+    "city/District": "Chittoor",
+    "category": "Temple",
+    "latitude": "13.6839",
+    "longitude": "79.3475",
+    "famous For": "One of the richest and most visited temples in India, dedicated to Lord Venkateswara."
+  },
+  {
+    "place name": "Sri Kalahasti Temple",
+    "city/District": "Chittoor",
+    "category": "Temple",
+    "latitude": "13.7493",
+    "longitude": "79.7037",
+    "famous For": "Famous Shiva temple known for Rahu-Ketu pooja and its unique Vayu Linga."
+  },
+  {
+    "place name": "Horsley Hills",
+    "city/District": "Chittoor",
+    "category": "Hill Station",
+    "latitude": "13.6610",
+    "longitude": "78.4021",
+    "famous For": "A beautiful hill station known for its scenic views, cool climate, and adventure activities."
+  },
+  {
+    "place name": "Kailasakona Waterfalls",
+    "city/District": "Chittoor",
+    "category": "Waterfalls",
+    "latitude": "13.5918",
+    "longitude": "79.4257",
+    "famous For": "A picturesque waterfall with medicinal properties, ideal for trekking and sightseeing."
+  },
+  {
+    "place name": "Chandragiri Fort",
+    "city/District": "Chittoor",
+    "category": "Historical Site",
+    "latitude": "13.5889",
+    "longitude": "79.3224",
+    "famous For": "A historic fort built by the Vijayanagara kings, known for its beautiful architecture."
+  },
+  {
+    "place name": "Talakona Waterfalls",
+    "city/District": "Chittoor",
+    "category": "Waterfalls",
+    "latitude": "13.8404",
+    "longitude": "79.1483",
+    "famous For": "Tallest waterfall in Andhra Pradesh, located in the dense forests of Sri Venkateswara National Park."
+  },
+  {
+    "place name": "Sri Venkateswara National Park",
+    "city/District": "Chittoor",
+    "category": "Wildlife Sanctuary",
+    "latitude": "13.8500",
+    "longitude": "79.2500",
+    "famous For": "A vast national park with rich biodiversity, housing several rare species of flora and fauna."
+  },
+  {
+    "place name": "Sri Varasidhi Vinayaka Swamy Temple",
+    "city/District": "Chittoor",
+    "category": "Temple",
+    "latitude": "13.2020",
+    "longitude": "79.0886",
+    "famous For": "Ancient temple dedicated to Lord Ganesha, known for its self-manifested idol."
+  },
+  {
+    "place name": "Kaigal Waterfalls",
+    "city/District": "Chittoor",
+    "category": "Waterfalls",
+    "latitude": "13.0722",
+    "longitude": "78.5581",
+    "famous For": "A seasonal waterfall located in a scenic forest area, best visited during monsoons."
+  },
+  {
+    "place name": "Tada Falls (Ubbalamadugu Falls)",
+    "city/District": "Chittoor",
+    "category": "Waterfalls",
+    "latitude": "13.6168",
+    "longitude": "79.9412",
+    "famous For": "A popular trekking destination with breathtaking waterfalls and dense forest trails."
+  },
+  {
+    "place name": "Gudimallam Temple",
+    "city/District": "Chittoor",
+    "category": "Temple",
+    "latitude": "13.5315",
+    "longitude": "79.5065",
+    "famous For": "Home to the world's oldest Shiva Lingam, dating back to the 3rd century BCE."
+  },
+  {
+    "place name": "Sri Padmavathi Ammavari Temple",
+    "city/District": "Chittoor",
+    "category": "Temple",
+    "latitude": "13.6201",
+    "longitude": "79.4241",
+    "famous For": "Dedicated to Goddess Padmavathi, consort of Lord Venkateswara."
+  },
+  {
+    "place name": "Nagari Hills",
+    "city/District": "Chittoor",
+    "category": "Scenic Spot",
+    "latitude": "13.3333",
+    "longitude": "79.5833",
+    "famous For": "A picturesque hill range with the famous 'Nagari Nose' peak, ideal for trekking and adventure activities."
+  },
+  {
+    "place name": "Pulicat Lake",
+    "city/District": "Chittoor",
+    "category": "Lake",
+    "latitude": "13.5661",
+    "longitude": "80.1750",
+    "famous For": "A large brackish water lagoon, home to migratory birds and flamingos."
+  },
+  {
+    "place name": "Sri Kalyana Venkateswara Swamy Temple",
+    "city/District": "Chittoor",
+    "category": "Temple",
+    "latitude": "13.5786",
+    "longitude": "79.3612",
+    "famous For": "A famous temple where Lord Venkateswara is believed to have stayed after his marriage."
+  },
+  {
+    "placeName": "Gandikota Fort",
+    "City/District": "Kadapa",
+    "Category": "Historical & Heritage",
+    "Latitude": "15.5649",
+    "Longitude": "78.2860",
+    "Famous For": "Grand Canyon of India, scenic gorge, ancient fort"
+  },
+  {
+    "placeName": "Belum Caves",
+    "City/District": "Kadapa",
+    "Category": "caves",
+    "Latitude": "15.1254",
+    "Longitude": "78.1250",
+    "Famous For": "Longest caves in India, stalactites, stalagmites"
+  },
+  {
+    "placeName": "Ameen Peer Dargah (Pedda Dargah)",
+    "City/District": "Kadapa",
+    "Category": "Religious",
+    "Latitude": "14.4700",
+    "Longitude": "78.8267",
+    "Famous For": "Sufi shrine visited by all religions"
+  },
+  {
+    "placeName": "Brahmamgari Matham",
+    "City/District": "Kadapa",
+    "Category": "Religious",
+    "Latitude": "14.8410",
+    "Longitude": "78.8078",
+    "Famous For": "Temple of Sri Veerabrahmendra Swamy"
+  },
+  {
+    "placeName": "Devuni Kadapa (Tirumala Gateway)",
+    "City/District": "Kadapa",
+    "Category": "Religious",
+    "Latitude": "14.4792",
+    "Longitude": "78.8244",
+    "Famous For": "Spiritual gateway before visiting Tirumala"
+  },
+  {
+    "placeName": "Gandikota Gorge & Pennar River",
+    "City/District": "Kadapa",
+    "Category": "Rivers",
+    "Latitude": "15.5662",
+    "Longitude": "78.2842",
+    "Famous For": "Scenic canyon, adventure activities"
+  },
+  {
+    "placeName": "Siddavatam Fort",
+    "City/District": "Kadapa",
+    "Category": "Historical & Heritage",
+    "Latitude": "14.4728",
+    "Longitude": "78.9483",
+    "Famous For": "Riverside fort with historical significance"
+  },
+  {
+    "placeName": "Rayalacheruvu Lake",
+    "City/District": "Kadapa",
+    "Category": "Lakes",
+    "Latitude": "14.4006",
+    "Longitude": "78.8203",
+    "Famous For": "Scenic beauty, nature photography"
+  },
+  {
+    "placeName": "Lankamalleswara Wildlife Sanctuary",
+    "City/District": "Kadapa",
+    "Category": "Wildlife & Nature",
+    "Latitude": "14.7235",
+    "Longitude": "78.9562",
+    "Famous For": "Home to rare Jerdon's Courser bird"
+  },
+  {
+    "placeName": "Sri Kodandarama Swamy Temple, Vontimitta",
+    "City/District": "Kadapa",
+    "Category": "Religious",
+    "Latitude": "14.3765",
+    "Longitude": "79.0524",
+    "Famous For": "Ancient temple dedicated to Lord Rama"
+  },
+  {
+    "placeName": "Pushpagiri Temples",
+    "City/District": "Kadapa",
+    "Category": "Religious",
+    "Latitude": "14.7163",
+    "Longitude": "78.7914",
+    "Famous For": "A complex of ancient temples"
+  },
+  {
+    "placeName": "Gandi Anjaneya Swamy Temple",
+    "City/District": "Kadapa",
+    "Category": "Religious",
+    "Latitude": "14.4190",
+    "Longitude": "78.3900",
+    "Famous For": "Temple of Lord Hanuman on the banks of Papagni River"
+  },
+  {
+    "placeName": "Gandikota Camping & Trekking",
+    "City/District": "Kadapa",
+    "Category": "Adventure & Trekking",
+    "Latitude": "15.5649",
+    "Longitude": "78.2860",
+    "Famous For": "Trekking, camping, adventure activities"
+  },
+  {
+    "placeName": "Seshachalam Hills",
+    "City/District": "Kadapa",
+    "Category": "Adventure & Trekking",
+    "Latitude": "13.6730",
+    "Longitude": "79.3175",
+    "Famous For": "Hiking trails, diverse wildlife"
+  },
+  {
+    "Place Name": "ISKCON Temple",
+    "City/District": "Anantapur",
+    "Category": "Temple",
+    "Latitude": "14.804",
+    "Longitude": "77.594",
+    "Famous For": "The temple is in the shape of a horse-drawn chariot, with statues of four huge horses at the entrance"
+  },
+  {
+    "Place Name": "Ahobilam Temple",
+    "City/District": "Anantapur",
+    "Category": "Temple",
+    "Latitude": "15.250",
+    "Longitude": "78.564",
+    "Famous For": "The temple complex has temples of Adi Lakshmi Devi Temple and Chenchu Lakshmi Devi. It is the only temple where all the nine forms of the deity are worshipped"
+  },
+  {
+    "Place Name": "Bugga Ramalingeswara Swami Temple",
+    "City/District": "Anantapur",
+    "Category": "Temple",
+    "Latitude": "14.924",
+    "Longitude": "77.997",
+    "Famous For": "The temple is very distinct because of the occurrence of a natural underground spring, from where water creeps into the Garbha Griha. The water automatically drops onto the place where the Lingam is installed"
+  },
+  {
+    "Place Name": "Penukonda Fort",
+    "City/District": "Anantapur",
+    "Category": "Fort",
+    "Latitude": "14.096",
+    "Longitude": "77.597",
+    "Famous For": "This historic fort was once the second capital of the Vijayanagar Empire"
+  },
+  {
+    "Place Name": "Thimmamma Marrimanu",
+    "City/District": "Anantapur",
+    "Category": "Ancient Tree",
+    "Latitude": "14.066",
+    "Longitude": "78.278",
+    "Famous For": "famous for being the world's largest single tree canopy"
+  },
+  {
+    "Place Name": "Veera Bhadra Temple",
+    "City/District": "Anantapur",
+    "Category": "Temple",
+    "Latitude": "14.083",
+    "Longitude": "77.684",
+    "Famous For": "The highlight of the temple is the Statue of Nandi Bull, made from a single granite stone"
+  },
+  {
+    "Place Name": "Tadipatri",
+    "City/District": "Anantapur",
+    "Category": "Town",
+    "Latitude": "15.138",
+    "Longitude": "77.968",
+    "Famous For": "Ancient temples with relics from centuries back in await you within the temples of Tadipatri"
+  },
+  {
+    "Place Name": "Batrepalli Waterfalls",
+    "City/District": "Anantapur",
+    "Category": "WaterFalls",
+    "Latitude": "14.236",
+    "Longitude": "78.180",
+    "Famous For": "IThe Batrepalli Waterfalls are a perfect example of nature's beauty. The waterfall cascades down from about 50 feet, creating a stunning sight"
+  },
+  {
+    "Place Name": "kona waterfalls",
+    "City/District": "Anantapur",
+    "Category": "WaterFalls",
+    "Latitude": "15.157",
+    "Longitude": "77.903",
+    "Famous For": "famous for their perceived medicinal properties, with local belief that the water has healing powers and can cleanse sins"
+  },
+  {
+    "place name": "Belum Caves",
+    "city/District": "Kurnool",
+    "category": "Cave System",
+    "latitude": "15.0971",
+    "longitude": "78.1173",
+    "famous For": "India's second-largest cave system, known for stunning stalactites, stalagmites, and underground passages."
+  },
+  {
+    "place name": "Yaganti Temple",
+    "city/District": "Kurnool",
+    "category": "Temple",
+    "latitude": "15.3450",
+    "longitude": "78.0589",
+    "famous For": "Ancient Shiva temple known for its growing Nandi idol and natural cave shrines."
+  },
+  {
+    "place name": "Oravakallu Rock Garden",
+    "city/District": "Kurnool",
+    "category": "Park",
+    "latitude": "15.8475",
+    "longitude": "78.0564",
+    "famous For": "Unique rock formations spread across a vast landscape, ideal for photography and picnics."
+  },
+  {
+    "place name": "Konda Reddy Fort",
+    "city/District": "Kurnool",
+    "category": "Historical Fort",
+    "latitude": "15.8250",
+    "longitude": "78.0410",
+    "famous For": "A 12th-century fort known for its underground tunnels and historical significance."
+  },
+  {
+    "place name": "Rollapadu Wildlife Sanctuary",
+    "city/District": "Kurnool",
+    "category": "Wildlife Sanctuary",
+    "latitude": "15.1500",
+    "longitude": "78.4167",
+    "famous For": "Home to the endangered Great Indian Bustard, blackbucks, and various bird species."
+  },
+  {
+    "place name": "Mahanandi Temple",
+    "city/District": "Kurnool",
+    "category": "Temple",
+    "latitude": "15.5105",
+    "longitude": "78.6327",
+    "famous For": "A sacred Nandi temple with crystal-clear water pools, known for its spiritual and architectural beauty."
+  },
+  {
+    "place name": "Mantralayam",
+    "city/District": "Kurnool",
+    "category": "Pilgrimage Site",
+    "latitude": "15.7723",
+    "longitude": "77.4294",
+    "famous For": "The sacred site of Sri Raghavendra Swamy's Samadhi, visited by thousands of devotees."
+  },
+  {
+    "place name": "Jagannatha Hill",
+    "city/District": "Kurnool",
+    "category": "Scenic Spot",
+    "latitude": "15.6097",
+    "longitude": "78.3347",
+    "famous For": "A panoramic hill offering breathtaking views and a temple at the top."
+  },
+  {
+    "place name": "Nallamala Forest",
+    "city/District": "Kurnool",
+    "category": "Forest Reserve",
+    "latitude": "15.3760",
+    "longitude": "78.8852",
+    "famous For": "A dense forest with rich biodiversity, offering trekking and wildlife exploration."
+  }
 ]
