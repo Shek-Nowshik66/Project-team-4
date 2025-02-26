@@ -22,7 +22,7 @@ const ResetPasswordScreen = ({ navigation }) => {
   return (
     <ImageBackground
       source={require("../../assets/tourism.png")}
-      style={tw`flex-1 justify-center items-center p-5 w-full h-full`}
+      style={tw`flex-1 justify-center items-center w-full h-full`}
     >
       <KeyboardAvoidingView
         behavior={Platform.OS === "ios" ? "padding" : "height"}
