@@ -18,7 +18,7 @@
     "@react-navigation/stack": "^7.1.1",
     "amqplib": "^0.10.5",
     "axios": "^1.7.9",
-    "expo": "^52.0.35",
+    "expo": "^52.0.37",
     "expo-asset": "~11.0.3",
     "expo-font": "^13.0.3",
     "expo-location": "~18.0.6",
