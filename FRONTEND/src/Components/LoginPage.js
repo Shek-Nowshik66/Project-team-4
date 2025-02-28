@@ -18,7 +18,7 @@ const LoginPage = ({ navigation }) => {
   const [message, setMessage] = useState("");
   const [message2, setMessage2] = useState("");
 
-  const API_URL = "http://127.0.0.1:8000/api/login/";  // Change to your API URL
+  const API_URL = "http://localhost/api/login/";  // Change to your API URL
 
   // Fetch all registered users from API
 

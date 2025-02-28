@@ -70,6 +70,7 @@ CORS_ALLOW_ALL_ORIGINS = True
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:8081",
     "http://127.0.0.1:8081",
+    "http://localhost:19006",
 ]
 
 
@@ -101,7 +102,7 @@ DATABASES = {
         'USER': "postgres",         # Your database user
         # 'USER' : 'myuser',
         # 'PASSWORD' : "mypassword",
-        'PASSWORD': "sai@123balaji",#os.environ.get("DB_PASSWORD","mouli@143"),   # Your database password
+        'PASSWORD': os.environ.get("DB_PASSWORD","mouli@143"),   # Your database password
         'HOST': '127.0.0.1',        # Change if using a remote DB
         'PORT': '5432',             # Default PostgreSQL port
     }
