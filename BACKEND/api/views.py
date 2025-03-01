@@ -28,6 +28,7 @@ class LoginView(generics.GenericAPIView):
     permission_classes = [AllowAny]
     
     def post(self, request, *args, **kwargs):
+        print(request.data)
         username = request.data.get('username')
         password = request.data.get('password')
         user = authenticate(username = username, password = password)
