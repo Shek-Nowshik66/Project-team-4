@@ -67,7 +67,7 @@ const BlogScreen = ({ navigation }) => {
             <View style={tw`bg-white p-4 mb-4 rounded-2xl shadow-lg`}>
               <Text style={tw`text-black text-xl font-bold`}>{item.placeName}</Text>
               <Text style={tw`text-gray-700 text-sm`}>{item.City} • {item.Category}</Text>
-              <Text style={tw`text-gray-600 mt-1`}>{item.famousFor}</Text>
+              <Text style={tw`text-gray-600 mt-1`}>{item.famousFor} </Text>
             </View>
           )}
         />

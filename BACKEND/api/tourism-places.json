@@ -1,7 +1,7 @@
 [
   {
     "placeName" :"Sri Mukhalingeswara temple",
-    "city/District": "Srikakulam",
+    "City": "Srikakulam",
     "Category":"Temple",
     "Latitude": "18.5943",
     "Longitude": "83.9635",
@@ -9,15 +9,15 @@
   },
   {
     "placeName" :"Seethampeta water falls",
-    "city/District": "srikakulam",
+    "City": "srikakulam",
     "Category":"hill station",
     "Latitude": "118.692533",
     "Longitude": "83.816803",
-    "famousFor":"Seethampeta is famousFor Dasara and vinyaka chaviti festivals in city, famousFor winter season."
+    "famousFor":"Seethampeta is famousFor Dasara and vinyaka chaviti festivals in City, famousFor winter season."
   },
   {
     "placeName" :"Adali view point",
-    "city/District": "srikakulam",
+    "City": "srikakulam",
     "Category":"hill station",
     "Latitude": "36.633",
     "Longitude": "83.577",
@@ -25,7 +25,7 @@
   },
   {
     "placeName" :"Lodha water falls",
-    "city/District": "srikakulam",
+    "City": "srikakulam",
     "Category":" water fall",
     "Latitude": "18.7",
     "Longitude": "83.1130",
@@ -33,7 +33,7 @@
   },
   {
     "placeName" :"Nagavali river view ",
-    "city/District": "Srikakulam",
+    "City": "Srikakulam",
     "Category":"Park",
     "Latitude": "18.2947",
     "Longitude": "83.8912",
@@ -41,7 +41,7 @@
   },
   {
     "placeName" :"Baruva Beach",
-    "city/District": "Srikakulam",
+    "City": "Srikakulam",
     "Category":"Beach",
     "Latitude": "18.8816",
     "Longitude": "84.5962",
@@ -49,7 +49,7 @@
   },
   {
     "placeName" :"Bhavanapadu Beach",
-    "city/District": "Srikakulam",
+    "City": "Srikakulam",
     "Category":"Beach",
     "Latitude": "18.5725",
     "Longitude": "84.3564",
@@ -57,7 +57,7 @@
   },
   {
     "placeName" :"Mahendragiri hill",
-    "city/District": "Srikakulam",
+    "City": "Srikakulam",
     "Category":"Hill station",
     "Latitude": "18.9666",
     "Longitude": "84.3648",
@@ -65,7 +65,7 @@
   },
   {
     "placeName": "Pydithalli Ammavari Devasthanam",
-    "City/District": "Vizianagaram",
+    "City": "Vizianagaram",
     "Category": "Temple",
     "Latitude": "18.114",
     "Longitude": "83.412",
@@ -73,7 +73,7 @@
   },
   {
     "placeName": "Ramatheertham",
-    "City/District": "Vizianagaram",
+    "City": "Vizianagaram",
     "Category": "Temple",
     "Latitude": "18.168",
     "Longitude": "83.494",
@@ -81,7 +81,7 @@
   },
   {
     "placeName": "Geetha bhavan(Govindapuram)",
-    "City/District": "Vizianagaram",
+    "City": "Vizianagaram",
     "Category": "Temple",
     "Latitude": "18.094",
     "Longitude": "83.612",
@@ -89,7 +89,7 @@
   },
   {
     "placeName": "Thatipudi Reservoir",
-    "City/District": "Vizianagaram",
+    "City": "Vizianagaram",
     "Category": "Reservoir",
     "Latitude": "18.174",
     "Longitude": "83.191",
@@ -97,7 +97,7 @@
   },
   {
     "placeName": "Gosthani Sarovar Vihar(saripalli)",
-    "City/District": "Vizianagaram",
+    "City": "Vizianagaram",
     "Category": "dam",
     "Latitude": "18.131",
     "Longitude": "83.482",
@@ -105,7 +105,7 @@
   },
   {
     "placeName": "Venugopala Swami Temple ",
-    "City/District": "Vizianagaram",
+    "City": "Vizianagaram",
     "Category": "Temple",
     "Latitude": "18.576",
     "Longitude": "83.352",
@@ -113,7 +113,7 @@
   },
   {
     "placeName": "Vizianagaram Fort ",
-    "City/District": "Vizianagaram",
+    "City": "Vizianagaram",
     "Category": "Temple",
     "Latitude": "18.117",
     "Longitude": "83.383",
@@ -121,7 +121,7 @@
   },
   {
     "placeName": "RK Beach (Rama Krishna Beach)",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Beach",
     "Latitude": "17.7197",
     "Longitude": "83.3232",
@@ -129,7 +129,7 @@
   },
   {
     "placeName": "INS Kursura Submarine Museum",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Museum",
     "Latitude": "17.7198",
     "Longitude": "83.3202",
@@ -137,7 +137,7 @@
   },
   {
     "placeName": "Kailasagiri Hill Park",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Hill Park",
     "Latitude": "17.7449",
     "Longitude": "83.3423",
@@ -145,7 +145,7 @@
   },
   {
     "placeName": "Borra Caves",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Cave",
     "Latitude": "18.8210",
     "Longitude": "83.4342",
@@ -153,7 +153,7 @@
   },
   {
     "placeName": "Araku Valley",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Hill Station",
     "Latitude": "18.3275",
     "Longitude": "82.8777",
@@ -161,7 +161,7 @@
   },
   {
     "placeName": "Simhachalam Temple",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Temple",
     "Latitude": "17.7550",
     "Longitude": "83.2186",
@@ -169,7 +169,7 @@
   },
   {
     "placeName": "Yarada Beach",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Beach",
     "Latitude": "17.6481",
     "Longitude": "83.2821",
@@ -177,7 +177,7 @@
   },
   {
     "placeName": "Dolphins Nose Viewpoint",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Viewpoint",
     "Latitude": "17.6805",
     "Longitude": "83.2769",
@@ -185,7 +185,7 @@
   },
   {
     "placeName": "Thotlakonda Buddhist Complex",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Archaeological Site",
     "Latitude": "17.8345",
     "Longitude": "83.3955",
@@ -193,7 +193,7 @@
   },
   {
     "placeName": "Rishikonda Beach",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Beach",
     "Latitude": "17.7714",
     "Longitude": "83.3956",
@@ -201,7 +201,7 @@
   },
   {
     "placeName": "Victory at Sea War Memorial",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Monument",
     "Latitude": "17.7177",
     "Longitude": "83.3213",
@@ -209,7 +209,7 @@
   },
   {
     "placeName": "Matsya Darshini Aquarium",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Aquarium",
     "Latitude": "17.7195",
     "Longitude": "83.3228",
@@ -217,7 +217,7 @@
   },
   {
     "placeName": "Indira Gandhi Zoological Park",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Zoo",
     "Latitude": "17.7613",
     "Longitude": "83.3459",
@@ -225,7 +225,7 @@
   },
   {
     "placeName": "Tenneti Park",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Park",
     "Latitude": "17.7505",
     "Longitude": "83.3447",
@@ -233,7 +233,7 @@
   },
   {
     "placeName": "VUDA Park",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Park",
     "Latitude": "17.7193",
     "Longitude": "83.3245",
@@ -241,7 +241,7 @@
   },
   {
     "placeName": "Ross Hill Church",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Religious Site",
     "Latitude": "17.6910",
     "Longitude": "83.2776",
@@ -249,7 +249,7 @@
   },
   {
     "placeName": "Bojjannakonda & Lingalakonda",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Archaeological Site",
     "Latitude": "17.8921",
     "Longitude": "83.4406",
@@ -257,7 +257,7 @@
   },
   {
     "placeName": "Pavuralakonda",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Historical Site",
     "Latitude": "17.8705",
     "Longitude": "83.3967",
@@ -265,7 +265,7 @@
   },
   {
     "placeName": "Lawson's Bay Beach",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Beach",
     "Latitude": "17.7415",
     "Longitude": "83.3448",
@@ -273,7 +273,7 @@
   },
   {
     "placeName": "Meadows Park",
-    "City/District": "Visakhapatnam",
+    "City": "Visakhapatnam",
     "Category": "Park",
     "Latitude": "17.7298",
     "Longitude": "83.3174",
@@ -281,7 +281,7 @@
   },
   {
   "placeName": "Sagar Durga Temple",
-  "City/District": "Visakhapatnam",
+  "City": "Visakhapatnam",
   "Category": "Temple",
   "Latitude": "17.6930",
   "Longitude": "83.2805",
@@ -289,7 +289,7 @@
   },
   {
     "placeName": "Rajahmundry",
-    "city/District": "East Godavari",
+    "City": "East Godavari",
     "Category": "City",
     "Latitude": "17.0005",
     "longitude": "81.8040",
@@ -297,7 +297,7 @@
   },
   {
     "placeName": "Papikondalu",
-    "city/District": "East Godavari",
+    "City": "East Godavari",
     "Category": "Hill Range",
     "Latitude": "17.3275",
     "longitude": "81.5760",
@@ -305,7 +305,7 @@
   },
   {
     "placeName": "Draksharamam",
-    "city/District": "East Godavari",
+    "City": "East Godavari",
     "Category": "Temple",
     "Latitude": "16.7928",
     "longitude": "82.0534",
@@ -313,7 +313,7 @@
   },
   {
     "placeName": "Coringa Wildlife Sanctuary",
-    "city/District": "East Godavari",
+    "City": "East Godavari",
     "Category": "Wildlife Sanctuary",
     "Latitude": "16.8336",
     "longitude": "82.2851",
@@ -321,7 +321,7 @@
   },
   {
     "placeName": "Kakinada Beach",
-    "city/District": "East Godavari",
+    "City": "East Godavari",
     "Category": "Beach",
     "Latitude": "16.9306",
     "longitude": "82.2475",
@@ -329,7 +329,7 @@
   },
   {
     "placeName": "Annavaram",
-    "city/District": "East Godavari",
+    "City": "East Godavari",
     "Category": "Temple",
     "Latitude": "17.2831",
     "longitude": "82.3836",
@@ -337,7 +337,7 @@
   },
   {
     "placeName": "Hope Island",
-    "city/District": "East Godavari",
+    "City": "East Godavari",
     "Category": "Island",
     "Latitude": "16.9783",
     "longitude": "82.2736",
@@ -345,7 +345,7 @@
   },
   {
     "placeName": "Samalkot",
-    "city/District": "East Godavari",
+    "City": "East Godavari",
     "Category": "Temple",
     "Latitude": "17.0531",
     "longitude": "82.1744",
@@ -353,7 +353,7 @@
   },
   {
     "placeName": "Maredumilli",
-    "city/District": "East Godavari",
+    "City": "East Godavari",
     "Category": "Forest & Waterfalls",
     "Latitude": "17.5910",
     "longitude": "81.7075",
@@ -361,7 +361,7 @@
   },
   {
     "placeName": "Dowleswaram Barrage",
-    "city/District": "East Godavari",
+    "City": "East Godavari",
     "Category": "Dam",
     "Latitude": "16.9566",
     "longitude": "81.7733",
@@ -369,7 +369,7 @@
   },
   {
     "placeName": "Dwaraka Tirumala",
-    "City/District": "West Godavari",
+    "City": "West Godavari",
     "Category": "Temple",
     "Latitude": "17.2727",
     "Longitude": "81.3945",
@@ -377,7 +377,7 @@
   },
   {
     "placeName": "Kolleru Lake",
-    "City/District": "West Godavari",
+    "City": "West Godavari",
     "Category": "Lake, Wildlife",
     "Latitude": "16.6167",
     "Longitude": "81.2167",
@@ -385,7 +385,7 @@
   },
   {
     "placeName": "Perupalem Beach",
-    "City/District": "West Godavari",
+    "City": "West Godavari",
     "Category": "Beach",
     "Latitude": "16.4000",
     "Longitude": "81.7167",
@@ -393,7 +393,7 @@
   },
   {
     "placeName": "Eluru Buddha Park",
-    "City/District": "West Godavari",
+    "City": "West Godavari",
     "Category": "Monument",
     "Latitude": "16.7100",
     "Longitude": "81.1000",
@@ -401,7 +401,7 @@
   },
   {
     "placeName": "Guntupalli Buddhist Caves",
-    "City/District": "West Godavari",
+    "City": "West Godavari",
     "Category": "Heritage, Caves",
     "Latitude": "16.7900",
     "Longitude": "81.1600",
@@ -409,7 +409,7 @@
   },
   {
     "placeName": "Ksheerarama Temple",
-    "City/District": "West Godavari",
+    "City": "West Godavari",
     "Category": "Temple",
     "Latitude": "16.5333",
     "Longitude": "81.5000",
@@ -417,7 +417,7 @@
   },
   {
     "placeName": "Jangareddygudem Waterfalls",
-    "City/District": "West Godavari",
+    "City": "West Godavari",
     "Category": "Waterfall",
     "Latitude": "17.0800",
     "Longitude": "81.7500",
@@ -425,7 +425,7 @@
   },
   {
     "placeName": "Pattiseema",
-    "City/District": "West Godavari",
+    "City": "West Godavari",
     "Category": "Temple, River Island",
     "Latitude": "17.0136",
     "Longitude": "81.6583",
@@ -433,7 +433,7 @@
   },
   {
     "placeName": "Godavari Bridge",
-    "City/District": "West Godavari",
+    "City": "West Godavari",
     "Category": "Bridge, Landmark",
     "Latitude": "17.0052",
     "Longitude": "81.7785",
@@ -441,7 +441,7 @@
   },
   {
     "placeName": "Somarama Temple",
-    "City/District": "West Godavari",
+    "City": "West Godavari",
     "Category": "Temple",
     "Latitude": "16.9600",
     "Longitude": "81.7800",
@@ -449,7 +449,7 @@
   },
   {
     "placeName": "Natta Rameswaram",
-    "City/District": "West Godavari",
+    "City": "West Godavari",
     "Category": "Temple",
     "Latitude": "16.7000",
     "Longitude": "81.4000",
@@ -457,7 +457,7 @@
   },
   {
     "placeName": "Polavaram Project",
-    "City/District": "West Godavari",
+    "City": "West Godavari",
     "Category": "Dam",
     "Latitude": "17.2500",
     "Longitude": "81.6667",
@@ -465,7 +465,7 @@
   },
   {
     "placeName": "Bapu Museum",
-    "city/District": "Krishna",
+    "City": "Krishna",
     "Category": "Museum",
     "Latitude": "16.5062",
     "longitude": "80.6480",
@@ -473,7 +473,7 @@
   },
   {
     "placeName": "Bhavani Island",
-    "city/District": "Krishna",
+    "City": "Krishna",
     "Category": "Island",
     "Latitude": "16.5083",
     "longitude": "80.6093",
@@ -481,15 +481,15 @@
   },
   {
     "placeName": "Gandhi Hill",
-    "city/District": "Krishna",
+    "City": "Krishna",
     "Category": "Memorial Hill",
     "Latitude": "16.5151",
     "longitude": "80.6234",
-    "famousFor": "The first Gandhi memorial with seven stupas, a library, planetarium, and panoramic city views."
+    "famousFor": "The first Gandhi memorial with seven stupas, a library, planetarium, and panoramic City views."
   },
   {
     "placeName": "Gunadala Matha Shrine",
-    "city/District": "Krishna",
+    "City": "Krishna",
     "Category": "Religious Site",
     "Latitude": "16.5123",
     "longitude": "80.6300",
@@ -497,7 +497,7 @@
   },
   {
     "placeName": "Kanaka Durga Temple",
-    "city/District": "Krishna",
+    "City": "Krishna",
     "Category": "Pilgrimage Site",
     "Latitude": "16.5170",
     "longitude": "80.6094",
@@ -505,7 +505,7 @@
   },
   {
     "placeName": "Kolleru Bird Sanctuary",
-    "city/District": "Krishna",
+    "City": "Krishna",
     "Category": "Bird Sanctuary",
     "Latitude": "16.6167",
     "longitude": "81.2000",
@@ -513,7 +513,7 @@
   },
   {
     "placeName": "Kondapalli Fort",
-    "city/District": "Krishna",
+    "City": "Krishna",
     "Category": "Historical Fort",
     "Latitude": "16.6200",
     "longitude": "80.5210",
@@ -521,7 +521,7 @@
   },
   {
     "placeName": "Kuchipudi",
-    "city/District": "Krishna",
+    "City": "Krishna",
     "Category": "Cultural Heritage",
     "Latitude": "16.1670",
     "longitude": "80.8500",
@@ -529,7 +529,7 @@
   },
   {
     "placeName": "Manginapudi Beach",
-    "city/District": "Krishna",
+    "City": "Krishna",
     "Category": "Beach",
     "Latitude": "16.1700",
     "longitude": "81.1400",
@@ -537,7 +537,7 @@
   },
   {
     "placeName": "Mogalrajapuram Caves",
-    "city/District": "Krishna",
+    "City": "Krishna",
     "Category": "Ancient Caves",
     "Latitude": "16.4975",
     "longitude": "80.6556",
@@ -545,7 +545,7 @@
   },
   {
     "placeName": "Paritala Anjaneya Temple",
-    "city/District": "Krishna",
+    "City": "Krishna",
     "Category": "Religious Monument",
     "Latitude": "16.6403",
     "longitude": "80.4490",
@@ -553,7 +553,7 @@
   },
   {
     "placeName": "Undavalli Caves",
-    "city/District": "Krishna",
+    "City": "Krishna",
     "Category": "Ancient Caves",
     "Latitude": "16.5090",
     "longitude": "80.5790",
@@ -561,7 +561,7 @@
   },
   {
     "placeName": "Victoria Museum",
-    "city/District": "Krishna",
+    "City": "Krishna",
     "Category": "Museum",
     "Latitude": "16.5100",
     "longitude": "80.6480",
@@ -569,7 +569,7 @@
   },
   {
     "placeName": "Amaravati",
-    "city/District": "Guntur ",
+    "City": "Guntur ",
     "Category": "Historical and Religious Site",
     "Latitude": "16.9980",
     "longitude": "79.9785",
@@ -577,7 +577,7 @@
   }, 
   {
     "placeName": "Guntur Public Garden",
-    "city/District": "Guntur ",
+    "City": "Guntur ",
     "Category": "Garden ",
     "Latitude": "16.3066",
     "longitude": "80.4505",
@@ -585,7 +585,7 @@
   },
   {
     "placeName": "Kondaveedu Fort",
-    "city/District": "Guntur ",
+    "City": "Guntur ",
     "Category": "Fort",
     "Latitude": "16.3078",
     "longitude": "80.4711",
@@ -593,7 +593,7 @@
   },
   {
     "placeName": "Guntur Clock Tower",
-    "city/District": "Guntur ",
+    "City": "Guntur ",
     "Category": "Historical Landmark",
     "Latitude": "16.3060",
     "longitude": "80.4500",
@@ -601,7 +601,7 @@
   },
   {
     "placeName": "Disneyland",
-    "city/District": "Guntur",
+    "City": "Guntur",
     "Category": "Amusement Park",
     "Latitude": "33.8121",
     "longitude": "-117.9190",
@@ -609,7 +609,7 @@
   },
   {
     "placeName": "Nagarjuna Sagar Dam",
-    "city/District": "Guntur",
+    "City": "Guntur",
     "Category": "Dam",
     "Latitude": "16.5761",
     "longitude": "79.3180",
@@ -617,7 +617,7 @@
   },
   {
     "placeName": "Bible Mission church",
-    "city/District": "guntur",
+    "City": "guntur",
     "Category": "church",
     "Latitude": "16.3112",
     "longitude": "80.4384",
@@ -625,7 +625,7 @@
   },
   {
     "placeName": "Uppalapadu Nature Conservation",
-    "city/District": "Guntur",
+    "City": "Guntur",
     "Category": "Bird Sanctuary",
     "Latitude": "16.2542",
     "longitude": "80.3647",
@@ -633,7 +633,7 @@
   },
   {
     "placeName": "Ethipothala Waterfalls",
-    "city/District": "Guntur",
+    "City": "Guntur",
     "Category": "Waterfall",
     "Latitude": "16.5646",
     "longitude": "79.3042",
@@ -641,7 +641,7 @@
   },
   {
     "placeName": "Mangalagiri",
-    "city/District": "Guntur",
+    "City": "Guntur",
     "Category": "Temple Town",
     "Latitude": "16.4037",
     "longitude": "80.5585",
@@ -649,7 +649,7 @@
   },
   {
     "placeName": "Bhairavakona",
-    "city/District": "Prakasam",
+    "City": "Prakasam",
     "Category": "Waterfalls & Temple",
     "Latitude": "15.0883",
     "longitude": "79.1267",
@@ -657,7 +657,7 @@
   },
   {
     "placeName": "Kothapatnam Beach",
-    "city/District": "Prakasam",
+    "City": "Prakasam",
     "Category": "Beach",
     "Latitude": "15.3336",
     "longitude": "80.1469",
@@ -665,7 +665,7 @@
   },
   {
     "placeName": "Chennakesava Swamy Temple",
-    "city/District": "Prakasam",
+    "City": "Prakasam",
     "Category": "Temple",
     "Latitude": "15.4991",
     "longitude": "79.7467",
@@ -673,7 +673,7 @@
   },
   {
     "placeName": "Chirala Beach",
-    "city/District": "Prakasam",
+    "City": "Prakasam",
     "Category": "Beach",
     "Latitude": "15.8222",
     "longitude": "80.3510",
@@ -681,7 +681,7 @@
   },
   {
     "placeName": "Gundlakamma Reservoir",
-    "city/District": "Prakasam",
+    "City": "Prakasam",
     "Category": "Reservoir",
     "Latitude": "15.5925",
     "longitude": "79.8347",
@@ -689,7 +689,7 @@
   },
   {
     "placeName": "Pakala Lake",
-    "city/District": "Prakasam",
+    "City": "Prakasam",
     "Category": "Lake",
     "Latitude": "15.4858",
     "longitude": "79.8426",
@@ -697,7 +697,7 @@
   },
   {
     "placeName": "Sri Trikoteswara Swamy Temple",
-    "city/District": "Prakasam",
+    "City": "Prakasam",
     "Category": "Temple",
     "Latitude": "15.3724",
     "longitude": "79.5452",
@@ -705,7 +705,7 @@
   },
   {
     "placeName": "Rajiv Gandhi Wildlife Sanctuary",
-    "city/District": "Prakasam",
+    "City": "Prakasam",
     "Category": "Wildlife Sanctuary",
     "Latitude": "15.5833",
     "longitude": "79.8667",
@@ -713,7 +713,7 @@
   },
   {
     "placeName": "Cumbum Lake",
-    "city/District": "Prakasam",
+    "City": "Prakasam",
     "Category": "Lake",
     "Latitude": "15.5667",
     "longitude": "79.1167",
@@ -721,7 +721,7 @@
   },
   {
     "placeName": "Vodarevu Beach",
-    "city/District": "Prakasam",
+    "City": "Prakasam",
     "Category": "Beach",
     "Latitude": "15.7906",
     "longitude": "80.3219",
@@ -729,7 +729,7 @@
   },
   {
     "placeName": "Mypadu Beach",
-    "city/District": "Nellore",
+    "City": "Nellore",
     "Category": "Beach",
     "Latitude": "14.5000",
     "longitude": "80.1700",
@@ -737,7 +737,7 @@
   },
   {
     "placeName": "Nelapattu Bird Sanctuary",
-    "city/District": "Nellore",
+    "City": "Nellore",
     "Category": "Bird Sanctuary",
     "Latitude": "13.9943",
     "longitude": "79.9682",
@@ -745,7 +745,7 @@
   },
   {
     "placeName": "Penna River",
-    "city/District": "Nellore",
+    "City": "Nellore",
     "Category": "River",
     "Latitude": "14.4500",
     "longitude": "79.9667",
@@ -753,7 +753,7 @@
   },
   {
     "placeName": "Pulicat Lake",
-    "city/District": "Nellore",
+    "City": "Nellore",
     "Category": "Lake",
     "Latitude": "13.5544",
     "longitude": "80.1711",
@@ -761,7 +761,7 @@
   },
   {
     "placeName": "Ranganatha Temple",
-    "city/District": "Nellore",
+    "City": "Nellore",
     "Category": "Religious Site",
     "Latitude": "14.4560",
     "longitude": "79.9865",
@@ -769,7 +769,7 @@
   },
   {
     "placeName": "Udayagiri Fort",
-    "city/District": "Nellore",
+    "City": "Nellore",
     "Category": "Historical Fort",
     "Latitude": "14.8833",
     "longitude": "79.2833",
@@ -777,7 +777,7 @@
   },
   {
     "placeName": "Penchalakona Temple",
-    "city/District": "Nellore",
+    "City": "Nellore",
     "Category": "Religious Site",
     "Latitude": "14.2000",
     "longitude": "79.5000",
@@ -785,7 +785,7 @@
   },
   {
     "placeName": "Venkatagiri Fort",
-    "city/District": "Nellore",
+    "City": "Nellore",
     "Category": "Historical Fort",
     "Latitude": "13.9600",
     "longitude": "79.5800",
@@ -793,7 +793,7 @@
   },
   {
     "placeName": "Tirupati Balaji Temple",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Temple",
     "Latitude": "13.6839",
     "longitude": "79.3475",
@@ -801,7 +801,7 @@
   },
   {
     "placeName": "Sri Kalahasti Temple",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Temple",
     "Latitude": "13.7493",
     "longitude": "79.7037",
@@ -809,7 +809,7 @@
   },
   {
     "placeName": "Horsley Hills",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Hill Station",
     "Latitude": "13.6610",
     "longitude": "78.4021",
@@ -817,7 +817,7 @@
   },
   {
     "placeName": "Kailasakona Waterfalls",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Waterfalls",
     "Latitude": "13.5918",
     "longitude": "79.4257",
@@ -825,7 +825,7 @@
   },
   {
     "placeName": "Chandragiri Fort",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Historical Site",
     "Latitude": "13.5889",
     "longitude": "79.3224",
@@ -833,7 +833,7 @@
   },
   {
     "placeName": "Talakona Waterfalls",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Waterfalls",
     "Latitude": "13.8404",
     "longitude": "79.1483",
@@ -841,7 +841,7 @@
   },
   {
     "placeName": "Sri Venkateswara National Park",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Wildlife Sanctuary",
     "Latitude": "13.8500",
     "longitude": "79.2500",
@@ -849,7 +849,7 @@
   },
   {
     "placeName": "Kanipakam",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Temple",
     "Latitude": "13.2020",
     "longitude": "79.0886",
@@ -857,7 +857,7 @@
   },
   {
     "placeName": "Kaigal Waterfalls",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Waterfalls",
     "Latitude": "13.0722",
     "longitude": "78.5581",
@@ -865,7 +865,7 @@
   },
   {
     "placeName": "Tada Falls (Ubbalamadugu Falls)",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Waterfalls",
     "Latitude": "13.6168",
     "longitude": "79.9412",
@@ -873,7 +873,7 @@
   },
   {
     "placeName": "Gudimallam Temple",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Temple",
     "Latitude": "13.5315",
     "longitude": "79.5065",
@@ -881,7 +881,7 @@
   },
   {
     "placeName": "Sri Padmavathi Ammavari Temple",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Temple",
     "Latitude": "13.6201",
     "longitude": "79.4241",
@@ -889,7 +889,7 @@
   },
   {
     "placeName": "Nagari Hills",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Scenic Spot",
     "Latitude": "13.3333",
     "longitude": "79.5833",
@@ -897,7 +897,7 @@
   },
   {
     "placeName": "Pulicat Lake",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Lake",
     "Latitude": "13.5661",
     "longitude": "80.1750",
@@ -905,7 +905,7 @@
   },
   {
     "placeName": "Sri Kalyana Venkateswara Swamy Temple",
-    "city/District": "Chittoor",
+    "City": "Chittoor",
     "Category": "Temple",
     "Latitude": "13.5786",
     "longitude": "79.3612",
@@ -913,7 +913,7 @@
   },
   {
     "placeName": "Gandikota Fort",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "Historical & Heritage",
     "Latitude": "15.5649",
     "Longitude": "78.2860",
@@ -921,7 +921,7 @@
   },
   {
     "placeName": "Belum Caves",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "caves",
     "Latitude": "15.1254",
     "Longitude": "78.1250",
@@ -929,7 +929,7 @@
   },
   {
     "placeName": "Ameen Peer Dargah (Pedda Dargah)",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "Religious",
     "Latitude": "14.4700",
     "Longitude": "78.8267",
@@ -937,7 +937,7 @@
   },
   {
     "placeName": "Brahmamgari Matham",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "Religious",
     "Latitude": "14.8410",
     "Longitude": "78.8078",
@@ -945,7 +945,7 @@
   },
   {
     "placeName": "Devuni Kadapa (Tirumala Gateway)",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "Religious",
     "Latitude": "14.4792",
     "Longitude": "78.8244",
@@ -953,7 +953,7 @@
   },
   {
     "placeName": "Gandikota Gorge & Pennar River",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "Rivers",
     "Latitude": "15.5662",
     "Longitude": "78.2842",
@@ -961,7 +961,7 @@
   },
   {
     "placeName": "Siddavatam Fort",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "Historical & Heritage",
     "Latitude": "14.4728",
     "Longitude": "78.9483",
@@ -969,7 +969,7 @@
   },
   {
     "placeName": "Rayalacheruvu Lake",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "Lakes",
     "Latitude": "14.4006",
     "Longitude": "78.8203",
@@ -977,7 +977,7 @@
   },
   {
     "placeName": "Lankamalleswara Wildlife Sanctuary",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "Wildlife & Nature",
     "Latitude": "14.7235",
     "Longitude": "78.9562",
@@ -985,7 +985,7 @@
   },
   {
     "placeName": "Sri Kodandarama Swamy Temple, Vontimitta",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "Religious",
     "Latitude": "14.3765",
     "Longitude": "79.0524",
@@ -993,7 +993,7 @@
   },
   {
     "placeName": "Pushpagiri Temples",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "Religious",
     "Latitude": "14.7163",
     "Longitude": "78.7914",
@@ -1001,7 +1001,7 @@
   },
   {
     "placeName": "Gandi Anjaneya Swamy Temple",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "Religious",
     "Latitude": "14.4190",
     "Longitude": "78.3900",
@@ -1009,7 +1009,7 @@
   },
   {
     "placeName": "Gandikota Camping & Trekking",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "Adventure & Trekking",
     "Latitude": "15.5649",
     "Longitude": "78.2860",
@@ -1017,7 +1017,7 @@
   },
   {
     "placeName": "Seshachalam Hills",
-    "City/District": "Kadapa",
+    "City": "Kadapa",
     "Category": "Adventure & Trekking",
     "Latitude": "13.6730",
     "Longitude": "79.3175",
@@ -1025,7 +1025,7 @@
   },
   {
     "placeName": "ISKCON Temple",
-    "City/District": "Anantapur",
+    "City": "Anantapur",
     "Category": "Temple",
     "Latitude": "14.804",
     "Longitude": "77.594",
@@ -1033,7 +1033,7 @@
   },
   {
     "placeName": "Ahobilam Temple",
-    "City/District": "Anantapur",
+    "City": "Anantapur",
     "Category": "Temple",
     "Latitude": "15.250",
     "Longitude": "78.564",
@@ -1041,7 +1041,7 @@
   },
   {
     "placeName": "Bugga Ramalingeswara Swami Temple",
-    "City/District": "Anantapur",
+    "City": "Anantapur",
     "Category": "Temple",
     "Latitude": "14.924",
     "Longitude": "77.997",
@@ -1049,7 +1049,7 @@
   },
   {
     "placeName": "Penukonda Fort",
-    "City/District": "Anantapur",
+    "City": "Anantapur",
     "Category": "Fort",
     "Latitude": "14.096",
     "Longitude": "77.597",
@@ -1057,7 +1057,7 @@
   },
   {
     "placeName": "Thimmamma Marrimanu",
-    "City/District": "Anantapur",
+    "City": "Anantapur",
     "Category": "Ancient Tree",
     "Latitude": "14.066",
     "Longitude": "78.278",
@@ -1065,7 +1065,7 @@
   },
   {
     "placeName": "Veera Bhadra Temple",
-    "City/District": "Anantapur",
+    "City": "Anantapur",
     "Category": "Temple",
     "Latitude": "14.083",
     "Longitude": "77.684",
@@ -1073,7 +1073,7 @@
   },
   {
     "placeName": "Tadipatri",
-    "City/District": "Anantapur",
+    "City": "Anantapur",
     "Category": "Town",
     "Latitude": "15.138",
     "Longitude": "77.968",
@@ -1081,7 +1081,7 @@
   },
   {
     "placeName": "Batrepalli Waterfalls",
-    "City/District": "Anantapur",
+    "City": "Anantapur",
     "Category": "WaterFalls",
     "Latitude": "14.236",
     "Longitude": "78.180",
@@ -1089,7 +1089,7 @@
   },
   {
     "placeName": "kona waterfalls",
-    "City/District": "Anantapur",
+    "City": "Anantapur",
     "Category": "WaterFalls",
     "Latitude": "15.157",
     "Longitude": "77.903",
@@ -1097,7 +1097,7 @@
   },
   {
     "placeName": "Belum Caves",
-    "city/District": "Kurnool",
+    "City": "Kurnool",
     "Category": "Cave System",
     "Latitude": "15.0971",
     "longitude": "78.1173",
@@ -1105,7 +1105,7 @@
   },
   {
     "placeName": "Yaganti Temple",
-    "city/District": "Kurnool",
+    "City": "Kurnool",
     "Category": "Temple",
     "Latitude": "15.3450",
     "longitude": "78.0589",
@@ -1113,7 +1113,7 @@
   },
   {
     "placeName": "Oravakallu Rock Garden",
-    "city/District": "Kurnool",
+    "City": "Kurnool",
     "Category": "Park",
     "Latitude": "15.8475",
     "longitude": "78.0564",
@@ -1121,7 +1121,7 @@
   },
   {
     "placeName": "Konda Reddy Fort",
-    "city/District": "Kurnool",
+    "City": "Kurnool",
     "Category": "Historical Fort",
     "Latitude": "15.8250",
     "longitude": "78.0410",
@@ -1129,7 +1129,7 @@
   },
   {
     "placeName": "Rollapadu Wildlife Sanctuary",
-    "city/District": "Kurnool",
+    "City": "Kurnool",
     "Category": "Wildlife Sanctuary",
     "Latitude": "15.1500",
     "longitude": "78.4167",
@@ -1137,7 +1137,7 @@
   },
   {
     "placeName": "Mahanandi Temple",
-    "city/District": "Kurnool",
+    "City": "Kurnool",
     "Category": "Temple",
     "Latitude": "15.5105",
     "longitude": "78.6327",
@@ -1145,7 +1145,7 @@
   },
   {
     "placeName": "Mantralayam",
-    "city/District": "Kurnool",
+    "City": "Kurnool",
     "Category": "Pilgrimage Site",
     "Latitude": "15.7723",
     "longitude": "77.4294",
@@ -1153,7 +1153,7 @@
   },
   {
     "placeName": "Jagannatha Hill",
-    "city/District": "Kurnool",
+    "City": "Kurnool",
     "Category": "Scenic Spot",
     "Latitude": "15.6097",
     "longitude": "78.3347",
@@ -1161,7 +1161,7 @@
   },
   {
     "placeName": "Nallamala Forest",
-    "city/District": "Kurnool",
+    "City": "Kurnool",
     "Category": "Forest Reserve",
     "Latitude": "15.3760",
     "longitude": "78.8852",
