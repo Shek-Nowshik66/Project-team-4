@@ -18,7 +18,7 @@ const LoginPage = ({ navigation }) => {
   const [message, setMessage] = useState("");
   const [message2, setMessage2] = useState("");
 
-  const API_URL = "http://localhost/api/login/";  // Change to your API URL
+  // const API_URL = "http://localhost/api/login/";  // Change to your API URL
 
   // Fetch all registered users from API
 
@@ -29,7 +29,7 @@ const LoginPage = ({ navigation }) => {
       return;
     }
     try {
-      const response = await axios.post(`${API_URL}`, {
+      const response = await axios.post(`http://localhost/api/login/`, {
         username,
         password,
       });
@@ -90,8 +90,6 @@ const LoginPage = ({ navigation }) => {
               autoCapitalize="none"
             />
 
-            {message ? <Text style={tw`mt-4 text-center font-semibold text-red-500`}>{message}</Text> : null}
-
             {/* Password Input */}
             <TextInput
               style={[tw`rounded-lg p-2 w-full mt-3 text-base bg-white border border-green-500 shadow-md focus:border-green-700 `, { elevation: 5 }]}
@@ -101,6 +99,7 @@ const LoginPage = ({ navigation }) => {
               onChangeText={(text) => setPassword(text)}
             />
             {message2 ? <Text style={tw`mt-4 text-center font-semibold text-red-500`}>{message2}</Text> : null}
+            {message ? <Text style={tw`mt-4 text-center font-semibold text-red-500`}>{message}</Text> : null}
 
             {/* Remember Me & Forgot Password */}
             <View style={tw`flex-row items-center justify-between w-full my-4 flex-wrap`}>
@@ -142,3 +141,4 @@ const LoginPage = ({ navigation }) => {
 };
 
 export default LoginPage;
+
