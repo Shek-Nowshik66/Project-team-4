@@ -9,7 +9,7 @@ const HomeScreen = () => {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    axios.get("http://localhost:8000/api/locations")
+    axios.get("http://192.168.54.249:8000/api/locations")
       .then((response) => {
         if (Array.isArray(response.data)) {
           setLocations(response.data);
@@ -36,7 +36,7 @@ const HomeScreen = () => {
             <View key={item?.id ?? index} style={tw`bg-white p-6 my-2 rounded-xl shadow-lg w-[48%] md:w-1/4 border border-gray-200`}> 
               <Text style={tw`text-lg font-semibold text-gray-900 text-center mb-2`}>{item?.placeName ?? "Unknown"}</Text>
               <Text style={tw`text-gray-600 text-center`}>📍 {item?.City ?? "N/A"}</Text>
-              <Text style={tw`text-gray-700 text-center italic my-2`}>{item?.famousFor ?? "N/A"}</Text>
+              {/* <Text style={tw`text-gray-700 text-center italic my-2`}>{item?.famousFor ?? "N/A"}</Text> */}
               <Text style={tw`text-gray-600 text-center`}>🌍 {item?.Latitude ?? "N/A"}, {item?.Longitude ?? "N/A"}</Text>
             </View>
           ))}

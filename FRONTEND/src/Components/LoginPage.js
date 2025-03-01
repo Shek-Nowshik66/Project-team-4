@@ -7,18 +7,20 @@ import { FontAwesome } from "@expo/vector-icons";
 import tw from 'twrnc';
 import axios from "axios";
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { useNavigation } from '@react-navigation/native';
 import { SocialMedia } from "./SocialMedia";
 
 const LoginPage = ({ navigation }) => {
-  const [error, setError] = useState("");
   const [password, setPassword] = useState("");
   const [rememberMe, setRememberMe] = useState(false);
   const [username, setUsername] = useState("");
   const [message, setMessage] = useState("");
   const [message2, setMessage2] = useState("");
 
+<<<<<<< HEAD
   // const API_URL = "http://localhost/api/login/";  // Change to your API URL
+=======
+  const API_URL = "http://192.168.54.249:8000/api/login/";  // Change to your API URL
+>>>>>>> 30ad4ca55b30bf3587ce3619aa06faa4c1aac70c
 
   // Fetch all registered users from API
 

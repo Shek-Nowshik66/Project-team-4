@@ -9,3 +9,4 @@ staticfiles/
 static/
 pipfile
 pipfile.lock
+requirements.txt
