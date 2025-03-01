@@ -9,7 +9,7 @@ const HomeScreen = () => {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    axios.get("http://192.168.54.249:8000/api/locations")
+    axios.get("http://localhost:8000/api/locations")
       .then((response) => {
         if (Array.isArray(response.data)) {
           setLocations(response.data);
@@ -28,7 +28,7 @@ const HomeScreen = () => {
   if (error) return <Text style={tw`text-red-500 text-center mt-4 text-lg font-semibold`}>Error: {error}</Text>;
 
   return (
-    <View style={tw`flex-1 bg-gray-100`}> 
+    <View style={tw`flex-1 bg-blue-100`}> 
       <Text style={tw`text-2xl font-bold text-center text-gray-800 my-4`}>Locations</Text>
       <ScrollView contentContainerStyle={tw`p-4`} style={tw`flex-1`}> 
         <View style={tw`flex-row flex-wrap justify-between`}> 
