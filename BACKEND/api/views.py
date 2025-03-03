@@ -1,7 +1,4 @@
 import json
-import os
-import cloudinary.uploader
-from django.conf import settings
 from rest_framework import status
 from rest_framework.decorators import api_view
 from django.http import JsonResponse
@@ -48,12 +45,3 @@ def save_location(request):
     else:
         print(serializer.errors)
         return Response(serializer.errors, status = status.HTTP_400_BAD_REQUEST)
-
-def upload_all_images(request):
-    """
-        Recursively uploads all images from 'backend/public/district/mandals/...'
-    """
-    public_dir = os.path.join(settings.BASE_DIR, 'backend', 'public')
-
-    if not os.path.exists(public_dir):
-        return Response({'error': 'Public folder not found.'}, status=status.HTTP_404_NOT_FOUND)

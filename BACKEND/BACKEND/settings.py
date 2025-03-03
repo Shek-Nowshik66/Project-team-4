@@ -82,7 +82,6 @@ CORS_ALLOWED_ORIGINS = [
     "http://192.168.54.249:8000"
 ]
 
-
 ROOT_URLCONF = 'BACKEND.urls'
 
 TEMPLATES = [
@@ -103,7 +102,6 @@ TEMPLATES = [
 
 WSGI_APPLICATION = 'BACKEND.wsgi.application'
 
-
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
@@ -117,11 +115,8 @@ DATABASES = {
     }
 }
 
-
 # Password validation
 # https://docs.djangoproject.com/en/5.1/ref/settings/#auth-password-validators
-
-
 
 # Email Configuration
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
@@ -130,7 +125,6 @@ EMAIL_PORT = 587                          # Standard port for SMTP with TLS
 EMAIL_USE_TLS = True                      # Enables secure connection
 EMAIL_HOST_USER = 'your-email@example.com'   # Your email address
 EMAIL_HOST_PASSWORD = 'your-email-password'  # Your email password
-
 
 AUTH_PASSWORD_VALIDATORS = [
     {
@@ -147,7 +141,6 @@ AUTH_PASSWORD_VALIDATORS = [
     },
 ]
 
-
 # Internationalization
 # https://docs.djangoproject.com/en/5.1/topics/i18n/
 
@@ -158,7 +151,6 @@ TIME_ZONE = 'UTC'
 USE_I18N = True
 
 USE_TZ = True
-
 
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/5.1/howto/static-files/
