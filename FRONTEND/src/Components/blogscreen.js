@@ -33,8 +33,31 @@ const BlogScreen = ({ navigation }) => {
       const filtered = locations.filter((place) =>
         place.placeName.toLowerCase().includes(text.toLowerCase())
       );
+      if (text !== '' && filtered.length === 0) {
+        setError('No results found');
+      } else {
+        setError(null);
+      }
       setFilteredLocations(filtered);
     }
+  };
+
+  const highlightText = (text, highlight) => {
+    if (!highlight.trim()) {
+      return <Text>{text}</Text>;
+    }
+    const parts = text.split(new RegExp(`(${highlight})`, 'gi'));
+    return (
+      <Text>
+        {parts.map((part, index) =>
+          part.toLowerCase() === highlight.toLowerCase() ? (
+            <Text key={index} style={tw`bg-yellow-200`}>{part}</Text>
+          ) : (
+            part
+          )
+        )}
+      </Text>
+    );
   };
 
   return (
@@ -65,9 +88,9 @@ const BlogScreen = ({ navigation }) => {
           contentContainerStyle={tw`p-4`}
           renderItem={({ item }) => (
             <View style={tw`bg-white p-4 mb-4 rounded-2xl shadow-lg`}>
-              <Text style={tw`text-black text-xl font-bold`}>{item.placeName}</Text>
-              <Text style={tw`text-gray-700 text-sm`}>{item.City} • {item.Category}</Text>
-              <Text style={tw`text-gray-600 mt-1`}>{item.famousFor} </Text>
+              <Text style={tw`text-black text-xl font-bold`}>{highlightText(item.placeName, searchText)}</Text>
+              <Text style={tw`text-gray-700 text-sm`}>{highlightText(item.City, searchText)} • {highlightText(item.Category, searchText)}</Text>
+              <Text style={tw`text-gray-600 mt-1`}>{highlightText(item.famousFor, searchText)}</Text>
             </View>
           )}
         />
