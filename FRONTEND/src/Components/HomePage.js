@@ -1,9 +1,11 @@
 import React, { useEffect, useState } from "react";
 import { View, Text, ActivityIndicator, ScrollView } from "react-native";
 import axios from "axios";
+// import LocationContext from "./LocationContext";
 import tw from "twrnc";
 
 const HomeScreen = () => {
+  // const { setDestination } = useContext(LocationContext);
   const [locations, setLocations] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
@@ -12,6 +14,7 @@ const HomeScreen = () => {
     axios.get("http://localhost:8000/api/locations")
       .then((response) => {
         if (Array.isArray(response.data)) {
+          console.log(response.data)
           setLocations(response.data);
         } else {
           setError("Invalid data format");
@@ -47,4 +50,6 @@ const HomeScreen = () => {
 };
 
 export default HomeScreen;
+
+
 
