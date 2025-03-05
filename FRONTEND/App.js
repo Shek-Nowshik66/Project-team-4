@@ -8,18 +8,22 @@ import LoginPage from './src/Components/LoginPage';
 import RegisterScreen from './src/Components/registration';
 import ResetPasswordScreen from './src/Components/passwordReset';
 import Navigation from './src/Components/Navigation';
+import MapScreen from './src/Components/maps';
+import {LocationProvider} from './src/Components/LocationContext';
+
 const Stack = createStackNavigator();
 
 export default function App() {
   return (
+    <LocationProvider>
     <NavigationContainer>
       <SafeAreaView style={{ flex: 1 }}>
-        <Stack.Navigator initialRouteName="Navigation" >
+        <Stack.Navigator initialRouteName="Navi" >
           <Stack.Screen name="Location" component={LocationAccess} />
           <Stack.Screen name="Login" component={LoginPage} />
           <Stack.Screen name="Register" component={RegisterScreen} />
           <Stack.Screen name="ResetPassword" component={ResetPasswordScreen} />
-          
+          <Stack.Screen name='MapScreen' component={MapScreen}/>
           {/* Tab navigation (Main app page) */}
           <Stack.Screen 
             name="Navigation" 
@@ -29,6 +33,7 @@ export default function App() {
         </Stack.Navigator>
       </SafeAreaView>
     </NavigationContainer>
+    </LocationProvider>
   );
 }
 

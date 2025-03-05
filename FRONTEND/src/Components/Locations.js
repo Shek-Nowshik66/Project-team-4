@@ -3,8 +3,11 @@ import { View, Text, Button } from 'react-native';
 import * as Location from 'expo-location';
 import tw from 'twrnc';
 import axios from 'axios';
+import { useContext } from "react";
+import LocationContext from "./LocationContext";
 
 export default function LocationAccess({navigation}) {
+  const { setUserLocation } = useContext(LocationContext);
   const [permissionGranted, setPermissionGranted] = useState(false);
   const [location, setLocation] = useState(null);
 
@@ -34,11 +37,15 @@ export default function LocationAccess({navigation}) {
       });
       const { latitude, longitude } = currentLocation.coords;
       setLocation({ latitude, longitude });
+
+      setUserLocation({ latitude, longitude });
+
       console.log(`Latitude: ${latitude}, Longitude: ${longitude}`);
       await axios.post('http://192.168.54.249:8000/api/save-location/',{
         "latitude" : latitude,
         "longitude" : longitude,
       })
+      
       navigation.navigate('Login');
     } catch (error) {
       console.error('Error fetching location:', error);
@@ -68,4 +75,5 @@ export default function LocationAccess({navigation}) {
     </View>
   );
 }
+
 
