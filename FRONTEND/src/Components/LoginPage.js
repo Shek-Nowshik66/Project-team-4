@@ -16,7 +16,7 @@ const LoginPage = ({ navigation }) => {
   const [message, setMessage] = useState("");
   const [message2, setMessage2] = useState("");
 
-  const API_URL = "http://192.168.54.249:8000/api/login/";  // Change to your API URL
+  const API_URL = "http://Localhost:8000/api/login/";  // Change to your API URL
 
   // Fetch all registered users from API
 
@@ -32,6 +32,7 @@ const LoginPage = ({ navigation }) => {
         password,
       });
       await AsyncStorage.setItem('userToken', response.data.token);
+      console.log(response.data.token);
       console.log('Login successful:', response.data);
       navigation.replace('Navigation');
     } catch (err) {
