@@ -3,7 +3,7 @@
 - python -m venv myenv
 - myenv/Scripts/activate
 - cd backend
-- python install -r requirements.txt
+- pip install -r requirements.txt
 - python manage.py runserver
 
 ---
