@@ -9,8 +9,8 @@ const ExploreScreen = () => {
   const navigation = useNavigation();
   const [categories, setCategories] = useState([]);
   const [loading, setLoading] = useState(true);
-  const [numColumns, setNumColumns] = useState(2); // State variable for number of columns
-  const [key, setKey] = useState(1); // State variable for key to force re-render
+  const [numColumns, setNumColumns] = useState(2);
+  const [key, setKey] = useState(1);
   const defaultImage = require('../../assets/tourism.png');
 
   useEffect(() => {
@@ -58,13 +58,13 @@ const ExploreScreen = () => {
 
   return (
     <View style={tw`flex-1 bg-white`}>
-      <Text style={tw`text-2xl font-bold mb-4`}>Explore Categories</Text>
+      <Text style={[tw`text-2xl font-bold mb-4`, { fontFamily: 'sans-serif' }]}>Explore Categories</Text>
       <ScrollView contentContainerStyle={tw`p-4`} style={tw`flex-1`}>
         <FlatList
-          key={key} // Use key to force re-render when numColumns changes
+          key={key}
           data={categories}
           keyExtractor={(item, index) => `${item}-${index}`}
-          numColumns={numColumns} // Use state variable for number of columns
+          numColumns={numColumns}
           columnWrapperStyle={tw`justify-between`}
           renderItem={({ item }) => (
             <View style={tw`${numColumns === 4 ? 'w-[23%]' : 'w-[48%]'} mb-4`}>
@@ -75,7 +75,7 @@ const ExploreScreen = () => {
                   imageStyle={tw`rounded-lg`}
                 >
                   <View style={tw`bg-black bg-opacity-50 p-2`}>
-                    <Text style={tw`text-white text-lg font-bold`}>{item}</Text>
+                    <Text style={[tw`text-white text-lg font-bold`, { fontFamily: 'sans-serif' }]}>{item}</Text>
                   </View>
                 </ImageBackground>
               </TouchableOpacity>

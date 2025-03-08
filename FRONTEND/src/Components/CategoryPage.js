@@ -1,51 +1,49 @@
 import React, { useEffect, useState } from "react";
-import { View, Text, FlatList, ActivityIndicator, ScrollView, TouchableOpacity } from "react-native";
-import { useRoute, useNavigation } from "@react-navigation/native";
+import { View, Text, FlatList, ActivityIndicator, ScrollView } from "react-native";
+import { useRoute } from "@react-navigation/native";
 import axios from "axios";
 import tw from "twrnc";
 
 const CategoryScreen = ({ route }) => {
-    const { category } = route.params || {}; // ✅ Get category from navigation
-    const [places, setPlaces] = useState([]);
-    const [loading, setLoading] = useState(true);
-  
-    useEffect(() => {
-      if (!category) return; // ✅ Prevent API call if category is missing
-  
-      console.log("Fetching places for category:", category); // ✅ Debugging
-      axios.get("http://localhost:8000/api/locations")
-        .then(response => {
-          console.log("API Response:", response.data); // ✅ Debugging
-          const filteredPlaces = response.data.filter(
-            place => place.Category.toLowerCase() === category.toLowerCase()
-          );
-          console.log("Filtered Places:", filteredPlaces); // ✅ Debugging
-          setPlaces(filteredPlaces);
-        })
-        .catch(error => console.error("Error fetching places:", error))
-        .finally(() => setLoading(false));
-    }, [category]);
-  
-    if (loading) {
-      return <Text style={tw`text-lg text-center mt-10`}>Loading...</Text>;
-    }
-  
-    return (
-      <ScrollView contentContainerStyle={tw`flex-1 p-4 bg-white`}>
+  const { category } = route.params || {};
+  const [places, setPlaces] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+
+    console.log("Fetching places for category:", category);
+    axios.get("http://localhost:8000/api/locations")
+      .then(response => {
+        console.log("API Response:", response.data);
+        const filteredPlaces = response.data.filter(
+          place => place.Category.toLowerCase() === category.toLowerCase()
+        );
+        console.log("Filtered Places:", filteredPlaces);
+        setPlaces(filteredPlaces);
+      })
+      .catch(error => console.error("Error fetching places:", error))
+      .finally(() => setLoading(false));
+  }, [category]);
+
+  if (loading) {
+    return <Text style={[tw`text-lg text-center mt-10`, { fontFamily: 'sans-serif' }]}>Loading...</Text>;
+  }
+
+  return (
+    <ScrollView contentContainerStyle={tw`flex-1 p-4 bg-white`}>
       <FlatList
         data={places}
-        keyExtractor={(item, index) => `${item.placeName}-${index}`} // Ensure unique keys
+        keyExtractor={(item, index) => `${item.placeName}-${index}`}
         renderItem={({ item }) => (
           <View style={tw`p-4 bg-gray-100 rounded-lg mb-3`}>
-            <Text style={tw`text-lg font-bold`}>{item.placeName}</Text>
-            <Text style={tw`text-base text-gray-600`}>City: {item.City}</Text>
-            <Text style={tw`text-base text-gray-600`}>{item.famousFor}</Text>
+            <Text style={[tw`text-lg font-bold`, { fontFamily: 'sans-serif' }]}>{item.placeName}</Text>
+            <Text style={[tw`text-base text-gray-600`, { fontFamily: 'sans-serif' }]}>City: {item.City}</Text>
+            <Text style={[tw`text-base text-gray-600`, { fontFamily: 'sans-serif' }]}>{item.famousFor}</Text>
           </View>
         )}
       />
     </ScrollView>
-    );
-  };
+  );
+};
 
-  export default CategoryScreen;
-  
+export default CategoryScreen;
