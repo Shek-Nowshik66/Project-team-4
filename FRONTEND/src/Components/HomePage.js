@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { View, Text, ActivityIndicator, ScrollView, TouchableOpacity, Dimensions } from "react-native";
+import { View, Text, ActivityIndicator, ScrollView, TouchableOpacity, Dimensions, Image } from "react-native";
 import axios from "axios";
 import { useContext } from "react";
 import LocationContext from "./LocationContext";
@@ -12,8 +12,9 @@ const HomeScreen = () => {
   const [locations, setLocations] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-  const [numColumns, setNumColumns] = useState(2); // State variable for number of columns
+  const [numColumns, setNumColumns] = useState(1); // State variable for number of columns
   const [key, setKey] = useState(1); // State variable for key to force re-render
+  const defaultImage = require('../../assets/tourism.png'); // Default image from assets
 
   useEffect(() => {
     axios.get("http://localhost:8000/api/locations")
@@ -35,16 +36,16 @@ const HomeScreen = () => {
   useEffect(() => {
     const updateNumColumns = () => {
       const screenWidth = Dimensions.get('window').width;
-      const newNumColumns = screenWidth >= 768 ? 3 : 1;
+      const newNumColumns = screenWidth >= 1024 ? 3 : screenWidth >= 768 ? 2 : 1;
       setNumColumns(newNumColumns);
-      setKey(prevKey => prevKey + 1);
+      setKey(prevKey => prevKey + 1); // Change key to force re-render
     };
 
-    updateNumColumns();
-    Dimensions.addEventListener('change', updateNumColumns);
+    updateNumColumns(); // Initial call
+    Dimensions.addEventListener('change', updateNumColumns); // Update on screen size change
 
     return () => {
-      Dimensions.removeEventListener('change', updateNumColumns);
+      Dimensions.removeEventListener('change', updateNumColumns); // Cleanup listener on unmount
     };
   }, []);
 
@@ -57,7 +58,12 @@ const HomeScreen = () => {
       <ScrollView contentContainerStyle={tw`p-4`} style={tw`flex-1`}>
         <View style={tw`flex-row flex-wrap justify-between`}>
           {locations.map((item, index) => (
-            <View key={item?.id ?? index} style={tw`${numColumns === 3 ? 'w-[30%]' : 'w-full'} bg-white p-6 my-2 rounded-xl shadow-lg border border-gray-200`}>
+            <View key={item?.id ?? index} style={tw`${numColumns === 3 ? 'w-[30%]' : numColumns === 2 ? 'w-[48%]' : 'w-full'} bg-white p-6 my-2 rounded-xl shadow-lg border border-gray-200`}>
+              <Image
+                source={item?.image ? { uri: item.image } : defaultImage}
+                style={tw`w-full h-40 rounded-lg mb-4`}
+                resizeMode="cover"
+              />
               <Text style={tw`text-lg font-semibold text-gray-900 text-center mb-2`}>{item?.placeName ?? "Unknown"}</Text>
               <Text style={tw`text-gray-600 text-center`}>📍 {item?.City ?? "N/A"}</Text>
               <Text style={tw`text-gray-600 text-center`}>🌍 {item?.Latitude ?? "N/A"}, {item?.Longitude ?? "N/A"}</Text>

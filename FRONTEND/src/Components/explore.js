@@ -4,6 +4,7 @@ import { useNavigation } from "@react-navigation/native";
 import axios from "axios";
 import tw from "twrnc";
 import { ScrollView } from "react-native-gesture-handler";
+import { useWindowDimensions } from 'react-native';
 
 const ExploreScreen = () => {
   const navigation = useNavigation();
