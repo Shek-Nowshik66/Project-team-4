@@ -16,10 +16,9 @@ const HomeScreen = () => {
   const [key, setKey] = useState(1); // State variable for key to force re-render
 
   useEffect(() => {
-    axios.get("http://localhost:8000/api/locations")
+    axios.get("http://192.168.11.230:8000/api/locations")
       .then((response) => {
         if (Array.isArray(response.data)) {
-          console.log(response.data)
           setLocations(response.data);
         } else {
           setError("Invalid data format");
