@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { View, Text, ActivityIndicator, ScrollView, Touchable, TouchableOpacity } from "react-native";
+import { View, Text, ActivityIndicator, ScrollView, TouchableOpacity, Dimensions } from "react-native";
 import axios from "axios";
 import { useContext } from "react";
 import LocationContext from "./LocationContext";
@@ -12,6 +12,8 @@ const HomeScreen = () => {
   const [locations, setLocations] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [numColumns, setNumColumns] = useState(2); // State variable for number of columns
+  const [key, setKey] = useState(1); // State variable for key to force re-render
 
   useEffect(() => {
     axios.get("http://localhost:8000/api/locations")
@@ -30,6 +32,22 @@ const HomeScreen = () => {
       });
   }, []);
 
+  useEffect(() => {
+    const updateNumColumns = () => {
+      const screenWidth = Dimensions.get('window').width;
+      const newNumColumns = screenWidth >= 768 ? 3 : 1;
+      setNumColumns(newNumColumns);
+      setKey(prevKey => prevKey + 1);
+    };
+
+    updateNumColumns();
+    Dimensions.addEventListener('change', updateNumColumns);
+
+    return () => {
+      Dimensions.removeEventListener('change', updateNumColumns);
+    };
+  }, []);
+
   if (loading) return <ActivityIndicator style={tw`flex-1 justify-center items-center`} size="large" color="#2563eb" />;
   if (error) return <Text style={tw`text-red-500 text-center mt-4 text-lg font-semibold`}>Error: {error}</Text>;
 
@@ -39,10 +57,9 @@ const HomeScreen = () => {
       <ScrollView contentContainerStyle={tw`p-4`} style={tw`flex-1`}>
         <View style={tw`flex-row flex-wrap justify-between`}>
           {locations.map((item, index) => (
-            <View key={item?.id ?? index} style={tw`bg-white p-6 my-2 rounded-xl shadow-lg w-[48%] md:w-1/4 border border-gray-200`}>
+            <View key={item?.id ?? index} style={tw`${numColumns === 3 ? 'w-[30%]' : 'w-full'} bg-white p-6 my-2 rounded-xl shadow-lg border border-gray-200`}>
               <Text style={tw`text-lg font-semibold text-gray-900 text-center mb-2`}>{item?.placeName ?? "Unknown"}</Text>
               <Text style={tw`text-gray-600 text-center`}>📍 {item?.City ?? "N/A"}</Text>
-              {/* <Text style={tw`text-gray-700 text-center italic my-2`}>{item?.famousFor ?? "N/A"}</Text> */}
               <Text style={tw`text-gray-600 text-center`}>🌍 {item?.Latitude ?? "N/A"}, {item?.Longitude ?? "N/A"}</Text>
               <TouchableOpacity
                 onPress={() => {
@@ -54,12 +71,9 @@ const HomeScreen = () => {
             </View>
           ))}
         </View>
-      </ScrollView >
-    </View >
+      </ScrollView>
+    </View>
   );
 };
 
 export default HomeScreen;
-
-
-
