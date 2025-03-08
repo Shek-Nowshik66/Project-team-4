@@ -11,7 +11,7 @@ import Navigation from './src/Components/Navigation';
 import MapScreen from './src/Components/maps';
 import CategoryScreen from './src/Components/CategoryPage';
 import {LocationProvider} from './src/Components/LocationContext';
-import Header from './src/Components/Header';
+// import Header from './src/Components/Header';
 import SettingScreen from './src/Components/settings';
 import ProfileScreen from './src/Components/profile';
 import LogoutScreen from './src/Components/logout';
@@ -23,14 +23,14 @@ export default function App() {
     <LocationProvider>
     <NavigationContainer>
       <SafeAreaView style={{ flex: 1 }}>
-        <Stack.Navigator initialRouteName="Header" >
+        <Stack.Navigator initialRouteName="Navigation" >
           <Stack.Screen name="Location" component={LocationAccess} />
           <Stack.Screen name="Login" component={LoginPage} />
           <Stack.Screen name="Register" component={RegisterScreen} />
           <Stack.Screen name="ResetPassword" component={ResetPasswordScreen} />
           <Stack.Screen name='MapScreen' component={MapScreen}/>
           <Stack.Screen name="CategoryScreen" component={CategoryScreen} /> 
-          <Stack.Screen name="Header" component={Header}/>
+          {/* <Stack.Screen name="Header" component={Header}/> */}
           <Stack.Screen name="Settings" component={SettingScreen}/>
           <Stack.Screen name="Profile" component={ProfileScreen}/>
           <Stack.Screen name="Logout" component={LogoutScreen}/>

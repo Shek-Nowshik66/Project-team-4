@@ -5,6 +5,7 @@ import { useContext } from "react";
 import LocationContext from "./LocationContext";
 import tw from "twrnc";
 import { useNavigation } from "@react-navigation/native";
+import Header from "./Header";
 
 const HomeScreen = () => {
   const navigation = useNavigation();
@@ -52,7 +53,7 @@ const HomeScreen = () => {
 
   return (
     <View style={tw`flex-1 bg-blue-100`}>
-      <Text style={tw`text-2xl font-bold text-center text-gray-800 my-4`}>Locations</Text>
+      <Header title="Locations" style={tw`text-2xl font-bold text-center text-gray-800 my-4`}/>
       <ScrollView contentContainerStyle={tw`p-4`} style={tw`flex-1`}>
         <View style={tw`flex-row flex-wrap justify-between`}>
           {locations.map((item, index) => (

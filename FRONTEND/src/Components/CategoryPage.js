@@ -3,6 +3,7 @@ import { View, Text, FlatList, ActivityIndicator, ScrollView } from "react-nativ
 import { useRoute } from "@react-navigation/native";
 import axios from "axios";
 import tw from "twrnc";
+import Header from "./Header";
 
 const CategoryScreen = ({ route }) => {
   const { category } = route.params || {};
@@ -30,7 +31,11 @@ const CategoryScreen = ({ route }) => {
   }
 
   return (
-    <ScrollView contentContainerStyle={tw`flex-1 p-4 bg-white`}>
+    <View style={tw`flex-1 bg-white`}>
+    <Header title="Categories" style={[tw`text-2xl font-bold mb-4`, { fontFamily: 'sans-serif' }]}/>
+   <ScrollView contentContainerStyle={tw`p-4`} style={tw`flex-1`}>
+    {/* <ScrollView contentContainerStyle={tw`flex-1 p-4 bg-white`}> */}
+
       <FlatList
         data={places}
         keyExtractor={(item, index) => `${item.placeName}-${index}`}
@@ -43,6 +48,7 @@ const CategoryScreen = ({ route }) => {
         )}
       />
     </ScrollView>
+    </View>
   );
 };
 
