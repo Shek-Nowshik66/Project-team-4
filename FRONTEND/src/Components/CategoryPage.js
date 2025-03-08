@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { View, Text, FlatList, ActivityIndicator, TouchableOpacity } from "react-native";
+import { View, Text, FlatList, ActivityIndicator, ScrollView, TouchableOpacity } from "react-native";
 import { useRoute, useNavigation } from "@react-navigation/native";
 import axios from "axios";
 import tw from "twrnc";
@@ -31,6 +31,7 @@ const CategoryScreen = ({ route }) => {
     }
   
     return (
+      <ScrollView contentContainerStyle={tw`flex-1 p-4 bg-white`}>
       <FlatList
         data={places}
         keyExtractor={(item, index) => `${item.placeName}-${index}`} // Ensure unique keys
@@ -42,6 +43,7 @@ const CategoryScreen = ({ route }) => {
           </View>
         )}
       />
+    </ScrollView>
     );
   };
 
