@@ -1,3 +1,4 @@
+
 import React, { useEffect, useState } from "react";
 import { View, Text, ActivityIndicator, ScrollView, TouchableOpacity, Dimensions } from "react-native";
 import axios from "axios";
@@ -13,11 +14,11 @@ const HomeScreen = () => {
   const [locations, setLocations] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-  const [numColumns, setNumColumns] = useState(2); // State variable for number of columns
-  const [key, setKey] = useState(1); // State variable for key to force re-render
+  const [numColumns, setNumColumns] = useState(2);
+  const [key, setKey] = useState(1);
 
   useEffect(() => {
-    axios.get("http://Localhost:8000/api/locations")
+    axios.get("http://localhost:8000/api/locations") 
       .then((response) => {
         if (Array.isArray(response.data)) {
           setLocations(response.data);
@@ -34,17 +35,17 @@ const HomeScreen = () => {
 
   useEffect(() => {
     const updateNumColumns = () => {
-      const screenWidth = Dimensions.get('window').width;
+      const screenWidth = Dimensions.get("window").width;
       const newNumColumns = screenWidth >= 768 ? 3 : 1;
       setNumColumns(newNumColumns);
-      setKey(prevKey => prevKey + 1);
+      setKey((prevKey) => prevKey + 1);
     };
 
     updateNumColumns();
-    Dimensions.addEventListener('change', updateNumColumns);
+    Dimensions.addEventListener("change", updateNumColumns);
 
     return () => {
-      Dimensions.removeEventListener('change', updateNumColumns);
+      Dimensions.removeEventListener("change", updateNumColumns);
     };
   }, []);
 
@@ -53,19 +54,22 @@ const HomeScreen = () => {
 
   return (
     <View style={tw`flex-1 bg-blue-100`}>
-      <Header title="Locations" style={tw`text-2xl font-bold text-center text-gray-800 my-4`}/>
+      <Header title="Locations" style={tw`text-2xl font-bold text-center text-gray-800 my-4`} />
       <ScrollView contentContainerStyle={tw`p-4`} style={tw`flex-1`}>
         <View style={tw`flex-row flex-wrap justify-between`}>
           {locations.map((item, index) => (
-            <View key={item?.id ?? index} style={tw`${numColumns === 3 ? 'w-[30%]' : 'w-full'} bg-white p-6 my-2 rounded-xl shadow-lg border border-gray-200`}>
+            <View key={item?.id ?? index} style={tw`${numColumns === 3 ? "w-[30%]" : "w-full"} bg-white p-6 my-2 rounded-xl shadow-lg border border-gray-200`}>
               <Text style={tw`text-lg font-semibold text-gray-900 text-center mb-2`}>{item?.placeName ?? "Unknown"}</Text>
               <Text style={tw`text-gray-600 text-center`}>📍 {item?.City ?? "N/A"}</Text>
               <Text style={tw`text-gray-600 text-center`}>🌍 {item?.Latitude ?? "N/A"}, {item?.Longitude ?? "N/A"}</Text>
               <TouchableOpacity
                 onPress={() => {
-                  setDestination({ Latitude: item?.Latitude, longitude: item?.Longitude });
-                  navigation.navigate("MapScreen")
-                }}>
+                  const newDestination = { Latitude: item?.Latitude, Longitude: item?.Longitude }; 
+                  console.log("Setting Destination:", newDestination);
+                  setDestination(newDestination);
+                  navigation.navigate("MapScreen");
+                }}
+              >
                 <Text style={tw`text-blue-500 text-center mt-2 font-bold`}>Map</Text>
               </TouchableOpacity>
             </View>

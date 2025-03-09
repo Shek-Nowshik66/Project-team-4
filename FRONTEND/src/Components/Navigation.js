@@ -3,7 +3,8 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import HomeScreen from './HomePage';
 import BlogScreen from './blogscreen';
 import ExploreScreen from './explore';
-import Icon from 'react-native-vector-icons/MaterialCommunityIcons'; // Using MaterialCommunityIcons
+import ProfileScreen from './profileScreen';
+import Icon from 'react-native-vector-icons/MaterialCommunityIcons'; 
 
 const Tab = createBottomTabNavigator();
 
@@ -20,7 +21,9 @@ function MyTabs() {
             iconName = 'book'; // Icon for blog
           } else if (route.name === 'Explore') {
             iconName = 'earth'; // Icon for explore
-          } 
+          } else if (route.name === 'Profile'){
+            iconName = "account-circle";
+          }
 
           // Return the icon
           return <Icon name={iconName} size={size} color={color} />;
@@ -32,6 +35,7 @@ function MyTabs() {
       <Tab.Screen name="Home" component={HomeScreen} />
       <Tab.Screen name="Blog" component={BlogScreen} />
       <Tab.Screen name="Explore" component={ExploreScreen} />
+      <Tab.Screen name="Profile" component={ProfileScreen}/>
     </Tab.Navigator>
   );
 }

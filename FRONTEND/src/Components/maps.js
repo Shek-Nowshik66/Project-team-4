@@ -1,17 +1,29 @@
-import React, { useContext } from "react";
-import { View, Button } from "react-native";
+
+
+import React, { useContext, useEffect, useState } from "react";
+import { View, Button, Alert } from "react-native";
 import { Linking } from "react-native";
 import tw from "twrnc";
 import LocationContext from "./LocationContext";
 
 const MapScreen = () => {
   const { userLocation, destination } = useContext(LocationContext);
+  const [mapUrl, setMapUrl] = useState(null);
+
+  useEffect(() => {
+    if (userLocation && destination) {
+      const url = `https://www.google.com/maps/dir/${userLocation.Latitude},${userLocation.Longitude}/${destination.Latitude},${destination.Longitude}`;
+      setMapUrl(url);
+      console.log("Updated Map URL:", url);
+    }
+  }, [userLocation, destination]);
 
   const openGoogleMaps = () => {
-    if (userLocation && destination) {
-      const url = `https://www.google.com/maps/dir/${userLocation.latitude},${userLocation.longitude}/${destination.latitude},${destination.longitude}`;
-      Linking.openURL(url);
+    if (mapUrl) {
+      console.log("Opening Google Maps with URL:", mapUrl);
+      Linking.openURL(mapUrl);
     } else {
+      Alert.alert("Error", "User location or destination is missing");
       console.warn("User location or destination is missing");
     }
   };
@@ -24,5 +36,3 @@ const MapScreen = () => {
 };
 
 export default MapScreen;
-
-

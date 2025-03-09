@@ -11,7 +11,6 @@ import Navigation from './src/Components/Navigation';
 import MapScreen from './src/Components/maps';
 import CategoryScreen from './src/Components/CategoryPage';
 import {LocationProvider} from './src/Components/LocationContext';
-// import Header from './src/Components/Header';
 import SettingScreen from './src/Components/settings';
 import ProfileScreen from './src/Components/profile';
 import LogoutScreen from './src/Components/logout';
@@ -30,15 +29,13 @@ export default function App() {
           <Stack.Screen name="ResetPassword" component={ResetPasswordScreen} />
           <Stack.Screen name='MapScreen' component={MapScreen}/>
           <Stack.Screen name="CategoryScreen" component={CategoryScreen} /> 
-          {/* <Stack.Screen name="Header" component={Header}/> */}
           <Stack.Screen name="Settings" component={SettingScreen}/>
           <Stack.Screen name="Profile" component={ProfileScreen}/>
           <Stack.Screen name="Logout" component={LogoutScreen}/>
-          {/* Tab navigation (Main app page) */}
           <Stack.Screen 
             name="Navigation" 
             component={Navigation} 
-            options={{ headerShown: false }}  // Hide header for the tab navigator
+            options={{ headerShown: false }}  
           />
         </Stack.Navigator>
       </SafeAreaView>
