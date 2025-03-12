@@ -1,5 +1,5 @@
 import json
-from rest_framework import status
+from rest_framework import status, viewsets
 from rest_framework.decorators import api_view
 from django.http import JsonResponse
 from rest_framework.views import APIView
@@ -8,9 +8,47 @@ from rest_framework.authtoken.models import Token
 from rest_framework.response import Response
 from rest_framework.permissions import AllowAny
 from django.contrib.auth import authenticate
-from .serializers import UserSerializer
+from .serializers import UserSerializer, User, AttractionSerializer, ReviewSerializer
 from .serializers import UserLocationSerializer
-from .serializers import User
+from .models import Attraction, Review, UserAttractionInteraction
+
+class AttractionViewSet(viewsets.ModelViewSet):
+    queryset = Attraction.objects.all()
+    serializer_class = AttractionSerializer
+
+    def update(self, request, *args, **kwargs):
+        instance = self.get_object()
+        user = request.user
+        interaction, created = UserAttractionInteraction.objects.get_or_create(
+            user=user,
+            attraction=instance
+        )
+        action = request.data.get('action')
+        if action == 'like':
+            if interaction.disliked:
+                instance.dislikes -= 1
+                interaction.disliked = False
+            if not interaction.liked:
+                instance.likes += 1
+                interaction.liked = True
+        elif action == 'dislike':
+            if interaction.liked:
+                instance.likes -= 1
+                interaction.liked = False
+            if not interaction.disliked:
+                instance.dislikes += 1
+                interaction.disliked = True
+        instance.save()
+        interaction.save()
+        serializer = self.get_serializer(instance)
+        return Response(serializer.data)
+
+class ReviewViewSet(viewsets.ModelViewSet):
+    queryset = Review.objects.all()
+    serializer_class = ReviewSerializer
+
+    def perform_create(self, serializer):
+        serializer.save(user = self.request.user)
 
 class JSONDataView(APIView):
     def get(self, request):

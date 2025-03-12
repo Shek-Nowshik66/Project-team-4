@@ -1,7 +1,17 @@
 from rest_framework import serializers
-from .models import Item
+from .models import Item, Attraction, Review
 from .models import UserLocation
 from django.contrib.auth import get_user_model
+
+class AttractionSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Attraction
+        fields = ['id', 'name', 'description', 'likes', 'dislikes']
+
+class ReviewSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Review
+        fields = ['id', 'attraction', 'user', 'comment', 'created_at']
 
 class ItemSerializer(serializers.ModelSerializer):
     class Meta:
