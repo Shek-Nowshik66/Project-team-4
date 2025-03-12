@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { View, Text, TextInput, TouchableOpacity, FlatList } from "react-native";
 import tw from "twrnc";
 
-const CommentBox = ({ attractionId }) => {
+const CommentBox = ({ commentId }) => {
   const [comments, setComments] = useState([]);
   const [newComment, setNewComment] = useState("");
 
@@ -14,8 +14,8 @@ const CommentBox = ({ attractionId }) => {
         const data = await response.json();
 
         // Filter reviews for this specific attraction
-        const attractionReviews = data.filter((review) => review.attraction === attractionId);
-        setComments(attractionReviews);
+        const commentReviews = data.filter((review) => review.comment === commentId);
+        setComments(commentReviews);
       } catch (error) {
         console.error("Error fetching reviews:", error);
       }
@@ -35,7 +35,7 @@ const CommentBox = ({ attractionId }) => {
           "Content-Type": "application/json",
           "Authorization": `Bearer ${yourToken}`, // Replace with actual token
         },
-        body: JSON.stringify({ attraction: attractionId, comment: newComment }),
+        body: JSON.stringify({ comment: commentId, comment: newComment }),
       });
 
       if (response.ok) {

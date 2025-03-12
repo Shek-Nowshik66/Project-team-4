@@ -4,7 +4,7 @@ import { useNavigation } from "@react-navigation/native";
 import axios from "axios";
 import tw from "twrnc";
 import { ScrollView } from "react-native-gesture-handler";
-import Header from "./Header";
+
 
 const ExploreScreen = () => {
   const navigation = useNavigation();
@@ -59,7 +59,6 @@ const ExploreScreen = () => {
 
   return (
     <View style={tw`flex-1 bg-white`}>
-       <Header title="Explore Categories" style={[tw`text-2xl font-bold mb-4`, { fontFamily: 'sans-serif' }]}/>
       <ScrollView contentContainerStyle={tw`p-4`} style={tw`flex-1`}>
         <FlatList
           key={key}
