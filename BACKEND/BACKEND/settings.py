@@ -110,7 +110,7 @@ DATABASES = {
         #    'USER' : 'myuser',
         #   'PASSWORD' : "mypassword",
         'PASSWORD': os.environ.get("DB_PASSWORD","mouli@143"),   # Your database password
-        'HOST': '127.0.0.1',        # Change if using a remote DB
+        'HOST': 'localhost',        # Change if using a remote DB
         'PORT': '5432',             # Default PostgreSQL port
     }
 }

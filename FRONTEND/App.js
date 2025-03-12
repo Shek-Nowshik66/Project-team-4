@@ -14,6 +14,7 @@ import {LocationProvider} from './src/Components/LocationContext';
 import SettingScreen from './src/Components/settings';
 import ProfileScreen from './src/Components/profile';
 import LogoutScreen from './src/Components/logout';
+// import Attraction from './src/Components/likes';
 
 const Stack = createStackNavigator();
 
@@ -32,6 +33,7 @@ export default function App() {
           <Stack.Screen name="Settings" component={SettingScreen}/>
           <Stack.Screen name="Profile" component={ProfileScreen}/>
           <Stack.Screen name="Logout" component={LogoutScreen}/>
+          {/* <Stack.Screen name = "likes" component={Attraction}/> */}
           <Stack.Screen 
             name="Navigation" 
             component={Navigation} 
