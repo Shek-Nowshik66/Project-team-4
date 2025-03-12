@@ -1,6 +1,17 @@
 from django.db import models
+from django.contrib.auth.models import User
 
-# Create your models here.
+class Attraction(models.Model):
+    name = models.CharField(max_length = 255)
+    description = models.TextField()
+    likes = models.IntegerField(default = 0)
+
+    def __str__(self):
+        return self.name
+
+class Review(models.Model):
+    attraction = models.ForeignKey(Attraction)
+
 class Item(models.Model):
     placeName = models.CharField(max_length = 100)
     famousFor = models.TextField()
