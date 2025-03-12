@@ -14,7 +14,7 @@ const HomeScreen = () => {
   const [locations, setLocations] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-  const [numColumns, setNumColumns] = useState(2);
+  const [numColumns, setNumColumns] = useState(1);
   const [key, setKey] = useState(1);
 
   useEffect(() => {
