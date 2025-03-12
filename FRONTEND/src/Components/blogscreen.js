@@ -4,7 +4,6 @@ import { View, Text, ActivityIndicator, TextInput, TouchableOpacity, Dimensions 
 import axios from "axios";
 import tw from 'twrnc';
 import Header from "./Header";
-import { ScrollView } from 'react-native-gesture-handler';
 
 const BlogScreen = ({ navigation }) => {
   const [locations, setLocations] = useState([]);
@@ -82,9 +81,9 @@ const BlogScreen = ({ navigation }) => {
 
   return (
     <View style={tw`flex-1 bg-blue-100`}>
-      <Header title="Blog" />
+       <Header title="Blog"/>
       {/* Search Bar */}
-      <View style={tw`flex-row items-center p-4 bg-blue-200 rounded-b-3xl shadow-md`}>
+      <View style={tw`flex-row items-center p-4 bg-blue-500 rounded-b-3xl shadow-md`}>
         <TouchableOpacity onPress={() => navigation.goBack()}>
           <Ionicons name="arrow-back" size={24} color="white" />
         </TouchableOpacity>

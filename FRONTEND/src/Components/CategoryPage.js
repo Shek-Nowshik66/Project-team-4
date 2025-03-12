@@ -3,7 +3,7 @@ import { View, Text, ScrollView, Image, Dimensions } from "react-native";
 import { useRoute } from "@react-navigation/native";
 import axios from "axios";
 import tw from "twrnc";
-import Header from "./Header";
+
 
 const CategoryScreen = ({ route }) => {
   const { category } = route.params || {};
@@ -50,7 +50,6 @@ const CategoryScreen = ({ route }) => {
 
   return (
     <View style={tw`flex-1 bg-white`}>
-      <Header title="Categories" style={[tw`text-2xl font-bold mb-4`, { fontFamily: 'sans-serif' }]} />
       <ScrollView contentContainerStyle={[tw`p-4`, { flexGrow: 1 }]} style={tw`flex-1`}>
         <View style={tw`flex-row flex-wrap justify-between`}>
           {places.map((item, index) => (

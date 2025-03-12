@@ -1,4 +1,5 @@
 
+
 import React, { useEffect, useState } from "react";
 import { View, Text, ActivityIndicator, ScrollView, TouchableOpacity, Dimensions } from "react-native";
 import axios from "axios";
@@ -6,7 +7,8 @@ import { useContext } from "react";
 import LocationContext from "./LocationContext";
 import tw from "twrnc";
 import { useNavigation } from "@react-navigation/native";
-import Header from "./Header";
+import LikeButton from "./LikeButton";
+import CommentBox from "./CommentBox"; 
 
 const HomeScreen = () => {
   const navigation = useNavigation();
@@ -18,7 +20,7 @@ const HomeScreen = () => {
   const [key, setKey] = useState(1);
 
   useEffect(() => {
-    axios.get("http://localhost:8000/api/locations") 
+    axios.get("http://localhost:8000/api/locations")
       .then((response) => {
         if (Array.isArray(response.data)) {
           setLocations(response.data);
@@ -53,18 +55,22 @@ const HomeScreen = () => {
   if (error) return <Text style={tw`text-red-500 text-center mt-4 text-lg font-semibold`}>Error: {error}</Text>;
 
   return (
-    <View style={tw`flex-1 bg-blue-100`}>
-      <Header title="Locations" style={tw`text-2xl font-bold text-center text-gray-800 my-4`} />
+    <View style={tw`flex-1 bg-blue-100`}>     
       <ScrollView contentContainerStyle={tw`p-4`} style={tw`flex-1`}>
         <View style={tw`flex-row flex-wrap justify-between`}>
           {locations.map((item, index) => (
             <View key={item?.id ?? index} style={tw`${numColumns === 3 ? "w-[30%]" : "w-full"} bg-white p-6 my-2 rounded-xl shadow-lg border border-gray-200`}>
               <Text style={tw`text-lg font-semibold text-gray-900 text-center mb-2`}>{item?.placeName ?? "Unknown"}</Text>
               <Text style={tw`text-gray-600 text-center`}>📍 {item?.City ?? "N/A"}</Text>
-              <Text style={tw`text-gray-600 text-center`}>🌍 {item?.Latitude ?? "N/A"}, {item?.Longitude ?? "N/A"}</Text>
+              {/* Like Button */}
+              <LikeButton attractionId={item?.id} />
+
+              {/* Comment Box */}
+              <CommentBox commentId={item?.id} />
+
               <TouchableOpacity
                 onPress={() => {
-                  const newDestination = { Latitude: item?.Latitude, Longitude: item?.Longitude }; 
+                  const newDestination = { Latitude: item?.Latitude, Longitude: item?.Longitude };
                   console.log("Setting Destination:", newDestination);
                   setDestination(newDestination);
                   navigation.navigate("MapScreen");
