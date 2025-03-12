@@ -9,8 +9,12 @@ from rest_framework.response import Response
 from rest_framework.permissions import AllowAny
 from django.contrib.auth import authenticate
 from .serializers import UserSerializer, User, AttractionSerializer, ReviewSerializer
-from .serializers import UserLocationSerializer
-from .models import Attraction, Review, UserAttractionInteraction
+from .serializers import UserLocationSerializer, FavouritePlaceSerializer
+from .models import Attraction, Review, UserAttractionInteraction, FavouritePlace
+
+class FavouritePlaceListCreate(generics.ListCreateAPIView):
+    queryset = FavouritePlace.objects.all()
+    serializer_class = FavouritePlaceSerializer
 
 class AttractionViewSet(viewsets.ModelViewSet):
     queryset = Attraction.objects.all()
