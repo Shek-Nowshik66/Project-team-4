@@ -1,8 +1,8 @@
 ## To run the django server run the commands are :
 
+- cd backend
 - python -m venv myenv
 - myenv/Scripts/activate
-- cd backend
 - pip install -r requirements.txt
 - python manage.py runserver
 
