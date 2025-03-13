@@ -4,7 +4,9 @@ import HomeScreen from './HomePage';
 import BlogScreen from './blogscreen';
 import ExploreScreen from './explore';
 import ProfileScreen from './profileScreen';
-import Icon from 'react-native-vector-icons/MaterialCommunityIcons'; 
+import Icon from 'react-native-vector-icons/MaterialCommunityIcons';
+import { View } from 'react-native';
+import MoreOptions from './MoreOptions';
 
 const Tab = createBottomTabNavigator();
 
@@ -21,7 +23,7 @@ function MyTabs() {
             iconName = 'book'; // Icon for blog
           } else if (route.name === 'Explore') {
             iconName = 'earth'; // Icon for explore
-          } else if (route.name === 'Profile'){
+          } else if (route.name === 'Profile') {
             iconName = "account-circle";
           }
 
@@ -32,10 +34,34 @@ function MyTabs() {
         tabBarInactiveTintColor: 'gray',
       })}
     >
-      <Tab.Screen name="Home" component={HomeScreen} />
-      <Tab.Screen name="Blog" component={BlogScreen} />
-      <Tab.Screen name="Explore" component={ExploreScreen} />
-      <Tab.Screen name="Profile" component={ProfileScreen}/>
+      <Tab.Screen name="Home" component={HomeScreen} options={{
+        headerTitle: "Home", headerRight: () => (
+          <View style={{ marginRight: 15 }}>
+            <MoreOptions/>
+          </View>
+        )
+      }} />
+      <Tab.Screen name="Blog" component={BlogScreen} options={{
+        headerTitle: "Blog", headerRight: () => (
+          <View style={{ marginRight: 15 }}>
+          <MoreOptions/>
+          </View>
+        )
+      }} />
+      <Tab.Screen name="Explore" component={ExploreScreen} options={{
+        headerTitle: "Explore", headerRight: () => (
+          <View style={{ marginRight: 15 }}>
+           <MoreOptions/>
+          </View>
+        )
+      }} />
+      <Tab.Screen name="Profile" component={ProfileScreen} options={{
+        headerTitle: "Profile", headerRight: () => (
+          <View style={{ marginRight: 15 }}>
+            <MoreOptions/>
+          </View>
+        )
+      }} />
     </Tab.Navigator>
   );
 }

@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import { View, Text, TouchableOpacity, ScrollView } from "react-native";
 import DropDownPicker from "react-native-dropdown-picker";
 import tw from 'twrnc';
-import Header from "./Header";
 
 const ProfileScreen = () => {
   const [open, setOpen] = useState(false);
@@ -36,7 +35,6 @@ const ProfileScreen = () => {
 
   return (
     <View style={tw`flex-1 bg-gray-100 p-4`}>
-        <Header title="Profile" style={[tw`text-2xl font-bold mb-4`, { fontFamily: 'sans-serif' }]}/>
       <View style={tw`flex-row items-center bg-white p-4 rounded-lg shadow-md`}>
         <View style={tw`flex-1`}>
           <Text style={tw`text-lg font-bold`}>Project Team 4</Text>

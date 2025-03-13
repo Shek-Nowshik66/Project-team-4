@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from "react";
-import { View, Text, FlatList, ActivityIndicator, ScrollView, Image, Dimensions } from "react-native";
+import { View, Text, ScrollView, Image, Dimensions } from "react-native";
 import { useRoute } from "@react-navigation/native";
 import axios from "axios";
 import tw from "twrnc";
-import Header from "./Header";
+
 
 const CategoryScreen = ({ route }) => {
   const { category } = route.params || {};
@@ -50,16 +50,10 @@ const CategoryScreen = ({ route }) => {
 
   return (
     <View style={tw`flex-1 bg-white`}>
-      <Header title="Categories" style={[tw`text-2xl font-bold mb-4`, { fontFamily: 'sans-serif' }]} />
-      <ScrollView contentContainerStyle={tw`p-4`} style={tw`flex-1`}>
-        <FlatList
-          key={key}
-          data={places}
-          keyExtractor={(item, index) => `${item.placeName}-${index}`}
-          numColumns={numColumns}
-          columnWrapperStyle={tw`justify-between`}
-          renderItem={({ item }) => (
-            <View style={tw`${numColumns === 3 ? 'w-[30%]' : 'w-full'} bg-white p-6 my-2 rounded-xl shadow-lg border border-gray-200`}>
+      <ScrollView contentContainerStyle={[tw`p-4`, { flexGrow: 1 }]} style={tw`flex-1`}>
+        <View style={tw`flex-row flex-wrap justify-between`}>
+          {places.map((item, index) => (
+            <View key={item?.id ?? index} style={tw`${numColumns === 3 ? 'w-[30%]' : 'w-full'} bg-white p-6 mb-4 rounded-xl shadow-lg border border-gray-200`}>
               <Image
                 source={item?.image ? { uri: item.image } : defaultImage}
                 style={tw`w-full h-40 rounded-lg mb-4`}
@@ -69,8 +63,8 @@ const CategoryScreen = ({ route }) => {
               <Text style={[tw`text-base text-gray-600`, { fontFamily: 'sans-serif' }]}>City: {item.City}</Text>
               <Text style={[tw`text-base text-gray-600`, { fontFamily: 'sans-serif' }]}>{item.famousFor}</Text>
             </View>
-          )}
-        />
+          ))}
+        </View>
       </ScrollView>
     </View>
   );

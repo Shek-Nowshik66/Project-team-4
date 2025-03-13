@@ -12,7 +12,7 @@ const LikeButton = ({ attractionId }) => {
         method: "PATCH",
         headers: {
           "Content-Type": "application/json",
-          "Authorization":` Bearer ${yourToken}`, // Replace with actual token
+          "Authorization":` Bearer ${attractionId}`, // Replace with actual token
         },
         body: JSON.stringify({ action }),
       });
