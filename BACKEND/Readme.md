@@ -11,3 +11,7 @@
 **If any changes then use**
 
 - python manage.py migrate
+
+**To upload images to cloudinary**
+
+- http://localhost:8000/api/upload-all/

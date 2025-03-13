@@ -2,6 +2,12 @@ from rest_framework import serializers
 from .models import Item, Attraction, Review
 from .models import UserLocation, FavouritePlace
 from django.contrib.auth import get_user_model
+from .models import PlaceImage
+
+class PlaceImageSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = PlaceImage
+        fields = ["place_name", "image_url"]
 
 class FavouritePlaceSerializer(serializers.ModelSerializer):
     class Meta:
