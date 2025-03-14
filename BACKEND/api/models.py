@@ -1,13 +1,6 @@
 from django.db import models
 from django.contrib.auth.models import User
 
-class PlaceImage(models.Model):
-    place_name = models.CharField(max_length=255, unique=True)
-    image_url = models.URLField()
-
-    def _str_(self):
-        return self.place_name
-
 class FavouritePlace(models.Model):
     name = models.CharField(max_length = 255)
     latitude = models.FloatField()
