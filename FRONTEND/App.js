@@ -22,7 +22,7 @@ const Stack = createStackNavigator();
 
 export default function App() {
   return (
-    <MenuProvider>
+     <MenuProvider>
       <LocationProvider>
         <NavigationContainer>
           <SafeAreaView style={{ flex: 1 }}>
@@ -45,6 +45,6 @@ export default function App() {
           </SafeAreaView>
         </NavigationContainer>
       </LocationProvider>
-    </MenuProvider>
+   </MenuProvider>
   );
 }
