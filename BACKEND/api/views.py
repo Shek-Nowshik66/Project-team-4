@@ -85,8 +85,17 @@ class LoginView(generics.GenericAPIView):
 @api_view(["GET"])
 def get_all_images(request):
     images = PlaceImage.objects.all()
-    serializer = PlaceImageSerializer(images, many=True)
-    return Response(serializer.data)
+    image_data = []
+
+    for image in images:
+        # Construct the Cloudinary URL if needed
+        # Assuming image.image_url already contains the Cloudinary URL
+        image_data.append({
+            'place_name': image.place_name,
+            'image_url': image.image_url  # This should already be the Cloudinary URL
+        })
+
+    return Response(image_data)
 
 @api_view(['POST'])
 def save_location(request):
@@ -99,39 +108,25 @@ def save_location(request):
         return Response(serializer.errors, status = status.HTTP_400_BAD_REQUEST)
 
 @api_view(["POST"])
-def upload_all_images(request):
-    folder_path = "D:/public"  # Change this to your actual public folder path
-
-    if not os.path.exists(folder_path):
-        return Response({"error": "Folder not found"}, status=400)
-
+def upload_images(request):
+    public_folder = 'D:/public/'  # Update with your public folder path
     uploaded_images = []
+    errors = []
 
-    # Function to recursively find and upload images
-    def upload_images_from_folder(folder):
-        for item in os.listdir(folder):
-            item_path = os.path.join(folder, item)
-            if os.path.isdir(item_path):
-                # If it's a directory, recurse into it
-                upload_images_from_folder(item_path)
-            elif item.endswith((".png", ".jpg", ".jpeg", '.webp')):
-                place_name = os.path.splitext(item)[0]  # Extract place name
+    for root, dirs, files in os.walk(public_folder):
+        for file in files:
+            if file.endswith(('.png', '.jpg', '.jpeg', '.webp')):  # Supported formats
+                file_path = os.path.join(root, file)
                 try:
-                    # Upload to Cloudinary
-                    response = cloudinary.uploader.upload(item_path)
-                    
-                    # Save in database
-                    place_image, created = PlaceImage.objects.get_or_create(
-                        place_name=place_name,
-                        defaults={"image_url": response["secure_url"]}
-                    )
-
-                    uploaded_images.append(place_image)
-                    print(uploaded_images)
+                    # Upload the image to Cloudinary
+                    response = cloudinary.uploader.upload(file_path)
+                    uploaded_images.append(response['public_id'])
                 except Exception as e:
-                    return Response({"error": str(e)}, status=500)
+                    errors.append(f"Error uploading {file}: {str(e)}")
 
-    # Start the upload process
-    upload_images_from_folder(folder_path)
-
-    return Response({"message": "Images uploaded successfully!", "uploaded_images": [img.place_name for img in uploaded_images]})
+    return JsonResponse({
+        'uploaded_images': uploaded_images,
+        'errors': errors,
+        'total_uploaded': len(uploaded_images),
+        'total_errors': len(errors)
+    })
