@@ -1,10 +1,9 @@
-
 import React from 'react';
 import { SafeAreaView } from 'react-native';
 import { NavigationContainer } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
 import { MenuProvider } from 'react-native-popup-menu';
-
+import ImageGallery from './src/Components/ImageGallery';
 import LocationAccess from './src/Components/Locations';
 import LoginPage from './src/Components/LoginPage';
 import RegisterScreen from './src/Components/registration';
@@ -26,13 +25,14 @@ export default function App() {
       <LocationProvider>
         <NavigationContainer>
           <SafeAreaView style={{ flex: 1 }}>
-            <Stack.Navigator initialRouteName="Navigation">
+            <Stack.Navigator initialRouteName="Image">
               <Stack.Screen name="Location" component={LocationAccess} />
               <Stack.Screen name="Login" component={LoginPage} />
               <Stack.Screen name="Register" component={RegisterScreen} />
               <Stack.Screen name="ResetPassword" component={ResetPasswordScreen} />
               <Stack.Screen name="MapScreen" component={MapScreen} />
               <Stack.Screen name="CategoryScreen" component={CategoryScreen} />
+              <Stack.Screen name="Image" component={ImageGallery} />
               <Stack.Screen name="Settings" component={SettingScreen} />
               <Stack.Screen name="Profile" component={ProfileScreen} />
               <Stack.Screen name="Logout" component={LogoutScreen} />
