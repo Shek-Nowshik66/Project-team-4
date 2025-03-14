@@ -41,7 +41,7 @@ const BlogScreen = ({ navigation }) => {
     const subscription = Dimensions.addEventListener("change", updateNumColumns);
     updateNumColumns();
 
-    return () => subscription?.remove(); // ✅ Correct way to remove listener
+    return () => subscription?.remove();
   }, []);
 
   const handleSearch = (text) => {
@@ -55,7 +55,7 @@ const BlogScreen = ({ navigation }) => {
       );
 
       setFilteredLocations(filtered);
-      setError(filtered.length === 0 ? "No results found" : null); // ✅ Fixed error handling
+      setError(filtered.length === 0 ? "No results found" : null);
     }
   };
 
@@ -80,7 +80,7 @@ const BlogScreen = ({ navigation }) => {
   return (
     <View style={tw`flex-1 bg-blue-100`}>
       {/* Search Bar */}
-      <View style={tw`flex-row items-center p-4 bg-blue-500 rounded-b-3xl shadow-md`}>
+      <View style={tw`flex-row items-center p-4 bg-blue-300 rounded-b-3xl shadow-md`}>
         <TouchableOpacity onPress={() => navigation.goBack()}>
           <Ionicons name="arrow-back" size={24} color="white" />
         </TouchableOpacity>
