@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { View, Text, ActivityIndicator, ScrollView, TouchableOpacity, Dimensions } from "react-native";
+import { View, Text, ActivityIndicator, ScrollView, TouchableOpacity, Dimensions, ImageBackground } from "react-native";
 import axios from "axios";
 import { useContext } from "react";
 import LocationContext from "./LocationContext";
@@ -21,6 +21,7 @@ const HomeScreen = () => {
   const [categorizedLocations, setCategorizedLocations] = useState([]);
   const [selectedDistrict, setSelectedDistrict] = useState(null);
   const [cities, setCities] = useState([]);
+  const defaultImage = require('../../assets/tourism.png');
 
   useEffect(() => {
     axios.get("http://localhost:8000/api/locations")
@@ -68,6 +69,20 @@ const HomeScreen = () => {
     }
   };
 
+  const handleFavorite = async (item) => {
+    try {
+      const response = await axios.post("http://localhost:8000/api/attractions/", {
+        attractionId: item.id,
+        placeName: item.placeName,
+        city: item.City,
+        images: item.images,
+      });
+      console.log("Favorite added:", response.data);
+    } catch (error) {
+      console.error("Error adding favorite:", error);
+    }
+  };
+
   if (loading) return <ActivityIndicator style={tw`flex-1 justify-center items-center`} size="large" color="#2563eb" />;
   if (error) return <Text style={tw`text-red-500 text-center mt-4 text-lg font-semibold`}>Error: {error}</Text>;
 
@@ -89,8 +104,21 @@ const HomeScreen = () => {
         <View style={tw`flex-row flex-wrap justify-between`}>
           {categorizedLocations.map((item, index) => (
             <View key={item?.id ?? index} style={tw`${numColumns === 3 ? "w-[30%]" : "w-full"} bg-white p-6 my-2 rounded-xl shadow-lg border border-gray-200`}>
-              <Text style={tw`text-lg font-semibold text-gray-900 text-center mb-2`}>{item?.placeName ?? "Unknown"}</Text>
-              <Text style={tw`text-gray-600 text-center`}>📍 {item?.City ?? "N/A"}</Text>
+              <ImageBackground
+                source={item?.images && item.images.length > 0 ? { uri: item.images[0] } : defaultImage}
+                style={tw`w-full h-40 rounded-lg overflow-hidden justify-end`}
+                imageStyle={tw`rounded-lg`}
+              >
+                <TouchableOpacity style={tw`absolute top-2 right-2`} onPress={() => handleFavorite(item)}>
+                  <Ionicons name="heart-outline" size={24} color="white" />
+                </TouchableOpacity>
+                <View style={tw`bg-black bg-opacity-50 p-2`}>
+                  <Text style={[tw`text-white text-lg font-bold`, { fontFamily: "sans-serif" }]}>
+                    {item?.placeName ?? "Unknown"}
+                  </Text>
+                </View>
+              </ImageBackground>
+              <Text style={tw`text-gray-600 text-center mt-2`}>📍 {item?.City ?? "N/A"}</Text>
               {/* Like Button */}
               <LikeButton attractionId={item?.id} />
 
