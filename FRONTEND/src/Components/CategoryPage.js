@@ -1,9 +1,8 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, useLayoutEffect } from "react";
 import { View, Text, ScrollView, Image, Dimensions } from "react-native";
-import { useRoute } from "@react-navigation/native";
+import { useRoute, useNavigation } from "@react-navigation/native";
 import axios from "axios";
 import tw from "twrnc";
-
 
 const CategoryScreen = ({ route }) => {
   const { category } = route.params || {};
@@ -12,6 +11,13 @@ const CategoryScreen = ({ route }) => {
   const [numColumns, setNumColumns] = useState(1);
   const [key, setKey] = useState(1);
   const defaultImage = require('../../assets/tourism.png');
+  const navigation = useNavigation();
+
+  useLayoutEffect(() => {
+    navigation.setOptions({
+      title: category,
+    });
+  }, [navigation, category]);
 
   useEffect(() => {
     console.log("Fetching places for category:", category);
@@ -55,11 +61,10 @@ const CategoryScreen = ({ route }) => {
           {places.map((item, index) => (
             <View key={item?.id ?? index} style={tw`${numColumns === 3 ? 'w-[30%]' : 'w-full'} bg-white p-6 mb-4 rounded-xl shadow-lg border border-gray-200`}>
               <Image
-                source={item?.images[1] ? { uri: item.images[1] } : defaultImage}
+                source={item?.images && item.images.length > 0 ? { uri: item.images[0] } : defaultImage}
                 style={tw`w-full h-40 rounded-lg mb-4`}
                 resizeMode="cover"
               />
-              {console.log(item.images)}
               <Text style={[tw`text-lg font-bold`, { fontFamily: 'sans-serif' }]}>{item.placeName}</Text>
               <Text style={[tw`text-base text-gray-600`, { fontFamily: 'sans-serif' }]}>City: {item.City}</Text>
               <Text style={[tw`text-base text-gray-600`, { fontFamily: 'sans-serif' }]}>{item.famousFor}</Text>
