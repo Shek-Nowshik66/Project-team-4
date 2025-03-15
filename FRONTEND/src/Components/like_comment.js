@@ -17,7 +17,7 @@ const interactWithAttraction = async (attractionId, action) => {
 
 const submitReview = async (attractionId, comment) => {
   try {
-      const response = await fetch(`http://localhost:8000/reviews/`, {
+      const response = await fetch(`http://192.168.1.19:8000/reviews/`, {
           method: 'POST',
           headers: {
               'Content-Type': 'application/json',

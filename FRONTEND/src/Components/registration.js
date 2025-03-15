@@ -32,7 +32,7 @@ const RegisterPage = ({ navigation }) => {
 
   const handleRegister = async () => {
     try {
-      const response = await axios.post("http://192.168.11.230:8000/api/register/", {
+      const response = await axios.post("http://192.168.1.19:8000/api/register/", {
         username,
         email,
         password,

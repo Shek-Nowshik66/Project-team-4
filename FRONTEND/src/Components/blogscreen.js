@@ -17,7 +17,7 @@ const BlogScreen = ({ navigation }) => {
   const [filteredLocations, setFilteredLocations] = useState([]);
 
   useEffect(() => {
-    axios.get("http://localhost:8000/api/locations") // ✅ Fixed URL casing
+    axios.get("http://192.168.1.19:8000/api/locations") // ✅ Fixed URL casing
       .then((response) => {
         if (Array.isArray(response.data)) {
           setLocations(response.data);
