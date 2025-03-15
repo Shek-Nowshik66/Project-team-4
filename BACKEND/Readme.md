@@ -14,4 +14,8 @@
 
 **To upload images to cloudinary**
 
-- http://localhost:8000/api/upload-all/
+- http://url:8000/api/upload-all/
+
+**To upload favourite places to db**
+
+- http://url:8000/api/favorite-places/
