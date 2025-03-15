@@ -15,17 +15,17 @@ import { LocationProvider } from './src/Components/LocationContext';
 import SettingScreen from './src/Components/settings';
 import ProfileScreen from './src/Components/profile';
 import LogoutScreen from './src/Components/logout';
-import MoreOptions from './src/Components/MoreOptions';
+// import MoreOptions from './src/Components/MoreOptions';
 
 const Stack = createStackNavigator();
 
 export default function App() {
   return (
-     <MenuProvider>
+    <MenuProvider>
       <LocationProvider>
         <NavigationContainer>
           <SafeAreaView style={{ flex: 1 }}>
-            <Stack.Navigator initialRouteName="Navigation">
+            <Stack.Navigator initialRouteName="Location">
               <Stack.Screen name="Location" component={LocationAccess} />
               <Stack.Screen name="Login" component={LoginPage} />
               <Stack.Screen name="Register" component={RegisterScreen} />
@@ -36,15 +36,15 @@ export default function App() {
               <Stack.Screen name="Settings" component={SettingScreen} />
               <Stack.Screen name="Profile" component={ProfileScreen} />
               <Stack.Screen name="Logout" component={LogoutScreen} />
-              <Stack.Screen 
-                name="Navigation" 
-                component={Navigation} 
-                options={{ headerShown: false }}  
+              <Stack.Screen
+                name="Navigation"
+                component={Navigation}
+                options={{ headerShown: false }}
               />
             </Stack.Navigator>
           </SafeAreaView>
         </NavigationContainer>
       </LocationProvider>
-   </MenuProvider>
+    </MenuProvider>
   );
 }

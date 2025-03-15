@@ -6,8 +6,7 @@ import LocationContext from "./LocationContext";
 import tw from "twrnc";
 import { useNavigation } from "@react-navigation/native";
 import LikeButton from "./LikeButton";
-import CommentBox from "./CommentBox"; 
-import { Ionicons } from '@expo/vector-icons';
+import CommentBox from "./CommentBox";
 import RNPickerSelect from 'react-native-picker-select';
 
 const HomeScreen = () => {
@@ -24,7 +23,7 @@ const HomeScreen = () => {
   const defaultImage = require('../../assets/tourism.png');
 
   useEffect(() => {
-    axios.get("http://localhost:8000/api/locations")
+    axios.get("http://192.168.170.172:8000/api/locations")
       .then((response) => {
         if (Array.isArray(response.data)) {
           setLocations(response.data);

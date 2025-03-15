@@ -8,7 +8,7 @@ const LikeButton = ({ attractionId }) => {
 
   const interactWithAttraction = async (action) => {
     try {
-      const response = await fetch(`http://localhost:8000/attractions/${attractionId}/`, {
+      const response = await fetch(`http://192.168.170.172:8000/attractions/${attractionId}/`, {
         method: "PATCH",
         headers: {
           "Content-Type": "application/json",
