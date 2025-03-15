@@ -51,14 +51,15 @@ const CategoryScreen = ({ route }) => {
   return (
     <View style={tw`flex-1 bg-white`}>
       <ScrollView contentContainerStyle={[tw`p-4`, { flexGrow: 1 }]} style={tw`flex-1`}>
-        <View style={tw`flex-row flex-wrap justify-between`}>
+        <View style={tw`flex-row flex-wrap justify-start gap-10 align-center`}>
           {places.map((item, index) => (
             <View key={item?.id ?? index} style={tw`${numColumns === 3 ? 'w-[30%]' : 'w-full'} bg-white p-6 mb-4 rounded-xl shadow-lg border border-gray-200`}>
               <Image
-                source={item?.image ? { uri: item.image } : defaultImage}
+                source={item?.images[1] ? { uri: item.images[1] } : defaultImage}
                 style={tw`w-full h-40 rounded-lg mb-4`}
                 resizeMode="cover"
               />
+              {console.log(item.images)}
               <Text style={[tw`text-lg font-bold`, { fontFamily: 'sans-serif' }]}>{item.placeName}</Text>
               <Text style={[tw`text-base text-gray-600`, { fontFamily: 'sans-serif' }]}>City: {item.City}</Text>
               <Text style={[tw`text-base text-gray-600`, { fontFamily: 'sans-serif' }]}>{item.famousFor}</Text>

@@ -22,7 +22,7 @@ const CommentBox = ({ commentId }) => {
     };
 
     fetchReviews();
-  }, []);
+  }, [commentId]);
 
   // Submit new comment using your API
   const submitComment = async () => {

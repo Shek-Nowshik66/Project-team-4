@@ -27,7 +27,7 @@ const HomeScreen = () => {
       .then((response) => {
         if (Array.isArray(response.data)) {
           setLocations(response.data);
-          setCategorizedLocations(response.data); // Initialize with all locations
+          setCategorizedLocations(response.data);
           const uniqueCities = [...new Set(response.data.map(location => location.City || "Unknown"))];
           setCities(uniqueCities);
         } else {
