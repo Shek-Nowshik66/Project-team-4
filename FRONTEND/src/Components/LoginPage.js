@@ -16,14 +16,14 @@ const LoginPage = ({ navigation }) => {
   const [message, setMessage] = useState("");
   const [message2, setMessage2] = useState("");
 
-  const API_URL = "http://192.168.1.19:8000/api/login/";  // Change to your API URL
+  const API_URL = "http://192.168.170.172:8000/api/login/";  // Change to your API URL
 
   // Fetch all registered users from API
 
 
   const handleLogin = async () => {
-    if (!username) {
-      setMessage("Username is required");
+    if (!username && !password) {
+      setMessage("Username & passwords is required");
       return;
     }
     try {
@@ -82,7 +82,7 @@ const LoginPage = ({ navigation }) => {
             {/* Email Input */}
             <TextInput
               style={[tw`rounded-lg p-2 w-full text-base bg-white border border-green-500 shadow-md focus:border-green-700`, { elevation: 5 }]}
-              placeholder="Enter your email"
+              placeholder="Enter your Username"
               value={username}
               onChangeText={(text) => setUsername(text)}
               keyboardType="email-address"
