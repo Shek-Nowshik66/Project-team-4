@@ -46,7 +46,7 @@ export default function LocationAccess({navigation}) {
         "longitude" : longitude,
       })
       
-      navigation.navigate('Navigation');
+      navigation.navigate('Login');
     } catch (error) {
       console.error('Error fetching location:', error);
     }
