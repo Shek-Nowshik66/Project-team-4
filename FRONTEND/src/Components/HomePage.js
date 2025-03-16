@@ -7,6 +7,7 @@ import tw from "twrnc";
 import { useNavigation } from "@react-navigation/native";
 import LikeButton from "./LikeButton";
 import CommentBox from "./CommentBox";
+import { Ionicons } from '@expo/vector-icons';
 import RNPickerSelect from 'react-native-picker-select';
 
 const HomeScreen = () => {
@@ -70,7 +71,7 @@ const HomeScreen = () => {
 
   const handleFavorite = async (item) => {
     try {
-      const response = await axios.post("http://localhost:8000/api/attractions/", {
+      const response = await axios.post("http://192.168.170.172:8000/api/attractions/", {
         attractionId: item.id,
         placeName: item.placeName,
         city: item.City,
@@ -119,10 +120,10 @@ const HomeScreen = () => {
               </ImageBackground>
               <Text style={tw`text-gray-600 text-center mt-2`}>📍 {item?.City ?? "N/A"}</Text>
               {/* Like Button */}
-              <LikeButton attractionId={item?.id} />
+              <LikeButton attractionId={item?.id ?? 0} />
 
               {/* Comment Box */}
-              <CommentBox commentId={item?.id} />
+              <CommentBox commentId={item?.id ?? 0} />
 
               <TouchableOpacity
                 onPress={() => {

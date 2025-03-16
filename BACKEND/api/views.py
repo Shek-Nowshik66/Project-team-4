@@ -29,7 +29,7 @@ class AttractionViewSet(viewsets.ModelViewSet):
         interaction, created = UserAttractionInteraction.objects.get_or_create(
             user=user,
             attraction=instance
-        )
+        )    
         action = request.data.get('action')
         if action == 'like':
             if interaction.disliked:

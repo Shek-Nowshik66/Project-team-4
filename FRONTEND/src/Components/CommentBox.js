@@ -29,7 +29,7 @@ const CommentBox = ({ commentId }) => {
     if (!newComment.trim()) return;
 
     try {
-      const response = await fetch(`http://localhost:8000/reviews/`, {
+      const response = await fetch(`http://192.168.170.172:8000/reviews/`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -69,7 +69,8 @@ const CommentBox = ({ commentId }) => {
           value={newComment}
           onChangeText={setNewComment}
         />
-        <TouchableOpacity onPress={submitComment} style={tw`bg-blue-500 p-2 rounded-lg ml-2`}>
+        {/* onPress={submitComment} */}
+        <TouchableOpacity  style={tw`bg-blue-500 p-2 rounded-lg ml-2`}>
           <Text style={tw`text-white font-bold`}>Post</Text>
         </TouchableOpacity>
       </View>
