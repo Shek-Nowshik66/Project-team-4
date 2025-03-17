@@ -1,9 +1,6 @@
-
 import React, { useState, useEffect } from "react";
 import { Ionicons } from "@expo/vector-icons";
-import { 
-  View, Text, ActivityIndicator, TextInput, TouchableOpacity, Dimensions, ScrollView 
-} from "react-native";
+import { View, Text, ActivityIndicator, TextInput, TouchableOpacity, Dimensions, ScrollView } from "react-native";
 import axios from "axios";
 import tw from "twrnc";
 
@@ -17,7 +14,7 @@ const BlogScreen = ({ navigation }) => {
   const [filteredLocations, setFilteredLocations] = useState([]);
 
   useEffect(() => {
-    axios.get("http://192.168.170.172:8000/api/locations") // ✅ Fixed URL casing
+    axios.get("http://192.168.170.172:8000/api/locations")
       .then((response) => {
         if (Array.isArray(response.data)) {
           setLocations(response.data);
@@ -60,17 +57,20 @@ const BlogScreen = ({ navigation }) => {
   };
 
   const highlightText = (text, highlight) => {
+    if (!text) {
+      return <Text>{""}</Text>;
+    }
     if (!highlight.trim()) {
       return <Text>{text}</Text>;
     }
-    const parts = text.split(new RegExp((`${highlight}`), "gi"));
+    const parts = text.split(new RegExp(`(${highlight})`, "gi"));
     return (
       <Text>
         {parts.map((part, index) =>
           part.toLowerCase() === highlight.toLowerCase() ? (
             <Text key={index} style={tw`bg-yellow-200`}>{part}</Text>
           ) : (
-            part
+            <Text key={index}>{part}</Text>
           )
         )}
       </Text>
@@ -79,7 +79,6 @@ const BlogScreen = ({ navigation }) => {
 
   return (
     <View style={tw`flex-1 bg-blue-100`}>
-      {/* Search Bar */}
       <View style={tw`flex-row items-center p-4 bg-blue-300 rounded-b-3xl shadow-md`}>
         <TouchableOpacity onPress={() => navigation.goBack()}>
           <Ionicons name="arrow-back" size={24} color="white" />
