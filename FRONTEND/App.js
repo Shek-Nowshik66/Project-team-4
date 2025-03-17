@@ -25,7 +25,7 @@ export default function App() {
       <LocationProvider>
         <NavigationContainer>
           <SafeAreaView style={{ flex: 1 }}>
-            <Stack.Navigator initialRouteName="Location">
+            <Stack.Navigator initialRouteName="Navigation">
               <Stack.Screen name="Location" component={LocationAccess} />
               <Stack.Screen name="Login" component={LoginPage} />
               <Stack.Screen name="Register" component={RegisterScreen} />

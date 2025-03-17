@@ -62,11 +62,12 @@ const HomeScreen = () => {
       setCategorizedLocations(locations);
       setSelectedDistrict(null);
     } else {
-      const categorized = locations.filter(location => location.City === district);
+      const categorized = locations.filter(location => location.City.toLowerCase() === district.toLowerCase());
       setCategorizedLocations(categorized);
       setSelectedDistrict(district);
     }
   };
+
 
   const handleFavorite = async (item) => {
     try {
