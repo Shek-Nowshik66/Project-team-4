@@ -150,32 +150,34 @@ const HomeScreen = () => {
               key={item?.id ?? index}
               style={tw`${numColumns === 3 ? "w-[30%]" : "w-full"} bg-white p-6 my-2 rounded-xl shadow-lg border border-gray-200`}
             >
-              <ImageBackground
-                source={
-                  item?.images && item.images.length > 0
-                    ? { uri: item.images[0] }
-                    : defaultImage
-                }
-                style={tw`w-full h-40 rounded-lg overflow-hidden justify-end`}
-                imageStyle={tw`rounded-lg`}
-              >
-                <TouchableOpacity
-                  style={tw`absolute top-2 right-2`}
-                  onPress={() => handleFavorite(item)}
+              <TouchableOpacity onPress={() => handleImageClick(item)}>
+                <ImageBackground
+                  source={
+                    item?.images && item.images.length > 0
+                      ? { uri: item.images[0] }
+                      : defaultImage
+                  }
+                  style={tw`w-full h-40 rounded-lg overflow-hidden justify-end`}
+                  imageStyle={tw`rounded-lg`}
                 >
-                  <Ionicons name="heart-outline" size={24} color="white" />
-                </TouchableOpacity>
-                <View style={tw`bg-black bg-opacity-50 p-2`}>
-                  <Text
-                    style={[
-                      tw`text-white text-lg font-bold`,
-                      { fontFamily: "sans-serif" },
-                    ]}
+                  <TouchableOpacity
+                    style={tw`absolute top-2 right-2`}
+                    onPress={() => handleFavorite(item)}
                   >
-                    {item?.placeName ?? "Unknown"}
-                  </Text>
-                </View>
-              </ImageBackground>
+                    <Ionicons name="heart-outline" size={24} color="white" />
+                  </TouchableOpacity>
+                  <View style={tw`bg-black bg-opacity-50 p-2`}>
+                    <Text
+                      style={[
+                        tw`text-white text-lg font-bold`,
+                        { fontFamily: "sans-serif" },
+                      ]}
+                    >
+                      {item?.placeName ?? "Unknown"}
+                    </Text>
+                  </View>
+                </ImageBackground>
+              </TouchableOpacity>
               <Text style={tw`text-gray-600 text-center mt-2`}>
                 📍 {item?.City ?? "N/A"}
               </Text>
