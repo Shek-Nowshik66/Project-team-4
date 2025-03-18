@@ -1,11 +1,16 @@
 from rest_framework import serializers
 from .models import Item, Attraction, Review
-from .models import UserLocation, FavouritePlace
+from .models import UserLocation, FavouritePlace, SavedPlace
 from django.contrib.auth import get_user_model
 
 class FavouritePlaceSerializer(serializers.ModelSerializer):
     class Meta:
         model = FavouritePlace
+        fields = ['id', 'name', 'latitude', 'longitude', 'description', 'category', 'location']
+
+class SavedPlaceSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = SavedPlace
         fields = ['id', 'name', 'latitude', 'longitude', 'description', 'category', 'location']
 
 class AttractionSerializer(serializers.ModelSerializer):
