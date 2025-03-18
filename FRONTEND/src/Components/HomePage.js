@@ -1,17 +1,5 @@
 import React, { useEffect, useState } from "react";
-import {
-  View,
-  Text,
-  ActivityIndicator,
-  ScrollView,
-  TouchableOpacity,
-  Dimensions,
-  ImageBackground,
-  Modal,
-  Image,
-  StyleSheet,
-  FlatList,
-} from "react-native";
+import { View, Text, ActivityIndicator, ScrollView, TouchableOpacity, Dimensions, ImageBackground, Modal, Image, StyleSheet, FlatList, } from "react-native";
 import axios from "axios";
 import { useContext } from "react";
 import LocationContext from "./LocationContext";
@@ -19,6 +7,7 @@ import tw from "twrnc";
 import { useNavigation } from "@react-navigation/native";
 import RNPickerSelect from "react-native-picker-select";
 import { Ionicons } from "@expo/vector-icons";
+import { MaterialCommunityIcons } from "@expo/vector-icons";
 import LikeButton from "./LikeButton";
 import CommentBox from "./CommentBox";
 
@@ -74,6 +63,13 @@ const HomeScreen = () => {
       Dimensions.removeEventListener("change", updateNumColumns);
     };
   }, []);
+
+  const handleMapPress = (item) => {
+    navigation.navigate("MapScreen", {
+      latitude: item?.Latitude,
+      longitude: item?.Longitude,
+    });
+  };
 
   const categorizeByDistrict = (district) => {
     if (district === "No Categorize") {
@@ -164,7 +160,7 @@ const HomeScreen = () => {
                     style={tw`absolute top-2 right-2`}
                     onPress={() => handleFavorite(item)}
                   >
-                    <Ionicons name="heart-outline" size={24} color="white" />
+                    <Ionicons name="" size={24} color="white" />
                   </TouchableOpacity>
                   <View style={tw`bg-black bg-opacity-50 p-2`}>
                     <Text
@@ -178,11 +174,15 @@ const HomeScreen = () => {
                   </View>
                 </ImageBackground>
               </TouchableOpacity>
-              <Text style={tw`text-gray-600 text-center mt-2`}>
-                📍 {item?.City ?? "N/A"}
-              </Text>
-              <LikeButton item={item} />
-              <CommentBox item={item} />
+              <Text style={tw`text-gray-600 text-center mt-2`}>📍 {item?.City ?? "N/A"}</Text>
+              <View style={tw`flex-row justify-between items-center mt-2`}>
+                <LikeButton item={item?.Latitude} />
+                <TouchableOpacity onPress={() => handleMapPress(item)} style={tw`p-2`}>
+                  <MaterialCommunityIcons name="map-marker-outline" size={24} color="black"/>
+                  {/* <Ionicons name="map-outline" size={24} color="#2563eb" /> */}
+                </TouchableOpacity>
+              </View>
+              <CommentBox item={item?.Longitude} />
             </View>
           ))}
         </View>
@@ -272,3 +272,5 @@ const styles = StyleSheet.create({
 });
 
 export default HomeScreen;
+
+
