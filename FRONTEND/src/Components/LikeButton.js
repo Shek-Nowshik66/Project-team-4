@@ -19,7 +19,7 @@ const LikeButton = ({ attractionId }) => {
     try {
       const token = await AsyncStorage.getItem('userToken');
       if (token !== null) {
-        const response = await fetch(`http://192.168.170.172:8000/attractions/${attractionId}/`, {
+        const response = await fetch(`http://192.168.139.229:8000/attractions/${attractionId}/`, {
           method: "PATCH", // Use PATCH for updating
           headers: {
             "Content-Type": "application/json",

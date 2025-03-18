@@ -21,7 +21,7 @@ const CategoryScreen = ({ route }) => {
 
   useEffect(() => {
     console.log("Fetching places for category:", category);
-    axios.get("http://192.168.170.172:8000/api/locations")
+    axios.get("http://192.168.139.229:8000/api/locations")
       .then(response => {
         console.log("API Response:", response.data);
         const filteredPlaces = response.data.filter(

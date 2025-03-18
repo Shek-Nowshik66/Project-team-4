@@ -28,7 +28,7 @@ const HomeScreen = () => {
 
   useEffect(() => {
     axios
-      .get("http://Localhost:8000/api/locations")
+      .get("http://192.168.139.229:8000/api/locations")
       .then((response) => {
         if (Array.isArray(response.data)) {
           setLocations(response.data);
@@ -87,7 +87,7 @@ const HomeScreen = () => {
 
   const handleFavorite = async (item) => {
     try {
-      const response = await axios.post("http://192.168.170.172:8000/api/favorite-places/", {
+      const response = await axios.post("http://192.168.139.229:8000/api/favorite-places/", {
         placeId: item.id,
         placeName: item.placeName,
         city: item.City,

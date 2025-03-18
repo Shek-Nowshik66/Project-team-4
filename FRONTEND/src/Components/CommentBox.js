@@ -29,7 +29,7 @@ const CommentBox = ({ commentId }) => {
     if (!newComment.trim()) return;
 
     try {
-      const response = await fetch(`http://192.168.170.172:8000/reviews/`, {
+      const response = await fetch(`http://192.168.139.229:8000/reviews/`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
