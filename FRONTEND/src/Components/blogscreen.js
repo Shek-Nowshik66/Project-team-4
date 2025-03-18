@@ -14,7 +14,7 @@ const BlogScreen = ({ navigation }) => {
   const [filteredLocations, setFilteredLocations] = useState([]);
 
   useEffect(() => {
-    axios.get("http://192.168.170.172:8000/api/locations")
+    axios.get("http://192.168.139.229:8000/api/locations")
       .then((response) => {
         if (Array.isArray(response.data)) {
           setLocations(response.data);

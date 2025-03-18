@@ -10,14 +10,18 @@ from rest_framework.response import Response
 from rest_framework.permissions import AllowAny
 from django.contrib.auth import authenticate
 from .serializers import UserSerializer, User, AttractionSerializer, ReviewSerializer
-from .serializers import UserLocationSerializer, FavouritePlaceSerializer
-from .models import Attraction, Review, UserAttractionInteraction, FavouritePlace
+from .serializers import UserLocationSerializer, FavouritePlaceSerializer, SavedPlaceSerializer
+from .models import Attraction, Review, UserAttractionInteraction, FavouritePlace, SavedPlace
 import os , cloudinary.api
 import cloudinary.uploader
 
 class FavouritePlaceListCreate(generics.ListCreateAPIView):
     queryset = FavouritePlace.objects.all()
     serializer_class = FavouritePlaceSerializer
+
+class SavedPlaceListCreate(generics.ListCreateAPIView):
+    queryset = SavedPlace.objects.all()
+    serializer_class = SavedPlaceSerializer
 
 class AttractionViewSet(viewsets.ModelViewSet):
     queryset = Attraction.objects.all()
