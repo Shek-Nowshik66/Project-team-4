@@ -1,70 +1,63 @@
-import React, { useState } from "react";
-import { View, Text, TouchableOpacity, ScrollView } from "react-native";
-import DropDownPicker from "react-native-dropdown-picker";
+
+
+import React, { useEffect, useState } from 'react';
+import { View, Text, Image, FlatList, ScrollView, ActivityIndicator } from 'react-native';
+import { Icon } from 'react-native-elements';
 import tw from 'twrnc';
 
-const ProfileScreen = () => {
-  const [open, setOpen] = useState(false);
-  const [selectedValue, setSelectedValue] = useState(null);
-  const [items, setItems] = useState([
-    { label: "Most Visited Places", value: "most_visited" },
-    { label: "Liked Places", value: "liked_places" },
-    { label: "Contact Us", value: "contact_us" },
-  ]);
+const API_URL = '"http://Localhost:8000/api/locations"'; // Replace with your API endpoint
 
-  const mostVisitedPlaces = [
-    { name: "Annavaram Temple" },
-    { name: "Draksharamam Temple" },
-    { name: "Papikondalu" },
-  ];
+export default function App() {
+  const [places, setPlaces] = useState([]);
+  const [loading, setLoading] = useState(true);
 
-  const likedPlaces = [
-    { name: "Jangareddygudem Waterfalls" },
-    { name: "Perupalem Beach" },
-    { name: "Budha Park" },
-  ];
-
-  const renderPlaces = () => {
-    const places = selectedValue === "most_visited" ? mostVisitedPlaces : likedPlaces;
-    return places.map((place, index) => (
-      <View key={index} style={tw`mb-4 items-center`}>
-        <Text style={tw`text-lg font-semibold text-gray-800`}>{place.name}</Text>
-      </View>
-    ));
-  };
+  useEffect(() => {
+    fetch(API_URL)
+      .then(response => response.json())
+      .then(data => {
+        setPlaces(data);
+        setLoading(false);
+      })
+      .catch(error => {
+        console.error('Error fetching data:', error);
+        setLoading(false);
+      });
+  }, []);
 
   return (
-    <View style={tw`flex-1 bg-gray-100 p-4`}>
-      {/* Header Section */}
-      <View style={tw`flex-row items-center bg-white p-4 rounded-lg shadow-md`}>
-        <View style={tw`flex-1`}>
-          <Text style={tw`text-lg font-bold`}>Project Team 4</Text>
-          <Text style={tw`text-gray-500`}>johndoe@example.com</Text>
-          <Text style={tw`text-gray-500`}>Andhra Pradesh, India</Text>
-        </View>
-        <TouchableOpacity onPress={() => setOpen(!open)}>
-          <Text style={tw`text-2xl font-bold`}>⋮</Text>
-        </TouchableOpacity>
+    <ScrollView style={tw`flex-1 bg-gray-100`}>
+      {/* Header */}
+      <View style={tw`flex-row justify-between items-center bg-blue-500 p-4 pt-10`}>
+        <Text style={tw`text-white text-xl font-bold`}>Travel Explorer</Text>
+        <Icon name="flight" type="material" color="#fff" size={28} />
       </View>
 
-      {/* Dropdown Menu */}
-      {open && (
-        <DropDownPicker
-          open={open}
-          value={selectedValue}
-          items={items}
-          setOpen={setOpen}
-          setValue={setSelectedValue}
-          setItems={setItems}
-          style={tw`mt-3 bg-white shadow-md`}
-          dropDownContainerStyle={tw`bg-white`}
+      {/* Profile Section */}
+      <View style={tw`items-center p-5`}>
+        <Image 
+          source={{ uri: 'https://cdn.pixabay.com/photo/2016/02/19/11/30/earth-1207009_1280.jpg' }} 
+          style={tw`w-24 h-24 rounded-full mb-3`}
+        />
+        <Text style={tw`text-lg font-semibold`}>Welcome, Explorer!</Text>
+      </View>
+
+      {/* Famous Places List */}
+      <Text style={tw`text-lg font-bold px-4`}>Famous Places</Text>
+
+      {loading ? (
+        <ActivityIndicator size="large" color="#3498db" style={tw`mt-5`} />
+      ) : (
+        <FlatList
+          data={places}
+          keyExtractor={item => item.toString()}
+          renderItem={({ item }) => (
+            <View style={tw`bg-white m-3 rounded-lg shadow-lg overflow-hidden`}>
+              <Image source={{ uri: item.image }} style={tw`w-full h-44`} />
+              <Text style={tw`text-lg font-semibold p-3`}> {item.name}</Text>
+            </View>
+          )}
         />
       )}
-
-      {/* Render Selected Places */}
-      <ScrollView style={tw`mt-4`}>{renderPlaces()}</ScrollView>
-    </View>
+    </ScrollView>
   );
-};
-
-export default ProfileScreen;
+}

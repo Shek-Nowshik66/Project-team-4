@@ -9,7 +9,7 @@ const interactWithAttraction = async (attractionId, action) => {
           body: JSON.stringify({ action }), // Send 'like' or 'dislike'
       });
       const data = await response.json();
-      console.log('Updated Attraction:', data);
+    //   console.log('Updated Attraction:', data);
   } catch (error) {
       console.error('Error interacting with attraction:', error);
   }
@@ -26,7 +26,7 @@ const submitReview = async (attractionId, comment) => {
           body: JSON.stringify({ attraction: attractionId, comment }),
       });
       const data = await response.json();
-      console.log('Submitted Review:', data);
+    //   console.log('Submitted Review:', data);
   } catch (error) {
       console.error('Error submitting review:', error);
   }

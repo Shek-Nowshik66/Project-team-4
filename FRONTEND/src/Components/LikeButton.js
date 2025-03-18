@@ -4,12 +4,10 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import tw from "twrnc";
 
 const LikeButton = ({ attractionId }) => {
-  console.log(attractionId)
   const [isLiked, setIsLiked] = useState(false);
   const [likes, setLikes] = useState(0);
   const [loading, setLoading] = useState(false);
 
-  console.log("Attraction ID:", attractionId); // Log the attraction ID
 
   const interactWithAttraction = async (action) => {
     if (!attractionId) {

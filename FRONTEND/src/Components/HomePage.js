@@ -33,6 +33,7 @@ const HomeScreen = () => {
         if (Array.isArray(response.data)) {
           setLocations(response.data);
           setCategorizedLocations(response.data);
+          console.log(response.data)
           const uniqueCities = [
             ...new Set(response.data.map((location) => location.City || "Unknown")),
           ];
@@ -174,15 +175,16 @@ const HomeScreen = () => {
                   </View>
                 </ImageBackground>
               </TouchableOpacity>
+              <View>
               <Text style={tw`text-gray-600 text-center mt-2`}>📍 {item?.City ?? "N/A"}</Text>
               <View style={tw`flex-row justify-between items-center mt-2`}>
-                <LikeButton item={item?.Latitude} />
+                <LikeButton item={item} />
                 <TouchableOpacity onPress={() => handleMapPress(item)} style={tw`p-2`}>
-                  <MaterialCommunityIcons name="map-marker-outline" size={24} color="black"/>
-                  {/* <Ionicons name="map-outline" size={24} color="#2563eb" /> */}
+                  <MaterialCommunityIcons name="map-marker-outline" size={24} color="black" />
                 </TouchableOpacity>
               </View>
-              <CommentBox item={item?.Longitude} />
+              <CommentBox item={item} />
+              </View>
             </View>
           ))}
         </View>

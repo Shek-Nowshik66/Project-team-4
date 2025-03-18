@@ -12,7 +12,7 @@ import MapScreen from './src/Components/maps';
 import CategoryScreen from './src/Components/CategoryPage';
 import { LocationProvider } from './src/Components/LocationContext';
 import SettingScreen from './src/Components/settings';
-import ProfileScreen from './src/Components/profile';
+import ProfileScreen from './src/Components/profileScreen';
 import LogoutScreen from './src/Components/logout';
 
 const Stack = createStackNavigator();
