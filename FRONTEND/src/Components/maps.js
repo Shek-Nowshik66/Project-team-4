@@ -9,6 +9,7 @@ import LocationContext from "./LocationContext";
 const MapScreen = () => {
   const { userLocation, destination } = useContext(LocationContext);
   const [mapUrl, setMapUrl] = useState(null);
+  console.log(userLocation, destination);
 
   useEffect(() => {
     if (userLocation && destination) {
