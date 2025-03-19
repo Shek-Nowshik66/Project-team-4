@@ -10,7 +10,7 @@ const CommentBox = ({ commentId }) => {
   useEffect(() => {
     const fetchReviews = async () => {
       try {
-        const response = await fetch("http://192.168.139.229:8000/reviews/");
+        const response = await fetch("http://192.168.1.224:8000/reviews/");
         const data = await response.json();
 
         // Filter reviews for this specific attraction
@@ -29,7 +29,7 @@ const CommentBox = ({ commentId }) => {
     if (!newComment.trim()) return;
 
     try {
-      const response = await fetch(`http://192.168.139.229:8000/reviews/`, {
+      const response = await fetch(`http://192.168.1.224:8000/reviews/`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

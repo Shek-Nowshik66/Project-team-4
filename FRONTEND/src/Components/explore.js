@@ -18,7 +18,7 @@ const ExploreScreen = () => {
   const defaultImage = require("../../assets/tourism.png");
 
   useEffect(() => {
-    axios.get("http://192.168.139.229:8000/api/locations")
+    axios.get("http://192.168.1.224:8000/api/locations")
       .then(response => {
         console.log("API Response:", response.data);
 
