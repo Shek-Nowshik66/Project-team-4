@@ -40,6 +40,9 @@ class UserAttractionInteraction(models.Model):
 
     class Meta:
         unique_together = ('user', 'attraction')
+    
+    def __str__(self):
+        return f"{self.user.username} interaction with {self.attraction.name}"
 
 class Review(models.Model):
     attraction = models.ForeignKey(Attraction, related_name='reviews', on_delete=models.CASCADE)

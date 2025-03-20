@@ -23,10 +23,6 @@ class SavedPlaceListCreate(generics.ListCreateAPIView):
     queryset = SavedPlace.objects.all()
     serializer_class = SavedPlaceSerializer
 
-class AttractionViewSet(viewsets.ModelViewSet):
-    queryset = Attraction.objects.all()
-    serializer_class = AttractionSerializer
-
     def update(self, request, *args, **kwargs):
         instance = self.get_object()
         user = request.user
@@ -84,6 +80,14 @@ class LoginView(generics.GenericAPIView):
             token, created = Token.objects.get_or_create(user = user)
             return Response({'token' : token.key})
         return Response({'error' : 'Invalid Credentials'}, status = 400)
+
+class AttractionListCreateView(generics.ListCreateAPIView):
+    queryset = Attraction.objects.all()
+    serializer_class = AttractionSerializer
+
+class AttractionDetailView(generics.RetrieveUpdateDestroyAPIView):
+    queryset = Attraction.objects.all()
+    serializer_class = AttractionSerializer
 
 @api_view(["GET"])
 def get_all_images(request):
@@ -163,3 +167,74 @@ def upload_images(request):
         'total_uploaded': len(uploaded_images),
         'total_errors': len(errors)
     })
+
+@api_view(['GET'])
+def get_like_count(request, attraction_id):
+    user = request.user  # Get the current user
+
+    try:
+        attraction = Attraction.objects.get(id=attraction_id)
+
+        # Get or create the UserAttractionInteraction instance
+        interaction, created = UserAttractionInteraction.objects.get_or_create(
+            user=user,
+            attraction=attraction,
+            defaults={'liked': False, 'disliked': False}  # Default values
+        )
+
+        # Return the like count and the user's interaction status
+        return Response({
+            'likes': attraction.likes,
+            'liked': interaction.liked,
+            'disliked': interaction.disliked
+        }, status=status.HTTP_200_OK)
+
+    except Attraction.DoesNotExist:
+        return Response({'error': 'Attraction not found'}, status=status.HTTP_404_NOT_FOUND)
+
+@api_view(['POST'])
+def set_like_count(request, attraction_id):
+    print(attraction_id)
+    user = request.user
+    action = request.data.get('action')  # Expecting 'like' or 'dislike'
+
+    try:
+        # Get or create the Attraction instance
+        attraction, created = Attraction.objects.get_or_create(
+            id=attraction_id,
+            defaults={'name': 'Default Name', 'description': 'Default Description', 'likes': 0, 'dislikes': 0}
+        )
+
+        # Get or create the UserAttractionInteraction instance
+        interaction, created = UserAttractionInteraction.objects.get_or_create(
+            user=user,
+            attraction=attraction,
+            defaults={'liked': False, 'disliked': False}  # Default values
+        )
+
+        if action == 'like':
+            if interaction.liked:
+                return Response({'message': 'You have already liked this attraction.'}, status=status.HTTP_400_BAD_REQUEST)
+            interaction.liked = True
+            interaction.disliked = False
+            attraction.likes += 1
+            if interaction.disliked:
+                attraction.dislikes -= 1
+        elif action == 'dislike':
+            if interaction.disliked:
+                return Response({'message': 'You have already disliked this attraction.'}, status=status.HTTP_400_BAD_REQUEST)
+            interaction.disliked = True
+            interaction.liked = False
+            attraction.dislikes += 1
+            if interaction.liked:
+                attraction.likes -= 1
+        else:
+            return Response({'error': 'Invalid action'}, status=status.HTTP_400_BAD_REQUEST)
+
+        interaction.save()
+        attraction.save()
+
+        return Response({'likes': attraction.likes, 'dislikes': attraction.dislikes}, status=status.HTTP_200_OK)
+
+    except Exception as e:
+        return Response({'error': str(e)}, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
