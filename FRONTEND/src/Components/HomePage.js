@@ -590,7 +590,7 @@ import { useNavigation } from "@react-navigation/native";
 import RNPickerSelect from "react-native-picker-select";
 import { Ionicons } from "@expo/vector-icons";
 import LikeButton from "./LikeButton";
-import CommentBox from "./CommentBox";
+// import CommentBox from "./CommentBox";
 import { MaterialCommunityIcons } from "@expo/vector-icons";
 
 const HomeScreen = () => {
@@ -610,7 +610,7 @@ const HomeScreen = () => {
 
   useEffect(() => {
     axios
-      .get("http://Localhost:8000/api/locations")
+      .get("http://localhost:8000/api/locations")
       .then((response) => {
         if (Array.isArray(response.data)) {
           setLocations(response.data);
@@ -672,7 +672,7 @@ const HomeScreen = () => {
 
   const handleFavorite = async (item) => {
     try {
-      const response = await axios.post("http://192.168.170.172:8000/api/favorite-places/", {
+      const response = await axios.post("http://localhost:8000/api/favorite-places/", {
         placeId: item.id,
         placeName: item.placeName,
         city: item.City,
@@ -767,7 +767,7 @@ const HomeScreen = () => {
                     <MaterialCommunityIcons name="map-marker-outline" size={24} color="black" />
                   </TouchableOpacity>
                 </View>
-                <CommentBox item={item} />
+                {/* <CommentBox item={item} /> */}
               </View>
             </View>
           ))}

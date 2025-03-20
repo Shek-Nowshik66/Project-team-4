@@ -13,7 +13,7 @@ const MapScreen = () => {
 
   useEffect(() => {
     if (userLocation && destination) {
-      const url = `https://www.google.com/maps/dir/${userLocation.Latitude},${userLocation.Longitude}/${destination.Latitude},${destination.Longitude}`;
+      const url = `https://www.google.com/maps/dir/${destination.latitude},${destination.longitude}/${userLocation.latitude},${userLocation.longitude}`;
       setMapUrl(url);
       console.log("Updated Map URL:", url);
     }
