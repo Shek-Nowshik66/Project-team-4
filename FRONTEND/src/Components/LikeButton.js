@@ -14,7 +14,7 @@ const LikeButton = ({ attractionId }) => {
   //     try {
   //       const token = await AsyncStorage.getItem('userToken');
   //       if (token) {
-  //         const response = await fetch(`http://192.168.1.224:8000/api/attractions/${attractionId}/like-count/`, {
+  //         const response = await fetch(`http://localhost:8000/api/attractions/${attractionId}/like-count/`, {
   //           method: "GET",
   //           headers: {
   //             "Authorization": `Bearer ${token}`,
@@ -48,7 +48,7 @@ const LikeButton = ({ attractionId }) => {
     try {
       const token = await AsyncStorage.getItem('userToken');
       if (token) {
-        const response = await fetch(`http://192.168.1.224:8000/api/attractions/1/set-like/`, {
+        const response = await fetch(`http://localhost:8000/api/attractions/1/set-like/`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",

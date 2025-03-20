@@ -41,7 +41,7 @@ export default function LocationAccess({navigation}) {
       setUserLocation({ latitude, longitude });
 
       console.log(`Latitude: ${latitude}, Longitude: ${longitude}`);
-      await axios.post('http://192.168.1.224:8000/api/save-location/',{
+      await axios.post('http://localhost:8000/api/save-location/',{
         "latitude" : latitude,
         "longitude" : longitude,
       })
