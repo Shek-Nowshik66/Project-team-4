@@ -67,11 +67,6 @@ export default function LocationAccess({navigation}) {
   return (
     <View style={tw`flex-1 items-center justify-center bg-green-100`}>
       <Button title="Get Location" onPress={_getUserLocation} />
-      {/* {location && (
-        <Text style={tw`text-lg text-black mt-4`}>
-          Latitude: {location.latitude}, Longitude: {location.longitude}
-        </Text>
-      )} */}
     </View>
   );
 }
