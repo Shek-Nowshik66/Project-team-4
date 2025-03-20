@@ -5,7 +5,7 @@ import BlogScreen from './blogscreen';
 import ExploreScreen from './explore';
 import ProfileScreen from './profileScreen';
 import Icon from 'react-native-vector-icons/MaterialCommunityIcons';
-import { View } from 'react-native';
+import { View, Image, Text } from 'react-native';
 import MoreOptions from './MoreOptions';
 
 const Tab = createBottomTabNavigator();
@@ -34,34 +34,93 @@ function MyTabs() {
         tabBarInactiveTintColor: 'gray',
       })}
     >
-      <Tab.Screen name="Home" component={HomeScreen} options={{
-        headerTitle: "Home", headerRight: () => (
-          <View style={{ marginRight: 15 }}>
-            <MoreOptions/>
-          </View>
-        )
-      }} />
-      <Tab.Screen name="Blog" component={BlogScreen} options={{
-        headerTitle: "Blog", headerRight: () => (
-          <View style={{ marginRight: 15 }}>
-          <MoreOptions/>
-          </View>
-        )
-      }} />
-      <Tab.Screen name="Explore" component={ExploreScreen} options={{
-        headerTitle: "Explore", headerRight: () => (
-          <View style={{ marginRight: 15 }}>
-           <MoreOptions/>
-          </View>
-        )
-      }} />
-      <Tab.Screen name="Profile" component={ProfileScreen} options={{
-        headerTitle: "Profile", headerRight: () => (
-          <View style={{ marginRight: 15 }}>
-            <MoreOptions/>
-          </View>
-        )
-      }} />
+
+
+      <Tab.Screen
+        name="Home"
+        component={HomeScreen}
+        options={{
+          headerTitle: () => (
+            <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+              <Text style={{ fontSize: 18, fontWeight: 'bold', marginRight: 550 }}>Home</Text>
+              <Image
+                source={require("../../public/project-logo.jpg")}
+                style={{ width: 100, height: 100, resizeMode: 'contain' }}
+              />
+            </View>
+          ),
+          headerTitleAlign: 'left',
+          headerRight: () => (
+            <View style={{ marginRight: 15 }}>
+              <MoreOptions />
+            </View>
+          )
+        }}
+      />
+
+      <Tab.Screen
+        name="Blog"
+        component={BlogScreen}
+        options={{
+          headerTitle: () => (
+            <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+              <Text style={{ fontSize: 18, fontWeight: 'bold', marginRight: 550 }}>Blog</Text>
+              <Image
+                source={require("../../public/project-logo.jpg")}
+                style={{ width: 100, height: 100, resizeMode: 'contain' }}
+              />
+            </View>
+          ),
+          headerTitleAlign: 'left',
+          headerRight: () => (
+            <View style={{ marginRight: 15 }}>
+              <MoreOptions />
+            </View>
+          )
+        }}
+      />
+      <Tab.Screen
+        name="Explore"
+        component={ExploreScreen}
+        options={{
+          headerTitle: () => (
+            <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+              <Text style={{ fontSize: 18, fontWeight: 'bold', marginRight: 550 }}>Explore</Text>
+              <Image
+                source={require("../../public/project-logo.jpg")}
+                style={{ width: 100, height: 100, resizeMode: 'contain' }}
+              />
+            </View>
+          ),
+          headerTitleAlign: 'left',
+          headerRight: () => (
+            <View style={{ marginRight: 15 }}>
+              <MoreOptions />
+            </View>
+          )
+        }}
+      />
+      <Tab.Screen
+        name="Profile"
+        component={ProfileScreen}
+        options={{
+          headerTitle: () => (
+            <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+              <Text style={{ fontSize: 18, fontWeight: 'bold', marginRight: 550 }}>Profile</Text>
+              <Image
+                source={require("../../public/project-logo.jpg")}
+                style={{ width: 100, height: 100, resizeMode: 'contain' }}
+              />
+            </View>
+          ),
+          headerTitleAlign: 'left',
+          headerRight: () => (
+            <View style={{ marginRight: 15 }}>
+              <MoreOptions />
+            </View>
+          )
+        }}
+      />
     </Tab.Navigator>
   );
 }
