@@ -16,9 +16,7 @@ const LoginPage = ({ navigation }) => {
   const [message, setMessage] = useState("");
   const [message2, setMessage2] = useState("");
 
-  const API_URL = "http://localhost:8000/api/login/";  // Change to your API URL
-
-  // Fetch all registered users from API
+  const API_URL = "http://localhost:8000/api/login/";  
 
 
   const handleLogin = async () => {
@@ -60,7 +58,6 @@ const LoginPage = ({ navigation }) => {
           contentContainerStyle={tw`flex-grow justify-center items-center p-5`}
           keyboardShouldPersistTaps="handled"
         >
-          {/* <TouchableWithoutFeedback onPress={Keyboard.dismiss} accessible={false}> */}
           <View
             style={{
               backgroundColor: '#DCFCE7',
@@ -133,7 +130,6 @@ const LoginPage = ({ navigation }) => {
             <SocialMedia />
           </View>
         </ScrollView>
-        {/* </TouchableWithoutFeedback> */}
       </KeyboardAvoidingView>
     </ImageBackground >
   );
