@@ -1,9 +1,4 @@
-<<<<<<< HEAD
 
-import React, { useEffect, useState } from 'react';
-import { View, Text, Image, FlatList, ScrollView, ActivityIndicator } from 'react-native';
-import tw from 'twrnc';
-=======
 import React, { useEffect, useState } from "react";
 import {
   View,
@@ -19,7 +14,7 @@ import {
 import tw from "twrnc";
 import * as ImagePicker from "expo-image-picker";
 import { FontAwesome } from "@expo/vector-icons";
->>>>>>> b6daa71722429c24006e3fead325459936d9730f
+
 
 const ProfileScreen = () => {
   const [places, setPlaces] = useState([]);
