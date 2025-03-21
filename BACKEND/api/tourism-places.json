@@ -421,7 +421,7 @@
     },
     {
         "placeName": "Seethampeta water falls",
-        "City": "srikakulam",
+        "City": "Srikakulam",
         "Category": "hill station",
         "Latitude": "118.692533",
         "Longitude": "83.816803",
@@ -441,7 +441,7 @@
     },
     {
         "placeName": "Mettuguda Waterfalls",
-        "City": "Andhra Pradesh",
+        "City": "Srikakulam",
         "Category": "Waterfall",
         "Latitude": "17.9876",
         "Longitude": "81.7894",
@@ -461,7 +461,7 @@
     },
     {
         "placeName": "Lodha water falls",
-        "City": "srikakulam",
+        "City": "Srikakulam",
         "Category": " water fall",
         "Latitude": "18.7",
         "Longitude": "83.1130",
@@ -491,7 +491,7 @@
     },
     {
         "placeName": "Adali view point",
-        "City": "srikakulam",
+        "City": "Srikakulam",
         "Category": "hill station",
         "Latitude": "36.633",
         "Longitude": "83.577",
@@ -1141,7 +1141,7 @@
     },
     {
         "placeName": "Amaravati",
-        "City": "Guntur ",
+        "City": "Guntur",
         "Category": "Historical and Religious Site",
         "Latitude": "16.9980",
         "longitude": "79.9785",
